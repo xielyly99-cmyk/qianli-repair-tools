@@ -45,8 +45,6 @@
   section { padding: 60px 0; }
   h2 { font-size: 2.1rem; text-align: center; margin-bottom: 10px; }
   .section-sub { text-align: center; color: var(--muted); margin-bottom: 40px; }
-  
-  /* Improved product showcase */
   .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; margin-bottom: 50px; }
   .product-card { background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,0.06); border: 1px solid var(--border); transition: transform 0.2s, box-shadow 0.2s; }
   .product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.1); }
@@ -55,12 +53,18 @@
   .product-card h3 { font-size: 1.25rem; margin-bottom: 8px; }
   .product-card p { color: var(--muted); font-size: 0.98rem; }
   .product-card .tag { display: inline-block; background: #e6f3f3; color: var(--accent); font-size: 0.8rem; font-weight: 600; padding: 4px 10px; border-radius: 20px; margin-bottom: 10px; }
-
   .categories { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
   .cat-card { background: white; border-radius: 12px; padding: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.05); }
   .why { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
   .why-item { background: white; padding: 26px; border-radius: 12px; }
   .why-item h3 { color: var(--accent); }
+  .faq { max-width: 800px; margin: 0 auto; }
+  .faq-item { background: white; border-radius: 10px; margin-bottom: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.04); overflow: hidden; }
+  .faq-item summary { padding: 16px 20px; font-weight: 600; cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary:after { content: '+'; font-size: 1.4rem; color: var(--accent); }
+  .faq-item[open] summary:after { content: '−'; }
+  .faq-item p { padding: 0 20px 16px; color: var(--muted); }
   .form-container { max-width: 640px; margin: 0 auto; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 18px rgba(0,0,0,0.07); }
   .lang-content { display: none; }
   .lang-content.active { display: block; }
@@ -86,14 +90,13 @@
   <section><div class="container">
     <h2>Featured Products</h2>
     <p class="section-sub">High-quality tools trusted by professional repair shops and distributors worldwide.</p>
-    
     <div class="product-grid">
       <div class="product-card">
         <img src="microscope.jpg" alt="QianLi Gorilla Trinocular Microscope">
         <div class="info">
           <span class="tag">Optical Inspection</span>
           <h3>Gorilla Trinocular Microscope</h3>
-          <p>High-precision 6558 series for fine soldering and board-level repair. 18-piece kit available.</p>
+          <p>High-precision 6558 series for fine soldering and board-level repair. Ideal for component-level work. 18-piece kit available with camera head, UV lamp and storage accessories.</p>
         </div>
       </div>
       <div class="product-card">
@@ -101,7 +104,7 @@
         <div class="info">
           <span class="tag">Thermal Imaging</span>
           <h3>Fire Eye Ultra</h3>
-          <p>Infrared thermal camera for fast short-circuit and hot-spot detection. 256×192 resolution.</p>
+          <p>Infrared thermal camera for fast short-circuit and hot-spot detection. 256×192 resolution, laser positioning, HD touch display. Portable for on-bench diagnostics.</p>
         </div>
       </div>
       <div class="product-card">
@@ -109,26 +112,59 @@
         <div class="info">
           <span class="tag">Power & Boot</span>
           <h3>iPower Pro Max</h3>
-          <p>Independent control power hub with complete FPC + silicon coating cable sets.</p>
+          <p>Independent control power hub with complete FPC + silicon coating cable sets. Supports multiple iPhone models for power testing and boot diagnostics.</p>
         </div>
       </div>
     </div>
 
     <h2>Product Categories</h2>
-    <p class="section-sub">Comprehensive range of phone repair tools. Many products CE and FCC certified.</p>
+    <p class="section-sub">Comprehensive range of phone repair tools. Many products CE and FCC certified. Samples available for evaluation.</p>
     <div class="categories">
-      <div class="cat-card"><h3>Optical Microscopes</h3><p>33+ models including trinocular and AI-assisted systems.</p></div>
-      <div class="cat-card"><h3>Thermal Imaging</h3><p>24 models for short circuit and power issue detection.</p></div>
-      <div class="cat-card"><h3>Power & Boot Tools</h3><p>35 models of iPower series and hubs.</p></div>
-      <div class="cat-card"><h3>Rework Tools</h3><p>125+ soldering stations, tips, flux and consumables.</p></div>
+      <div class="cat-card"><h3>Optical Microscopes</h3><p>33+ models including trinocular and AI-assisted systems for board inspection and fine soldering.</p></div>
+      <div class="cat-card"><h3>Thermal Imaging</h3><p>24 models for short circuit and power issue detection on motherboards.</p></div>
+      <div class="cat-card"><h3>Power & Boot Tools</h3><p>35 models of iPower series and hubs for power testing and boot diagnostics.</p></div>
+      <div class="cat-card"><h3>Rework Tools</h3><p>125+ soldering stations, tips, flux, solder wick and consumables.</p></div>
+      <div class="cat-card"><h3>Diagnostic Instruments</h3><p>Multimeters and circuit testers for board-level repair work.</p></div>
+      <div class="cat-card"><h3>Disassembly Tools</h3><p>Precision screwdrivers and opening tools for screen and battery repair.</p></div>
     </div>
   </div></section>
 
-  <section style="background:#eef6f6;"><div class="container"><h2>Why Partner with QianLi</h2><div class="why"><div class="why-item"><h3>Factory Manufacturer</h3><p>Direct from China factory. Better pricing and flexible OEM/ODM options.</p></div><div class="why-item"><h3>Certified Products</h3><p>CE and FCC certifications available with full documentation.</p></div><div class="why-item"><h3>Full Product Range</h3><p>One supplier for most mobile and electronics repair tool needs.</p></div><div class="why-item"><h3>Distributor Support</h3><p>Samples, technical support and marketing materials available.</p></div></div></div></section>
+  <section style="background:#eef6f6;"><div class="container"><h2>Why Partner with QianLi</h2><div class="why"><div class="why-item"><h3>Factory Manufacturer</h3><p>Direct from China factory. Better pricing and flexible OEM/ODM options for distributors.</p></div><div class="why-item"><h3>Certified Products</h3><p>CE and FCC certifications available with full documentation for import.</p></div><div class="why-item"><h3>Full Product Range</h3><p>One supplier for most mobile and electronics repair tool needs.</p></div><div class="why-item"><h3>Distributor Support</h3><p>Samples, technical support and marketing materials available for wholesalers.</p></div></div></div></section>
 
-  <section id="quote"><div class="container">
+  <section id="faq"><div class="container">
+    <h2>Frequently Asked Questions</h2>
+    <p class="section-sub">Common questions from distributors and repair shop owners.</p>
+    <div class="faq">
+      <details class="faq-item" open>
+        <summary>Do you offer samples?</summary>
+        <p>Yes. We can arrange samples for most product lines so you can evaluate quality before placing a larger order. Sample cost and shipping can be discussed based on the models you need.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What is the minimum order quantity (MOQ)?</summary>
+        <p>MOQ varies by product. For popular items like microscopes, thermal cameras and power tools, we can often accommodate smaller trial orders. Contact us with the models and quantities you are considering.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do your products have CE or FCC certification?</summary>
+        <p>Many of our products carry CE and FCC certifications. Documentation can be provided for customs clearance. Please specify which models you need when requesting a quote.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Can you do OEM / private label?</summary>
+        <p>Yes. We support OEM and ODM for qualified distributors. Logo printing, packaging customization and model adjustments are available depending on order volume.</p>
+      </details>
+      <details class="faq-item">
+        <summary>What are the payment and shipping terms?</summary>
+        <p>Common terms include T/T, and we can discuss other options. We ship worldwide from China. Lead time and shipping method depend on the order size and destination country.</p>
+      </details>
+      <details class="faq-item">
+        <summary>Do you provide after-sales technical support?</summary>
+        <p>Yes. We provide technical guidance for product setup and basic troubleshooting. For distributors, we can also supply marketing materials and training resources.</p>
+      </details>
+    </div>
+  </div></section>
+
+  <section id="quote" style="background:#f0f7f7;"><div class="container">
     <h2>Get a Quote / Contact Sales</h2>
-    <p class="section-sub">Request wholesale pricing or a sample kit.<br>Lyly – Factory Sales, QianLi</p>
+    <p class="section-sub">Request wholesale pricing or a sample kit. Fill in the form or message us on WhatsApp.<br>Lyly – Factory Sales, QianLi</p>
     <div class="form-container">
       <iframe data-tally-src="https://tally.so/embed/BEkADN?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="500" frameborder="0" marginheight="0" marginwidth="0" title="QianLi Wholesale Inquiry Form"></iframe>
     </div>
@@ -142,14 +178,13 @@
   <section><div class="container">
     <h2>منتجات مميزة</h2>
     <p class="section-sub">أدوات عالية الجودة موثوق بها من قبل محلات الإصلاح الاحترافية والموزعين.</p>
-    
     <div class="product-grid">
       <div class="product-card">
         <img src="microscope.jpg" alt="مجهر QianLi Gorilla">
         <div class="info">
           <span class="tag">فحص بصري</span>
           <h3>مجهر Gorilla ثلاثي العينية</h3>
-          <p>سلسلة 6558 عالية الدقة للحام الدقيق وإصلاح اللوحات. مجموعة 18 قطعة متاحة.</p>
+          <p>سلسلة 6558 عالية الدقة للحام الدقيق وإصلاح اللوحات. مثالية للعمل على مستوى المكونات. مجموعة 18 قطعة متاحة.</p>
         </div>
       </div>
       <div class="product-card">
@@ -157,7 +192,7 @@
         <div class="info">
           <span class="tag">تصوير حراري</span>
           <h3>Fire Eye Ultra</h3>
-          <p>كاميرا حرارية بالأشعة تحت الحمراء للكشف السريع عن الدوائر القصيرة والنقاط الساخنة.</p>
+          <p>كاميرا حرارية بالأشعة تحت الحمراء للكشف السريع عن الدوائر القصيرة والنقاط الساخنة. دقة 256×192 مع تحديد بالليزر.</p>
         </div>
       </div>
       <div class="product-card">
@@ -165,7 +200,7 @@
         <div class="info">
           <span class="tag">إمداد طاقة</span>
           <h3>iPower Pro Max</h3>
-          <p>محور تحكم مستقل مع مجموعات كابلات FPC وطلاء سيليكون كاملة.</p>
+          <p>محور تحكم مستقل مع مجموعات كابلات FPC وطلاء سيليكون كاملة. يدعم موديلات آيفون متعددة.</p>
         </div>
       </div>
     </div>
@@ -179,9 +214,34 @@
     </div>
   </div></section>
 
-  <section id="quote-ar"><div class="container">
+  <section style="background:#eef6f6;"><div class="container"><h2>لماذا الشراكة مع QianLi</h2><div class="why"><div class="why-item"><h3>مصنع مباشر</h3><p>من المصنع في الصين. أسعار أفضل وخيارات OEM/ODM مرنة.</p></div><div class="why-item"><h3>منتجات معتمدة</h3><p>شهادات CE و FCC متاحة مع الوثائق الكاملة للاستيراد.</p></div><div class="why-item"><h3>مجموعة كاملة</h3><p>مورد واحد لمعظم احتياجات أدوات إصلاح الهواتف.</p></div><div class="why-item"><h3>دعم للموزعين</h3><p>عينات ودعم فني ومواد تسويقية متاحة.</p></div></div></div></section>
+
+  <section id="faq-ar"><div class="container">
+    <h2>الأسئلة الشائعة</h2>
+    <p class="section-sub">أسئلة شائعة من الموزعين وأصحاب محلات الإصلاح.</p>
+    <div class="faq">
+      <details class="faq-item" open>
+        <summary>هل توفرون عينات؟</summary>
+        <p>نعم. يمكننا ترتيب عينات لمعظم خطوط المنتجات لتقييم الجودة قبل الطلب الكبير. يمكن مناقشة تكلفة العينة والشحن حسب الموديلات.</p>
+      </details>
+      <details class="faq-item">
+        <summary>ما هو الحد الأدنى للطلب؟</summary>
+        <p>يختلف حسب المنتج. للمنتجات الشائعة مثل المجاهر والكاميرات الحرارية، يمكننا غالبًا استيعاب طلبات تجريبية أصغر. تواصل معنا مع الموديلات والكميات.</p>
+      </details>
+      <details class="faq-item">
+        <summary>هل لديكم شهادات CE أو FCC؟</summary>
+        <p>العديد من منتجاتنا تحمل شهادات CE و FCC. يمكن توفير الوثائق للتخليص الجمركي. يرجى تحديد الموديلات عند طلب عرض السعر.</p>
+      </details>
+      <details class="faq-item">
+        <summary>هل تقدمون OEM / علامة خاصة؟</summary>
+        <p>نعم. ندعم OEM و ODM للموزعين المؤهلين. طباعة الشعار وتخصيص التغليف متاحة حسب حجم الطلب.</p>
+      </details>
+    </div>
+  </div></section>
+
+  <section id="quote-ar" style="background:#f0f7f7;"><div class="container">
     <h2>احصل على عرض سعر</h2>
-    <p class="section-sub">اطلب أسعار الجملة أو مجموعة عينات.<br>ليلى – مبيعات المصنع، QianLi</p>
+    <p class="section-sub">اطلب أسعار الجملة أو مجموعة عينات. املأ النموذج أو راسلنا عبر واتساب.<br>ليلى – مبيعات المصنع، QianLi</p>
     <div class="form-container">
       <iframe data-tally-src="https://tally.so/embed/BEkADN?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="500" frameborder="0" marginheight="0" marginwidth="0" title="QianLi Wholesale Inquiry Form"></iframe>
     </div>
