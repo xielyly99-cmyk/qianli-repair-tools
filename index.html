@@ -35,6 +35,7 @@
   .why { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
   .why-item { background: white; padding: 26px; border-radius: 12px; }
   .why-item h3 { color: var(--accent); }
+  .form-container { max-width: 640px; margin: 0 auto; background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 18px rgba(0,0,0,0.07); }
   .lang-content { display: none; }
   .lang-content.active { display: block; }
   footer { background: #1a2a2a; color: #d0e0e0; text-align: center; padding: 36px 0; }
@@ -83,7 +84,14 @@
 
   <section style="background:#eef6f6;"><div class="container"><h2>Why Partner with QianLi</h2><div class="why"><div class="why-item"><h3>Factory Manufacturer</h3><p>Direct from China with OEM/ODM options.</p></div><div class="why-item"><h3>Certified Products</h3><p>CE and FCC documentation available.</p></div><div class="why-item"><h3>Full Range</h3><p>One supplier for most repair tool needs.</p></div><div class="why-item"><h3>Distributor Support</h3><p>Samples and technical support available.</p></div></div></div></section>
 
-  <section id="quote"><div class="container"><h2>Get a Quote / Contact Sales</h2><p class="section-sub">Lyly – Factory Sales, QianLi</p><p style="text-align:center;"><a href="https://wa.me/85252459362" class="btn btn-wa">WhatsApp +852 5245 9362</a><br><br>Email: xielyly99@gmail.com</p></div></section>
+  <section id="quote"><div class="container">
+    <h2>Get a Quote / Contact Sales</h2>
+    <p class="section-sub">Fill in the form below or contact us directly via WhatsApp.<br>Lyly – Factory Sales, QianLi</p>
+    <div class="form-container">
+      <iframe data-tally-src="https://tally.so/embed/BEkADN?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="500" frameborder="0" marginheight="0" marginwidth="0" title="QianLi Inquiry Form"></iframe>
+    </div>
+    <p style="text-align:center; margin-top:20px;"><a href="https://wa.me/85252459362" class="btn btn-wa">WhatsApp +852 5245 9362</a><br><br>Email: xielyly99@gmail.com</p>
+  </div></section>
 </div>
 
 <div class="lang-content" id="content-ar">
@@ -113,11 +121,19 @@
     </div>
   </div></section>
 
-  <section id="quote-ar"><div class="container"><h2>احصل على عرض سعر</h2><p style="text-align:center;"><a href="https://wa.me/85252459362" class="btn btn-wa">واتساب +852 5245 9362</a></p></div></section>
+  <section id="quote-ar"><div class="container">
+    <h2>احصل على عرض سعر / تواصل مع المبيعات</h2>
+    <p class="section-sub">املأ النموذج أدناه أو تواصل معنا مباشرة عبر واتساب.<br>ليلى – مبيعات المصنع، QianLi</p>
+    <div class="form-container">
+      <iframe data-tally-src="https://tally.so/embed/BEkADN?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="500" frameborder="0" marginheight="0" marginwidth="0" title="QianLi Inquiry Form"></iframe>
+    </div>
+    <p style="text-align:center; margin-top:20px;"><a href="https://wa.me/85252459362" class="btn btn-wa">واتساب +852 5245 9362</a></p>
+  </div></section>
 </div>
 
 <footer><div class="container"><p>QianLi (潜力) – Professional Repair Tools Manufacturer</p><p>Factory Sales | Shenzhen, China</p><p style="margin-top:12px;"><a href="https://wa.me/85252459362">WhatsApp</a> | <a href="mailto:xielyly99@gmail.com">Email</a></p><p style="margin-top:16px; font-size:0.85rem;">© 2026 QianLi. For wholesale inquiries only.</p></div></footer>
 
+<script src="https://tally.so/widgets/embed.js"></script>
 <script>
 const langBtns = document.querySelectorAll('.lang-btn');
 const body = document.body;
