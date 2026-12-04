@@ -15,7 +15,6 @@
 <meta property="og:image" content="https://xielyly99-cmyk.github.io/qianli-repair-tools/microscope.jpg">
 <link rel="canonical" href="https://xielyly99-cmyk.github.io/qianli-repair-tools/">
 
-<!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0T9XEFSZ1D"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -24,28 +23,12 @@
   gtag('config', 'G-0T9XEFSZ1D');
 </script>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "QianLi",
-  "alternateName": "潜力",
-  "description": "Professional manufacturer of mobile phone and electronics repair tools including optical microscopes, thermal imaging cameras and power supplies.",
-  "url": "https://xielyly99-cmyk.github.io/qianli-repair-tools/",
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "contactType": "sales",
-    "availableLanguage": ["English", "Arabic", "Chinese"]
-  }
-}
-</script>
-
 <style>
   :root { --bg: #f4f8f8; --text: #1a2a2a; --accent: #0c6b6b; --accent-dark: #094f4f; --white: #ffffff; --muted: #5a7070; --border: #e2ecec; --wa: #25d366; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
   body.rtl { direction: rtl; text-align: right; }
-  .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+  .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
   header { background: white; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; }
   header .container { display: flex; justify-content: space-between; align-items: center; height: 68px; }
   .logo { font-size: 1.55rem; font-weight: 700; color: var(--accent); }
@@ -56,17 +39,25 @@
   .header-cta { background: var(--accent); color: white; padding: 9px 18px; border-radius: 6px; text-decoration: none; font-weight: 600; }
   .hero { padding: 80px 0 60px; text-align: center; background: linear-gradient(180deg, #e6f3f3 0%, var(--bg) 100%); }
   .hero h1 { font-size: 2.6rem; font-weight: 700; line-height: 1.15; margin-bottom: 14px; }
-  .hero .lead { font-size: 1.2rem; color: var(--muted); max-width: 700px; margin: 0 auto 26px; }
+  .hero .lead { font-size: 1.2rem; color: var(--muted); max-width: 720px; margin: 0 auto 26px; }
   .btn { display: inline-block; background: var(--accent); color: white; padding: 13px 28px; border-radius: 8px; text-decoration: none; font-weight: 600; margin: 6px; }
   .btn-wa { background: var(--wa); }
-  .btn-outline { background: transparent; border: 2px solid var(--accent); color: var(--accent); }
   section { padding: 60px 0; }
   h2 { font-size: 2.1rem; text-align: center; margin-bottom: 10px; }
-  .section-sub { text-align: center; color: var(--muted); margin-bottom: 36px; }
+  .section-sub { text-align: center; color: var(--muted); margin-bottom: 40px; }
+  
+  /* Improved product showcase */
+  .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 28px; margin-bottom: 50px; }
+  .product-card { background: white; border-radius: 16px; overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,0.06); border: 1px solid var(--border); transition: transform 0.2s, box-shadow 0.2s; }
+  .product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.1); }
+  .product-card img { width: 100%; height: 240px; object-fit: contain; background: #fafafa; padding: 12px; }
+  .product-card .info { padding: 22px 24px 26px; }
+  .product-card h3 { font-size: 1.25rem; margin-bottom: 8px; }
+  .product-card p { color: var(--muted); font-size: 0.98rem; }
+  .product-card .tag { display: inline-block; background: #e6f3f3; color: var(--accent); font-size: 0.8rem; font-weight: 600; padding: 4px 10px; border-radius: 20px; margin-bottom: 10px; }
+
   .categories { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 18px; }
   .cat-card { background: white; border-radius: 12px; padding: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.05); }
-  .product-highlight { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; margin-bottom: 40px; }
-  .product-highlight img { width: 100%; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.1); }
   .why { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
   .why-item { background: white; padding: 26px; border-radius: 12px; }
   .why-item h3 { color: var(--accent); }
@@ -74,7 +65,7 @@
   .lang-content { display: none; }
   .lang-content.active { display: block; }
   footer { background: #1a2a2a; color: #d0e0e0; text-align: center; padding: 36px 0; }
-  @media (max-width: 768px) { .hero h1 { font-size: 1.9rem; } .product-highlight { grid-template-columns: 1fr; } }
+  @media (max-width: 768px) { .hero h1 { font-size: 1.9rem; } .product-card img { height: 200px; } }
 </style>
 </head>
 <body>
@@ -93,35 +84,51 @@
   <section class="hero"><div class="container"><h1>Professional Mobile & Electronics Repair Tools<br>Factory Direct from QianLi</h1><p class="lead">Full range of optical inspection microscopes, thermal imaging cameras, power supply tools, rework equipment and diagnostic instruments for repair businesses, distributors and wholesalers worldwide.</p><a href="#quote" class="btn">Get a Quote</a><a href="https://wa.me/85252459362" class="btn btn-wa" target="_blank">WhatsApp Us</a></div></section>
 
   <section><div class="container">
-    <h2>Featured Phone Repair Tools</h2>
-    <div class="product-highlight">
-      <img src="microscope.jpg" alt="QianLi Gorilla Trinocular 6558 Microscope for phone repair">
-      <div><h3>Optical Inspection Systems & Microscopes</h3><p>High-precision trinocular microscopes including the Gorilla 6558 series. Designed for fine soldering, board inspection and component-level mobile phone repair.</p><p><strong>33+ models</strong> available for professional repair shops.</p></div>
-    </div>
-    <div class="product-highlight">
-      <div><h3>Thermal Imaging Cameras</h3><p>Fire Eye Ultra infrared thermal cameras and portable models for quickly locating short circuits, hot spots and power issues on phone motherboards.</p><p><strong>24 models</strong> of thermal imaging equipment.</p></div>
-      <img src="thermal.jpg" alt="QianLi Fire Eye Ultra Infrared Thermal Camera for electronics repair">
-    </div>
-    <div class="product-highlight">
-      <img src="ipower.jpg" alt="QianLi iPower Pro Max power supply tool for phone repair">
-      <div><h3>Power Supply & Boot Tools</h3><p>iPower Pro Max series with independent control hubs and complete cable sets for professional mobile phone power and boot diagnostics.</p></div>
+    <h2>Featured Products</h2>
+    <p class="section-sub">High-quality tools trusted by professional repair shops and distributors worldwide.</p>
+    
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="microscope.jpg" alt="QianLi Gorilla Trinocular Microscope">
+        <div class="info">
+          <span class="tag">Optical Inspection</span>
+          <h3>Gorilla Trinocular Microscope</h3>
+          <p>High-precision 6558 series for fine soldering and board-level repair. 18-piece kit available.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="thermal.jpg" alt="QianLi Fire Eye Ultra Thermal Camera">
+        <div class="info">
+          <span class="tag">Thermal Imaging</span>
+          <h3>Fire Eye Ultra</h3>
+          <p>Infrared thermal camera for fast short-circuit and hot-spot detection. 256×192 resolution.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="ipower.jpg" alt="QianLi iPower Pro Max">
+        <div class="info">
+          <span class="tag">Power & Boot</span>
+          <h3>iPower Pro Max</h3>
+          <p>Independent control power hub with complete FPC + silicon coating cable sets.</p>
+        </div>
+      </div>
     </div>
 
-    <h2 style="margin-top:50px;">Product Categories</h2>
-    <p class="section-sub">Comprehensive range of phone repair tools: optical microscopes (33+), thermal imaging cameras (24), power supply tools (35), rework tools & consumables (125+), diagnostic instruments and more. Many products CE and FCC certified.</p>
+    <h2>Product Categories</h2>
+    <p class="section-sub">Comprehensive range of phone repair tools. Many products CE and FCC certified.</p>
     <div class="categories">
-      <div class="cat-card"><h3>Optical Microscopes</h3><p>Trinocular microscopes, AI cameras, Barlow lenses for phone board repair.</p></div>
-      <div class="cat-card"><h3>Thermal Imaging</h3><p>Fire Eye Ultra and portable thermal cameras for short circuit detection.</p></div>
-      <div class="cat-card"><h3>Power & Boot Tools</h3><p>iPower Pro Max series and independent control power hubs.</p></div>
-      <div class="cat-card"><h3>Rework Tools</h3><p>Soldering stations, tips, flux, solder wick and consumables.</p></div>
+      <div class="cat-card"><h3>Optical Microscopes</h3><p>33+ models including trinocular and AI-assisted systems.</p></div>
+      <div class="cat-card"><h3>Thermal Imaging</h3><p>24 models for short circuit and power issue detection.</p></div>
+      <div class="cat-card"><h3>Power & Boot Tools</h3><p>35 models of iPower series and hubs.</p></div>
+      <div class="cat-card"><h3>Rework Tools</h3><p>125+ soldering stations, tips, flux and consumables.</p></div>
     </div>
   </div></section>
 
-  <section style="background:#eef6f6;"><div class="container"><h2>Why Partner with QianLi</h2><div class="why"><div class="why-item"><h3>Factory Manufacturer</h3><p>Direct from China factory. Better pricing and flexible OEM/ODM options for distributors and wholesalers.</p></div><div class="why-item"><h3>Certified Products</h3><p>Many phone repair tools carry CE and FCC certifications. Full documentation available for import.</p></div><div class="why-item"><h3>Full Product Range</h3><p>From basic hand tools to advanced optical and thermal systems — one supplier for most mobile repair needs.</p></div><div class="why-item"><h3>Support for Distributors</h3><p>Samples, technical support and marketing materials available for importers and repair chains.</p></div></div></div></section>
+  <section style="background:#eef6f6;"><div class="container"><h2>Why Partner with QianLi</h2><div class="why"><div class="why-item"><h3>Factory Manufacturer</h3><p>Direct from China factory. Better pricing and flexible OEM/ODM options.</p></div><div class="why-item"><h3>Certified Products</h3><p>CE and FCC certifications available with full documentation.</p></div><div class="why-item"><h3>Full Product Range</h3><p>One supplier for most mobile and electronics repair tool needs.</p></div><div class="why-item"><h3>Distributor Support</h3><p>Samples, technical support and marketing materials available.</p></div></div></div></section>
 
   <section id="quote"><div class="container">
     <h2>Get a Quote / Contact Sales</h2>
-    <p class="section-sub">Request wholesale pricing or a sample kit. Fill in the form below or contact us directly via WhatsApp.<br>Lyly – Factory Sales, QianLi</p>
+    <p class="section-sub">Request wholesale pricing or a sample kit.<br>Lyly – Factory Sales, QianLi</p>
     <div class="form-container">
       <iframe data-tally-src="https://tally.so/embed/BEkADN?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="500" frameborder="0" marginheight="0" marginwidth="0" title="QianLi Wholesale Inquiry Form"></iframe>
     </div>
@@ -133,32 +140,48 @@
   <section class="hero"><div class="container"><h1>أدوات إصلاح الهواتف المحمولة والإلكترونيات الاحترافية<br>مباشرة من المصنع – QianLi</h1><p class="lead">مجموعة كاملة من مجاهر الفحص البصري وكاميرات التصوير الحراري وأدوات إمداد الطاقة وأدوات إعادة العمل لمحلات إصلاح الهواتف والموزعين.</p><a href="#quote" class="btn">احصل على عرض سعر</a><a href="https://wa.me/85252459362" class="btn btn-wa" target="_blank">تواصل عبر واتساب</a></div></section>
 
   <section><div class="container">
-    <h2>منتجات مميزة لإصلاح الهواتف</h2>
-    <div class="product-highlight">
-      <img src="microscope.jpg" alt="مجهر QianLi Gorilla ثلاثي العينية لإصلاح الهواتف">
-      <div><h3>أنظمة الفحص البصري والمجاهر</h3><p>مجاهر ثلاثية العينية عالية الدقة بما في ذلك سلسلة Gorilla 6558. مثالية للحام الدقيق وفحص لوحات الهواتف.</p></div>
-    </div>
-    <div class="product-highlight">
-      <div><h3>كاميرات التصوير الحراري</h3><p>Fire Eye Ultra وكاميرات حرارية محمولة لتحديد الدوائر القصيرة والنقاط الساخنة على لوحات الهواتف.</p></div>
-      <img src="thermal.jpg" alt="كاميرا حرارية QianLi Fire Eye Ultra">
-    </div>
-    <div class="product-highlight">
-      <img src="ipower.jpg" alt="أداة إمداد الطاقة iPower Pro Max">
-      <div><h3>أدوات إمداد الطاقة والتشغيل</h3><p>سلسلة iPower Pro Max مع محاور تحكم مستقل ومجموعات كابلات كاملة لتشخيص الهواتف.</p></div>
+    <h2>منتجات مميزة</h2>
+    <p class="section-sub">أدوات عالية الجودة موثوق بها من قبل محلات الإصلاح الاحترافية والموزعين.</p>
+    
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="microscope.jpg" alt="مجهر QianLi Gorilla">
+        <div class="info">
+          <span class="tag">فحص بصري</span>
+          <h3>مجهر Gorilla ثلاثي العينية</h3>
+          <p>سلسلة 6558 عالية الدقة للحام الدقيق وإصلاح اللوحات. مجموعة 18 قطعة متاحة.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="thermal.jpg" alt="كاميرا حرارية Fire Eye Ultra">
+        <div class="info">
+          <span class="tag">تصوير حراري</span>
+          <h3>Fire Eye Ultra</h3>
+          <p>كاميرا حرارية بالأشعة تحت الحمراء للكشف السريع عن الدوائر القصيرة والنقاط الساخنة.</p>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="ipower.jpg" alt="iPower Pro Max">
+        <div class="info">
+          <span class="tag">إمداد طاقة</span>
+          <h3>iPower Pro Max</h3>
+          <p>محور تحكم مستقل مع مجموعات كابلات FPC وطلاء سيليكون كاملة.</p>
+        </div>
+      </div>
     </div>
 
-    <h2 style="margin-top:50px;">فئات المنتجات</h2>
+    <h2>فئات المنتجات</h2>
     <div class="categories">
-      <div class="cat-card"><h3>مجاهر بصرية</h3><p>مجاهر ثلاثية العينية وكاميرات AI لإصلاح الهواتف.</p></div>
-      <div class="cat-card"><h3>تصوير حراري</h3><p>Fire Eye Ultra وكاميرات حرارية محمولة.</p></div>
-      <div class="cat-card"><h3>أدوات إمداد الطاقة</h3><p>سلسلة iPower Pro Max.</p></div>
-      <div class="cat-card"><h3>أدوات إعادة العمل</h3><p>محطات لحام ورؤوس وتدفق.</p></div>
+      <div class="cat-card"><h3>مجاهر بصرية</h3><p>أكثر من 33 موديل بما في ذلك الثلاثية العينية والمدعومة بالذكاء الاصطناعي.</p></div>
+      <div class="cat-card"><h3>تصوير حراري</h3><p>24 موديل للكشف عن الدوائر القصيرة ومشاكل الطاقة.</p></div>
+      <div class="cat-card"><h3>أدوات إمداد الطاقة</h3><p>35 موديل من سلسلة iPower والمحاور.</p></div>
+      <div class="cat-card"><h3>أدوات إعادة العمل</h3><p>أكثر من 125 محطة لحام ورؤوس وتدفق ومواد استهلاكية.</p></div>
     </div>
   </div></section>
 
   <section id="quote-ar"><div class="container">
-    <h2>احصل على عرض سعر / تواصل مع المبيعات</h2>
-    <p class="section-sub">اطلب أسعار الجملة أو مجموعة عينات. املأ النموذج أدناه أو تواصل معنا مباشرة عبر واتساب.<br>ليلى – مبيعات المصنع، QianLi</p>
+    <h2>احصل على عرض سعر</h2>
+    <p class="section-sub">اطلب أسعار الجملة أو مجموعة عينات.<br>ليلى – مبيعات المصنع، QianLi</p>
     <div class="form-container">
       <iframe data-tally-src="https://tally.so/embed/BEkADN?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="500" frameborder="0" marginheight="0" marginwidth="0" title="QianLi Wholesale Inquiry Form"></iframe>
     </div>
