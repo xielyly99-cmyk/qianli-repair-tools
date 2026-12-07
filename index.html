@@ -142,6 +142,20 @@ h2{font-size:1.9rem;text-align:center;margin-bottom:8px}
 .consumable-card{background:#fff;border-radius:10px;padding:16px;border:1px solid var(--border)}
 .consumable-card h4{font-size:1.05rem;margin-bottom:6px}
 .consumable-card p{color:var(--muted);font-size:.9rem}
+.spot{background:#fff;border:1px solid var(--border);border-radius:14px;padding:22px 22px 26px;margin:8px 0 36px;box-shadow:0 4px 18px rgba(0,0,0,.05)}
+.spot h3{font-size:1.45rem;margin-bottom:6px}
+.spot .lead{color:var(--muted);margin-bottom:14px}
+.spot-hero{width:100%;max-height:560px;object-fit:contain;background:#f7f7f7;border-radius:12px;border:1px solid var(--border);display:block}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:14px 0}
+.gallery figure{margin:0;background:#fff;border:1px solid var(--border);border-radius:10px;overflow:hidden}
+.gallery img{width:100%;height:210px;object-fit:contain;background:#fafafa;display:block}
+.gallery figcaption{font-size:.8rem;color:var(--muted);padding:6px 8px 8px}
+.specs{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:.95rem}
+.specs td{border-bottom:1px solid var(--border);padding:8px 10px;vertical-align:top}
+.specs td:first-child{color:var(--muted);width:46%}
+.spot ul{margin:8px 0 14px;padding-inline-start:18px}
+.spot li{margin:4px 0}
+.spot a,.consumable-card a{color:var(--accent)}
 .categories{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
 .cat-card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 3px 10px rgba(0,0,0,.05)}
 .trust-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 28px;margin:20px 0 28px;font-size:.92rem;color:var(--muted)}
@@ -547,13 +561,51 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         <a href="#quote" class="btn" style="margin-top:16px">Inquire about Disassembly Tools</a>
       </div>
 
+      <div class="spot" id="glue-007">
+        <h3>QianLi 007 Edge Glue Removal</h3>
+        <p class="lead">Low-CG ultra-stable handle on the 012 iHilt Plus. Hand-polished gold blades for clearing underfill and edge glue around chips after the board is heated.</p>
+        <img class="spot-hero" src="images/007/hero.jpg" alt="QianLi 007 Edge Glue Removal with low center-of-gravity handle">
+        <div class="gallery">
+            <figure><img src="images/007/box.jpg" alt="Retail box, 007 edge glue remover"><figcaption>Retail box, 007 edge glue remover</figcaption></figure>
+            <figure><img src="images/007/showcase.jpg" alt="012 iHilt Plus handles and gold 007 blades"><figcaption>012 iHilt Plus handles and gold 007 blades</figcaption></figure>
+            <figure><img src="images/007/specs.jpg" alt="Package and blade dimensions"><figcaption>Package and blade dimensions</figcaption></figure>
+            <figure><img src="images/007/handle.jpg" alt="Aluminum-alloy low-CG handle"><figcaption>Aluminum-alloy low-CG handle</figcaption></figure>
+            <figure><img src="images/007/chuck.jpg" alt="Wrap-around ultra-stable chuck"><figcaption>Wrap-around ultra-stable chuck</figcaption></figure>
+            <figure><img src="images/007/blade.jpg" alt="Hand-polished blade, 0.1 mm tip"><figcaption>Hand-polished blade, 0.1 mm tip</figcaption></figure>
+            <figure><img src="images/007/use.jpg" alt="Clear adhesive around the chip"><figcaption>Clear adhesive around the chip</figcaption></figure>
+            <figure><img src="images/007/blades.jpg" alt="Gold blade shapes for edge glue"><figcaption>Gold blade shapes for edge glue</figcaption></figure>
+            <figure><img src="images/007/materials.jpg" alt="Handle stock and blade steel"><figcaption>Handle stock and blade steel</figcaption></figure>
+            <figure><img src="images/007/laser.jpg" alt="Laser-cut blade edges"><figcaption>Laser-cut blade edges</figcaption></figure>
+        </div>
+        <table class="specs">
+          <tr><td>Brand</td><td>QianLi</td></tr>
+          <tr><td>Model</td><td>007 Edge Glue Removal (Low-CG Ultra-Stable Handle)</td></tr>
+          <tr><td>Handle</td><td>012 iHilt Plus, aluminum alloy, low center of gravity</td></tr>
+          <tr><td>Package size</td><td>38 × 14.5 × 142 mm</td></tr>
+          <tr><td>Package weight</td><td>33 g</td></tr>
+          <tr><td>Handle length</td><td>129.5 mm</td></tr>
+          <tr><td>Blade length</td><td>36.7 mm</td></tr>
+          <tr><td>Blade color</td><td>Gold</td></tr>
+          <tr><td>Blade thickness</td><td>0.12 mm. Tip about 0.1 mm, base about 0.32 mm</td></tr>
+          <tr><td>Blade material</td><td>High-elasticity, low-magnetic steel. Hand polished, laser cut</td></tr>
+          <tr><td>Chuck</td><td>Wrap-around collet with silicone ring and electroplated copper head</td></tr>
+          <tr><td>Operating temperature</td><td>-50°C to 300°C</td></tr>
+        </table>
+        <ul>
+          <li>Upgraded handle holds the blade without wobble and works with about 95% of phone-repair blades.</li>
+          <li>Horizontal slot clamp plus the classic vertical collet. Lateral detent stops.</li>
+          <li>Use: heat the motherboard, then clear adhesive around the chip. Do not use excessive force.</li>
+        </ul>
+        <a href="#quote" class="btn">Inquire about the 007</a>
+      </div>
+
       <div class="cat-section" id="rework-tools">
         <h3>Rework Tools & Consumables</h3>
         <p>Soldering stations, desoldering platforms, iron tips, solder mask supplies, and spot welders for board-level repair. Built for repair shops and distributors.</p>
         <div class="consumables">
           <div class="consumable-card">
             <h4>QianLi 007 Edge Glue Removal (Low-CG Ultra-Stable Handle)</h4>
-            <p>Edge glue removal tool with a low center-of-gravity, ultra-stable handle.</p>
+            <p>Gold hand-polished blade, 0.12 mm thick, on the 012 iHilt Plus low-CG handle. Wrap-around chuck, no wobble. Rated -50°C to 300°C. <a href="#glue-007">Specs and photos</a></p>
           </div>
           <div class="consumable-card">
             <h4>QianLi Bumblebee</h4>
@@ -1032,13 +1084,51 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         <p style="text-align:center;margin-top:16px"><a href="#quote" class="btn">استفسر عن أدوات التفكيك</a></p>
       </div>
 
+      <div class="spot" id="glue-007-ar">
+        <h3>QianLi 007 لإزالة لاصق الحافة</h3>
+        <p class="lead">مقبض 012 iHilt Plus منخفض مركز الثقل. شفرات ذهبية مصقولة يدوياً لإزالة اللاصق حول الشريحة بعد تسخين اللوحة.</p>
+        <img class="spot-hero" src="images/007/hero.jpg" alt="QianLi 007 لإزالة لاصق الحافة">
+        <div class="gallery">
+            <figure><img src="images/007/box.jpg" alt="علبة 007 لإزالة لاصق الحافة"><figcaption>علبة 007 لإزالة لاصق الحافة</figcaption></figure>
+            <figure><img src="images/007/showcase.jpg" alt="مقبض 012 iHilt Plus وشفرات 007 الذهبية"><figcaption>مقبض 012 iHilt Plus وشفرات 007 الذهبية</figcaption></figure>
+            <figure><img src="images/007/specs.jpg" alt="أبعاد العبوة والشفرة"><figcaption>أبعاد العبوة والشفرة</figcaption></figure>
+            <figure><img src="images/007/handle.jpg" alt="مقبض سبائك الألومنيوم منخفض مركز الثقل"><figcaption>مقبض سبائك الألومنيوم منخفض مركز الثقل</figcaption></figure>
+            <figure><img src="images/007/chuck.jpg" alt="ظرف لفّ محيط ثابت"><figcaption>ظرف لفّ محيط ثابت</figcaption></figure>
+            <figure><img src="images/007/blade.jpg" alt="شفرة مصقولة يدوياً، طرف 0.1 مم"><figcaption>شفرة مصقولة يدوياً، طرف 0.1 مم</figcaption></figure>
+            <figure><img src="images/007/use.jpg" alt="إزالة اللاصق حول الشريحة"><figcaption>إزالة اللاصق حول الشريحة</figcaption></figure>
+            <figure><img src="images/007/blades.jpg" alt="أشكال الشفرة الذهبية"><figcaption>أشكال الشفرة الذهبية</figcaption></figure>
+            <figure><img src="images/007/materials.jpg" alt="خامة المقبض والفولاذ"><figcaption>خامة المقبض والفولاذ</figcaption></figure>
+            <figure><img src="images/007/laser.jpg" alt="حواف مقطوعة بالليزر"><figcaption>حواف مقطوعة بالليزر</figcaption></figure>
+        </div>
+        <table class="specs">
+          <tr><td>العلامة</td><td>QianLi</td></tr>
+          <tr><td>الطراز</td><td>007 Edge Glue Removal (Low-CG Ultra-Stable Handle)</td></tr>
+          <tr><td>المقبض</td><td>012 iHilt Plus من سبائك الألومنيوم، منخفض مركز الثقل</td></tr>
+          <tr><td>حجم العبوة</td><td>38 × 14.5 × 142 مم</td></tr>
+          <tr><td>وزن العبوة</td><td>33 غ</td></tr>
+          <tr><td>طول المقبض</td><td>129.5 مم</td></tr>
+          <tr><td>طول الشفرة</td><td>36.7 مم</td></tr>
+          <tr><td>لون الشفرة</td><td>ذهبي</td></tr>
+          <tr><td>سمك الشفرة</td><td>0.12 مم. الطرف حوالي 0.1 مم والقاعدة حوالي 0.32 مم</td></tr>
+          <tr><td>خامة الشفرة</td><td>فولاذ عالي المرونة ومنخفض المغناطيسية، مصقول يدوياً ومقطوع بالليزر</td></tr>
+          <tr><td>الظرف</td><td>ظرف لفّ محيط مع حلقة سيليكون ورأس نحاسي مطلي</td></tr>
+          <tr><td>حرارة العمل</td><td>من -50°م إلى 300°م</td></tr>
+        </table>
+        <ul>
+          <li>المقبض المحدّث يثبت الشفرة بلا اهتزاز، ويناسب نحو 95% من شفرات إصلاح الهواتف.</li>
+          <li>مشبك أفقي مع الظرف العمودي التقليدي، ومصدات جانبية.</li>
+          <li>الاستخدام: سخّن اللوحة الأم ثم أزل اللاصق حول الشريحة. لا تستخدم قوة مفرطة.</li>
+        </ul>
+        <p><a href="#quote" class="btn">استفسر عن 007</a></p>
+      </div>
+
       <div class="cat-section">
         <h3>أدوات إعادة العمل والمستهلكات</h3>
         <p>محطات لحام ومنصات فك اللحام ورؤوس مكواة ومواد قناع اللحام للحام الدقيق.</p>
         <div class="consumables">
           <div class="consumable-card">
             <h4>QianLi 007 Edge Glue Removal (Low-CG Ultra-Stable Handle)</h4>
-            <p>أداة إزالة لاصق الحافة بمقبض منخفض مركز الثقل وثبات عالٍ.</p>
+            <p>شفرة ذهبية مصقولة بسمك 0.12 مم على مقبض 012 iHilt Plus. ظرف بلا اهتزاز، وحرارة العمل من -50 إلى 300°. <a href="#glue-007-ar">المواصفات والصور</a></p>
           </div>
           <div class="consumable-card">
             <h4>QianLi Bumblebee</h4>
