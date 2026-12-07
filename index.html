@@ -156,6 +156,12 @@ h2{font-size:1.9rem;text-align:center;margin-bottom:8px}
 .spot ul{margin:8px 0 14px;padding-inline-start:18px}
 .spot li{margin:4px 0}
 .spot a,.consumable-card a{color:var(--accent)}
+.sheet{width:min(100%,560px);height:auto;display:block;margin:14px auto;border:1px solid var(--border);border-radius:12px;background:#fff}
+.sheet-wide{width:min(100%,920px)}
+.sheet-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0 16px}
+.sheet-row figure{margin:0}
+.sheet-row img{width:100%;height:auto;display:block;border:1px solid var(--border);border-radius:10px;background:#fff}
+.sheet-row figcaption,.sheet-cap{font-size:.8rem;color:var(--muted);text-align:center;margin-top:6px}
 .categories{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
 .cat-card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 3px 10px rgba(0,0,0,.05)}
 .trust-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 28px;margin:20px 0 28px;font-size:.92rem;color:var(--muted)}
@@ -599,6 +605,51 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         <a href="#quote" class="btn">Inquire about the 007</a>
       </div>
 
+      <div class="spot" id="bumblebee">
+        <h3>QianLi 936 Bumblebee Iron Tips</h3>
+        <p class="lead">936-style soldering tips with an oxygen-free copper core. Point, bent, and knife shapes in 0.2 mm, 0.3+ mm, and 0.4+ mm for phone-board repair.</p>
+        <img class="sheet" src="images/bee/hero.jpg" alt="QianLi 936 Bumblebee iron tips">
+        <ul>
+          <li>Five-layer construction: oxygen-free copper core, iron, nickel, chrome, and a tinned protective coating on the working tip.</li>
+          <li>Fast heat-up, high hardness, wear resistance, anti-rust, and a smooth lead-free surface.</li>
+          <li>Nine wholesale SKUs: shapes I, J, and K, each in 0.2 mm, 0.3+ mm, and 0.4+ mm.</li>
+          <li>Current pack is a black Bumblebee blister. Earlier packs were yellow for 0.2 mm, red for 0.3+ mm, and green for 0.4+ mm.</li>
+        </ul>
+        <table class="specs">
+          <tr><td>Brand</td><td>QianLi</td></tr>
+          <tr><td>Name</td><td>936 Bumblebee iron tips</td></tr>
+          <tr><td>Shapes</td><td>I point, J bent, K knife</td></tr>
+          <tr><td>Sizes</td><td>0.2 mm, 0.3+ mm, 0.4+ mm</td></tr>
+          <tr><td>SKUs</td><td>936-I0.2, 936-I0.3+, 936-I0.4+, 936-J0.2, 936-J0.3+, 936-J0.4+, 936-K0.2, 936-K0.3+, 936-K0.4+</td></tr>
+          <tr><td>Core</td><td>Oxygen-free copper</td></tr>
+          <tr><td>Coatings</td><td>Iron, nickel, chrome, tinned protective layer</td></tr>
+          <tr><td>Shank</td><td>6.5 mm outside, 4.0 mm section</td></tr>
+          <tr><td>Tip length</td><td>I 10.5 mm, J 11.5 mm, K 13.5 mm. K edge angle 45°</td></tr>
+          <tr><td>Tip body</td><td>About 31 mm</td></tr>
+          <tr><td>Blister card</td><td>About 94 × 31 mm</td></tr>
+          <tr><td>Color</td><td>Silver, lead-free</td></tr>
+        </table>
+        <table class="specs">
+          <tr><td>I, point</td><td>0.2 mm for jump wire and tight spaces. 0.3+ and 0.4+ for larger joints.</td></tr>
+          <tr><td>J, bent</td><td>Connectors, fine parts, and solder bridges. Larger sizes for bridge repair.</td></tr>
+          <tr><td>K, knife</td><td>Pull welding, vertical soldering, connectors, and glue or paste removal.</td></tr>
+        </table>
+        <img class="sheet-wide sheet" src="images/bee/lineup.jpg" alt="Bumblebee I, J, and K tips">
+        <figure style="margin:0"><img class="sheet" src="images/bee/models.jpg" alt="I, J, and K tips in 0.2 mm, 0.3+ mm, and 0.4+ mm"><figcaption class="sheet-cap">I, J, and K tips in 0.2 mm, 0.3+ mm, and 0.4+ mm</figcaption></figure>
+        <figure style="margin:0"><img class="sheet" src="images/bee/coating.jpg" alt="Copper core with iron, nickel, chrome, and tinned layers"><figcaption class="sheet-cap">Copper core with iron, nickel, chrome, and tinned layers</figcaption></figure>
+        <figure style="margin:0"><img class="sheet" src="images/bee/sizes.jpg" alt="0.2 mm point tip next to a 0.3+ mm tip"><figcaption class="sheet-cap">0.2 mm point tip next to a 0.3+ mm tip</figcaption></figure>
+        <figure style="margin:0"><img class="sheet" src="images/bee/copper.jpg" alt="Oxygen-free copper core for faster heat-up"><figcaption class="sheet-cap">Oxygen-free copper core for faster heat-up</figcaption></figure>
+        <figure style="margin:0"><img class="sheet" src="images/bee/features.jpg" alt="Rapid heating, multi-layer coating, lead-free, anti-oxidation"><figcaption class="sheet-cap">Rapid heating, multi-layer coating, lead-free, anti-oxidation</figcaption></figure>
+        <figure style="margin:0"><img class="sheet" src="images/bee/details.jpg" alt="Blister size about 94 by 31 mm"><figcaption class="sheet-cap">Blister size about 94 by 31 mm</figcaption></figure>
+        <figure style="margin:0"><img class="sheet" src="images/bee/packs.jpg" alt="New black blister and the older color packs"><figcaption class="sheet-cap">New black blister and the older color packs</figcaption></figure>
+        <div class="sheet-row">
+          <figure><img src="images/bee/model-i.jpg" alt="Model I point tip, 10.5 mm"><figcaption>Model I, point, 10.5 mm</figcaption></figure>
+          <figure><img src="images/bee/model-j.jpg" alt="Model J bent tip, 11.5 mm"><figcaption>Model J, bent, 11.5 mm</figcaption></figure>
+          <figure><img src="images/bee/model-k.jpg" alt="Model K knife tip, 13.5 mm, 45 degrees"><figcaption>Model K, knife, 13.5 mm, 45°</figcaption></figure>
+        </div>
+        <a href="#quote" class="btn">Inquire about Bumblebee tips</a>
+      </div>
+
       <div class="cat-section" id="rework-tools">
         <h3>Rework Tools & Consumables</h3>
         <p>Soldering stations, desoldering platforms, iron tips, solder mask supplies, and spot welders for board-level repair. Built for repair shops and distributors.</p>
@@ -608,8 +659,8 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
             <p>Gold hand-polished blade, 0.12 mm thick, on the 012 iHilt Plus low-CG handle. Wrap-around chuck, no wobble. Rated -50°C to 300°C. <a href="#glue-007">Specs and photos</a></p>
           </div>
           <div class="consumable-card">
-            <h4>QianLi Bumblebee</h4>
-            <p>Bumblebee series rework consumable for solder-ball and board repair.</p>
+            <h4>QianLi 936 Bumblebee Iron Tips</h4>
+            <p>936 iron tips in I, J, and K shapes, sizes 0.2 / 0.3+ / 0.4+ mm. Oxygen-free copper core with iron, nickel, chrome, and tinned coatings. <a href="#bumblebee">Specs and photos</a></p>
           </div>
           <div class="consumable-card">
             <h4>QianLi F1X Integrated Smart Desoldering Platform</h4>
@@ -1122,6 +1173,51 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         <p><a href="#quote" class="btn">استفسر عن 007</a></p>
       </div>
 
+      <div class="spot" id="bumblebee-ar">
+        <h3>رؤوس مكواة QianLi 936 Bumblebee</h3>
+        <p class="lead">رؤوس لحام بمقاس 936 وقلب نحاس خالٍ من الأكسجين. أشكال مدببة ومنحنية وسكينة بمقاسات 0.2 و0.3+ و0.4+ مم.</p>
+        <img class="sheet" src="images/bee/hero.jpg" alt="رؤوس مكواة QianLi 936 Bumblebee">
+        <ul>
+          <li>خمس طبقات: قلب نحاس خالٍ من الأكسجين، ثم حديد ونيكل وكروم، وطبقة قصدير واقية على رأس العمل.</li>
+          <li>تسخين سريع وصلابة عالية ومقاومة للتآكل والصدأ، وسطح أملس خالٍ من الرصاص.</li>
+          <li>تسعة موديلات للبيع بالجملة: الأشكال I وJ وK، وكل شكل بمقاس 0.2 و0.3+ و0.4+ مم.</li>
+          <li>العبوة الحالية سوداء. العبوات الأقدم كانت صفراء لـ 0.2 مم، وحمراء لـ 0.3+ مم، وخضراء لـ 0.4+ مم.</li>
+        </ul>
+        <table class="specs">
+          <tr><td>العلامة</td><td>QianLi</td></tr>
+          <tr><td>الاسم</td><td>رؤوس مكواة 936 Bumblebee</td></tr>
+          <tr><td>الأشكال</td><td>I مدبب، J منحني، K سكين</td></tr>
+          <tr><td>المقاسات</td><td>0.2 مم، 0.3+ مم، 0.4+ مم</td></tr>
+          <tr><td>أرقام الموديل</td><td>936-I0.2، 936-I0.3+، 936-I0.4+، 936-J0.2، 936-J0.3+، 936-J0.4+، 936-K0.2، 936-K0.3+، 936-K0.4+</td></tr>
+          <tr><td>القلب</td><td>نحاس خالٍ من الأكسجين</td></tr>
+          <tr><td>الطبقات</td><td>حديد، نيكل، كروم، طبقة قصدير واقية</td></tr>
+          <tr><td>الجسم</td><td>القطر الخارجي 6.5 مم، المقطع 4.0 مم</td></tr>
+          <tr><td>طول الرأس</td><td>I بطول 10.5 مم، J بطول 11.5 مم، K بطول 13.5 مم بزاوية 45°</td></tr>
+          <tr><td>طول القطعة</td><td>حوالي 31 مم</td></tr>
+          <tr><td>بطاقة التعبئة</td><td>حوالي 94 × 31 مم</td></tr>
+          <tr><td>اللون</td><td>فضي، خالٍ من الرصاص</td></tr>
+        </table>
+        <table class="specs">
+          <tr><td>I المدبب</td><td>0.2 مم لسلك القفز والأماكن الضيقة. 0.3+ و0.4+ للمساحات الأكبر.</td></tr>
+          <tr><td>J المنحني</td><td>للموصلات والقطع الدقيقة وجسور القصدير.</td></tr>
+          <tr><td>K السكين</td><td>للسحب واللحام العمودي والموصلات وإزالة اللاصق.</td></tr>
+        </table>
+        <img class="sheet-wide sheet" src="images/bee/lineup.jpg" alt="أشكال I وJ وK">
+        <figure style="margin:0"><img class="sheet" src="images/bee/models.jpg" alt="أشكال I وJ وK بمقاسات 0.2 و0.3+ و0.4+ مم"><figcaption class="sheet-cap">أشكال I وJ وK بمقاسات 0.2 و0.3+ و0.4+ مم</figcaption></figure>
+        <figure style="margin:0"><img class="sheet" src="images/bee/coating.jpg" alt="قلب نحاس مع طبقات الحديد والنيكل والكروم والقصدير"><figcaption class="sheet-cap">قلب نحاس مع طبقات الحديد والنيكل والكروم والقصدير</figcaption></figure>
+        <figure style="margin:0"><img class="sheet" src="images/bee/sizes.jpg" alt="مقارنة رأس 0.2 مم مع 0.3+ مم"><figcaption class="sheet-cap">مقارنة رأس 0.2 مم مع 0.3+ مم</figcaption></figure>
+        <figure style="margin:0"><img class="sheet" src="images/bee/copper.jpg" alt="قلب نحاس خالٍ من الأكسجين لتسخين أسرع"><figcaption class="sheet-cap">قلب نحاس خالٍ من الأكسجين لتسخين أسرع</figcaption></figure>
+        <figure style="margin:0"><img class="sheet" src="images/bee/features.jpg" alt="تسخين سريع وطلاء متعدد الطبقات وخالٍ من الرصاص"><figcaption class="sheet-cap">تسخين سريع وطلاء متعدد الطبقات وخالٍ من الرصاص</figcaption></figure>
+        <figure style="margin:0"><img class="sheet" src="images/bee/details.jpg" alt="مقاس العبوة حوالي 94 في 31 مم"><figcaption class="sheet-cap">مقاس العبوة حوالي 94 في 31 مم</figcaption></figure>
+        <figure style="margin:0"><img class="sheet" src="images/bee/packs.jpg" alt="العبوة السوداء الجديدة والعبوات الملونة القديمة"><figcaption class="sheet-cap">العبوة السوداء الجديدة والعبوات الملونة القديمة</figcaption></figure>
+        <div class="sheet-row">
+          <figure><img src="images/bee/model-i.jpg" alt="موديل I المدبب"><figcaption>موديل I، مدبب، 10.5 مم</figcaption></figure>
+          <figure><img src="images/bee/model-j.jpg" alt="موديل J المنحني"><figcaption>موديل J، منحني، 11.5 مم</figcaption></figure>
+          <figure><img src="images/bee/model-k.jpg" alt="موديل K السكين"><figcaption>موديل K، سكين، 13.5 مم، 45°</figcaption></figure>
+        </div>
+        <p><a href="#quote" class="btn">استفسر عن رؤوس Bumblebee</a></p>
+      </div>
+
       <div class="cat-section">
         <h3>أدوات إعادة العمل والمستهلكات</h3>
         <p>محطات لحام ومنصات فك اللحام ورؤوس مكواة ومواد قناع اللحام للحام الدقيق.</p>
@@ -1131,8 +1227,8 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
             <p>شفرة ذهبية مصقولة بسمك 0.12 مم على مقبض 012 iHilt Plus. ظرف بلا اهتزاز، وحرارة العمل من -50 إلى 300°. <a href="#glue-007-ar">المواصفات والصور</a></p>
           </div>
           <div class="consumable-card">
-            <h4>QianLi Bumblebee</h4>
-            <p>مستهلك من سلسلة Bumblebee لإعادة الكرات وإصلاح اللوحات.</p>
+            <h4>QianLi 936 Bumblebee Iron Tips</h4>
+            <p>رؤوس مكواة 936 بأشكال I وJ وK، مقاسات 0.2 و0.3+ و0.4+ مم. قلب نحاس خالٍ من الأكسجين. <a href="#bumblebee-ar">المواصفات والصور</a></p>
           </div>
           <div class="consumable-card">
             <h4>QianLi F1X Integrated Smart Desoldering Platform</h4>
