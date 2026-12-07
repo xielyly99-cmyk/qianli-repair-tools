@@ -109,6 +109,7 @@
 <style>
 :root{--bg:#f4f8f8;--text:#1a2a2a;--accent:#0c6b6b;--wa:#25d366;--muted:#5a7070;--border:#e2ecec}
 *{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
 body.rtl{direction:rtl;text-align:right;font-family:Tahoma,Arial,sans-serif}
 .container{max-width:1120px;margin:0 auto;padding:0 20px}
@@ -142,7 +143,8 @@ h2{font-size:1.65rem;text-align:center;margin-bottom:8px}
 .consumable-card{background:#fff;border-radius:10px;padding:16px;border:1px solid var(--border)}
 .consumable-card h4{font-size:1.05rem;margin-bottom:6px}
 .consumable-card p{color:var(--muted);font-size:.9rem}
-.spot{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin:0 0 22px;box-shadow:0 4px 18px rgba(0,0,0,.05);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);gap:8px 18px;align-items:start}
+.spot{scroll-margin-top:88px;background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin:0 0 22px;box-shadow:0 4px 18px rgba(0,0,0,.05);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);gap:8px 18px;align-items:start}
+.spot:target{box-shadow:0 0 0 2px var(--accent)}
 .spot-copy{min-width:0}
 .spot h3{font-size:1.28rem;margin-bottom:4px}
 .spot .lead{color:var(--muted);margin-bottom:8px;font-size:.95rem}
@@ -565,6 +567,72 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         <a href="#quote" class="btn" style="margin-top:16px">Inquire about Disassembly Tools</a>
       </div>
 
+      
+
+      <div class="cat-section" id="rework-tools">
+        <h3>Rework Tools & Consumables</h3>
+        <p>Soldering stations, desoldering platforms, iron tips, solder mask supplies, and spot welders for board-level repair. Built for repair shops and distributors.</p>
+        <div class="consumables">
+          <div class="consumable-card">
+            <h4>QianLi 007 Edge Glue Removal (Low-CG Ultra-Stable Handle)</h4>
+            <p>Gold hand-polished blade, 0.12 mm thick, on the 012 iHilt Plus low-CG handle. Wrap-around chuck, no wobble. Rated -50°C to 300°C. <a href="#glue-007">Specs and photos</a></p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi 936 Bumblebee Iron Tips</h4>
+            <p>936 iron tips in I, J, and K shapes, sizes 0.2 / 0.3+ / 0.4+ mm. Oxygen-free copper core with iron, nickel, chrome, and tinned coatings. <a href="#bumblebee">Specs and photos</a></p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi F1X Integrated Smart Desoldering Platform</h4>
+            <p>Integrated platform for controlled desoldering of chips and shields.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi H3T Triple-channel Soldering Station Adapter</h4>
+            <p>Adapter that adds three channels to a soldering station.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi H240 Smart Soldering Station</h4>
+            <p>Smart soldering station for daily micro-soldering on logic boards.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi H400 Smart Soldering Station</h4>
+            <p>Higher-power smart station for shields, connectors, and larger joints.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi HQ3 Iron Cleaner and Sleep Station</h4>
+            <p>Cleans the tip and puts the iron to sleep when it is docked.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Mini 210C Smart Fast-Charge Soldering Iron</h4>
+            <p>Compact 210-series iron with fast heat-up for bench rework.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Portable Spot Welder, Macaron Generation 2</h4>
+            <p>Portable spot welder for battery tab welding, second Macaron generation.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Explosion-proof 24K Gold-plated Solder Foil</h4>
+            <p>Gold-plated foil that shields nearby parts from solder splash.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Solder Mask Repair Green Oil Mesh</h4>
+            <p>Green solder-mask oil and mesh for repairing damaged mask on a board.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Soldering Iron Tip, QL-210 Series</h4>
+            <p>Replacement tips for the QL-210 and Mini 210C irons.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Soldering Iron Handle</h4>
+            <p>Replacement handle for QianLi soldering irons.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Strong Tin Absorption Wire</h4>
+            <p>High-capacity desoldering braid for clearing pads and through-holes.</p>
+          </div>
+        </div>
+        <a href="#quote" class="btn" style="margin-top:16px">Inquire about Rework Tools</a>
+      </div>
+
       <div class="spot" id="glue-007">
       <div class="spot-copy">
 <h3>QianLi 007 Edge Glue Removal</h3>
@@ -652,69 +720,6 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
       </div>
     </div>
 
-      <div class="cat-section" id="rework-tools">
-        <h3>Rework Tools & Consumables</h3>
-        <p>Soldering stations, desoldering platforms, iron tips, solder mask supplies, and spot welders for board-level repair. Built for repair shops and distributors.</p>
-        <div class="consumables">
-          <div class="consumable-card">
-            <h4>QianLi 007 Edge Glue Removal (Low-CG Ultra-Stable Handle)</h4>
-            <p>Gold hand-polished blade, 0.12 mm thick, on the 012 iHilt Plus low-CG handle. Wrap-around chuck, no wobble. Rated -50°C to 300°C. <a href="#glue-007">Specs and photos</a></p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi 936 Bumblebee Iron Tips</h4>
-            <p>936 iron tips in I, J, and K shapes, sizes 0.2 / 0.3+ / 0.4+ mm. Oxygen-free copper core with iron, nickel, chrome, and tinned coatings. <a href="#bumblebee">Specs and photos</a></p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi F1X Integrated Smart Desoldering Platform</h4>
-            <p>Integrated platform for controlled desoldering of chips and shields.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi H3T Triple-channel Soldering Station Adapter</h4>
-            <p>Adapter that adds three channels to a soldering station.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi H240 Smart Soldering Station</h4>
-            <p>Smart soldering station for daily micro-soldering on logic boards.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi H400 Smart Soldering Station</h4>
-            <p>Higher-power smart station for shields, connectors, and larger joints.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi HQ3 Iron Cleaner and Sleep Station</h4>
-            <p>Cleans the tip and puts the iron to sleep when it is docked.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Mini 210C Smart Fast-Charge Soldering Iron</h4>
-            <p>Compact 210-series iron with fast heat-up for bench rework.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Portable Spot Welder, Macaron Generation 2</h4>
-            <p>Portable spot welder for battery tab welding, second Macaron generation.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Explosion-proof 24K Gold-plated Solder Foil</h4>
-            <p>Gold-plated foil that shields nearby parts from solder splash.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Solder Mask Repair Green Oil Mesh</h4>
-            <p>Green solder-mask oil and mesh for repairing damaged mask on a board.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Soldering Iron Tip, QL-210 Series</h4>
-            <p>Replacement tips for the QL-210 and Mini 210C irons.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Soldering Iron Handle</h4>
-            <p>Replacement handle for QianLi soldering irons.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Strong Tin Absorption Wire</h4>
-            <p>High-capacity desoldering braid for clearing pads and through-holes.</p>
-          </div>
-        </div>
-        <a href="#quote" class="btn" style="margin-top:16px">Inquire about Rework Tools</a>
-      </div>
     </div>
   </section>
 
@@ -1137,6 +1142,72 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         <p style="text-align:center;margin-top:16px"><a href="#quote" class="btn">استفسر عن أدوات التفكيك</a></p>
       </div>
 
+      
+
+      <div class="cat-section">
+        <h3>أدوات إعادة العمل والمستهلكات</h3>
+        <p>محطات لحام ومنصات فك اللحام ورؤوس مكواة ومواد قناع اللحام للحام الدقيق.</p>
+        <div class="consumables">
+          <div class="consumable-card">
+            <h4>QianLi 007 Edge Glue Removal (Low-CG Ultra-Stable Handle)</h4>
+            <p>شفرة ذهبية مصقولة بسمك 0.12 مم على مقبض 012 iHilt Plus. ظرف بلا اهتزاز، وحرارة العمل من -50 إلى 300°. <a href="#glue-007-ar">المواصفات والصور</a></p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi 936 Bumblebee Iron Tips</h4>
+            <p>رؤوس مكواة 936 بأشكال I وJ وK، مقاسات 0.2 و0.3+ و0.4+ مم. قلب نحاس خالٍ من الأكسجين. <a href="#bumblebee-ar">المواصفات والصور</a></p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi F1X Integrated Smart Desoldering Platform</h4>
+            <p>منصة متكاملة لفك لحام الرقائق والدروع بتحكم أدق.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi H3T Triple-channel Soldering Station Adapter</h4>
+            <p>محول يضيف ثلاث قنوات لمحطة اللحام.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi H240 Smart Soldering Station</h4>
+            <p>محطة لحام ذكية للحام الدقيق اليومي على اللوحات.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi H400 Smart Soldering Station</h4>
+            <p>محطة لحام ذكية بقدرة أعلى للدروع والوصلات.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi HQ3 Iron Cleaner and Sleep Station</h4>
+            <p>تنظف رأس المكواة وتدخلها وضع السكون عند الإرجاع.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Mini 210C Smart Fast-Charge Soldering Iron</h4>
+            <p>مكواة 210 مدمجة بتسخين سريع لأعمال الإصلاح.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Portable Spot Welder, Macaron Generation 2</h4>
+            <p>ماكينة لحام نقطي محمولة للجيل الثاني، لألسنة البطارية.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Explosion-proof 24K Gold-plated Solder Foil</h4>
+            <p>رقاقة مطلية بالذهب عيار 24 لحماية الأجزاء المجاورة من تناثر القصدير.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Solder Mask Repair Green Oil Mesh</h4>
+            <p>شبكة وزيت أخضر لإصلاح قناع اللحام التالف.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Soldering Iron Tip, QL-210 Series</h4>
+            <p>رؤوس بديلة لسلسلة QL-210 ومكواة Mini 210C.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Soldering Iron Handle</h4>
+            <p>مقبض بديل لمكاوي لحام QianLi.</p>
+          </div>
+          <div class="consumable-card">
+            <h4>QianLi Strong Tin Absorption Wire</h4>
+            <p>سلك امتصاص قصدير عالي السعة لتنظيف الوسادات.</p>
+          </div>
+        </div>
+        <p style="text-align:center;margin-top:16px"><a href="#quote" class="btn">استفسر عن أدوات إعادة العمل</a></p>
+      </div>
+
       <div class="spot" id="glue-007-ar">
       <div class="spot-copy">
 <h3>QianLi 007 لإزالة لاصق الحافة</h3>
@@ -1224,69 +1295,6 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
       </div>
     </div>
 
-      <div class="cat-section">
-        <h3>أدوات إعادة العمل والمستهلكات</h3>
-        <p>محطات لحام ومنصات فك اللحام ورؤوس مكواة ومواد قناع اللحام للحام الدقيق.</p>
-        <div class="consumables">
-          <div class="consumable-card">
-            <h4>QianLi 007 Edge Glue Removal (Low-CG Ultra-Stable Handle)</h4>
-            <p>شفرة ذهبية مصقولة بسمك 0.12 مم على مقبض 012 iHilt Plus. ظرف بلا اهتزاز، وحرارة العمل من -50 إلى 300°. <a href="#glue-007-ar">المواصفات والصور</a></p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi 936 Bumblebee Iron Tips</h4>
-            <p>رؤوس مكواة 936 بأشكال I وJ وK، مقاسات 0.2 و0.3+ و0.4+ مم. قلب نحاس خالٍ من الأكسجين. <a href="#bumblebee-ar">المواصفات والصور</a></p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi F1X Integrated Smart Desoldering Platform</h4>
-            <p>منصة متكاملة لفك لحام الرقائق والدروع بتحكم أدق.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi H3T Triple-channel Soldering Station Adapter</h4>
-            <p>محول يضيف ثلاث قنوات لمحطة اللحام.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi H240 Smart Soldering Station</h4>
-            <p>محطة لحام ذكية للحام الدقيق اليومي على اللوحات.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi H400 Smart Soldering Station</h4>
-            <p>محطة لحام ذكية بقدرة أعلى للدروع والوصلات.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi HQ3 Iron Cleaner and Sleep Station</h4>
-            <p>تنظف رأس المكواة وتدخلها وضع السكون عند الإرجاع.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Mini 210C Smart Fast-Charge Soldering Iron</h4>
-            <p>مكواة 210 مدمجة بتسخين سريع لأعمال الإصلاح.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Portable Spot Welder, Macaron Generation 2</h4>
-            <p>ماكينة لحام نقطي محمولة للجيل الثاني، لألسنة البطارية.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Explosion-proof 24K Gold-plated Solder Foil</h4>
-            <p>رقاقة مطلية بالذهب عيار 24 لحماية الأجزاء المجاورة من تناثر القصدير.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Solder Mask Repair Green Oil Mesh</h4>
-            <p>شبكة وزيت أخضر لإصلاح قناع اللحام التالف.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Soldering Iron Tip, QL-210 Series</h4>
-            <p>رؤوس بديلة لسلسلة QL-210 ومكواة Mini 210C.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Soldering Iron Handle</h4>
-            <p>مقبض بديل لمكاوي لحام QianLi.</p>
-          </div>
-          <div class="consumable-card">
-            <h4>QianLi Strong Tin Absorption Wire</h4>
-            <p>سلك امتصاص قصدير عالي السعة لتنظيف الوسادات.</p>
-          </div>
-        </div>
-        <p style="text-align:center;margin-top:16px"><a href="#quote" class="btn">استفسر عن أدوات إعادة العمل</a></p>
-      </div>
     </div>
   </section>
 
