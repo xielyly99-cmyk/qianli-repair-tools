@@ -120,48 +120,46 @@ header .container{display:flex;justify-content:space-between;align-items:center;
 .lang-btn{background:transparent;border:1px solid var(--border);padding:6px 12px;border-radius:6px;cursor:pointer}
 .lang-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
 .header-cta{background:var(--accent);color:#fff;padding:9px 18px;border-radius:6px;text-decoration:none;font-weight:600}
-.hero{padding:70px 0 50px;text-align:center;background:linear-gradient(180deg,#e6f3f3,var(--bg))}
+.hero{padding:42px 0 28px;text-align:center;background:linear-gradient(180deg,#e6f3f3,var(--bg))}
 .hero h1{font-size:2.3rem;font-weight:700;line-height:1.2;margin-bottom:14px}
 .hero .lead{font-size:1.12rem;color:var(--muted);max-width:780px;margin:0 auto 24px}
 .btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-weight:600;margin:6px}
 .btn-wa{background:var(--wa)}
-section{padding:56px 0}
-h2{font-size:1.9rem;text-align:center;margin-bottom:8px}
-.section-sub{text-align:center;color:var(--muted);margin-bottom:36px;max-width:720px;margin-left:auto;margin-right:auto}
+section{padding:36px 0}
+h2{font-size:1.65rem;text-align:center;margin-bottom:8px}
+.section-sub{text-align:center;color:var(--muted);margin-bottom:22px;max-width:720px;margin-left:auto;margin-right:auto}
 .product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px;margin-bottom:48px}
 .product-card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.06);border:1px solid var(--border)}
-.product-card img{width:100%;height:210px;object-fit:contain;background:#fafafa;padding:8px}
+.product-card img{width:100%;height:168px;object-fit:contain;background:#fafafa;padding:8px}
 .product-card .info{padding:18px 20px 22px}
 .product-card h3{font-size:1.15rem;margin-bottom:6px}
 .product-card p{color:var(--muted);font-size:.94rem}
 .tag{display:inline-block;background:#e6f3f3;color:var(--accent);font-size:.75rem;font-weight:600;padding:3px 9px;border-radius:20px;margin-bottom:8px}
-.cat-section{margin-bottom:48px}
+.cat-section{margin-bottom:26px}
 .cat-section h3{font-size:1.4rem;margin-bottom:12px;color:var(--accent)}
 .cat-section p{margin-bottom:10px}
 .consumables{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:16px}
 .consumable-card{background:#fff;border-radius:10px;padding:16px;border:1px solid var(--border)}
 .consumable-card h4{font-size:1.05rem;margin-bottom:6px}
 .consumable-card p{color:var(--muted);font-size:.9rem}
-.spot{background:#fff;border:1px solid var(--border);border-radius:14px;padding:22px 22px 26px;margin:8px 0 36px;box-shadow:0 4px 18px rgba(0,0,0,.05)}
-.spot h3{font-size:1.45rem;margin-bottom:6px}
-.spot .lead{color:var(--muted);margin-bottom:14px}
-.spot-hero{width:100%;max-height:560px;object-fit:contain;background:#f7f7f7;border-radius:12px;border:1px solid var(--border);display:block}
-.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:14px 0}
-.gallery figure{margin:0;background:#fff;border:1px solid var(--border);border-radius:10px;overflow:hidden}
-.gallery img{width:100%;height:210px;object-fit:contain;background:#fafafa;display:block}
-.gallery figcaption{font-size:.8rem;color:var(--muted);padding:6px 8px 8px}
-.specs{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:.95rem}
-.specs td{border-bottom:1px solid var(--border);padding:8px 10px;vertical-align:top}
-.specs td:first-child{color:var(--muted);width:46%}
-.spot ul{margin:8px 0 14px;padding-inline-start:18px}
-.spot li{margin:4px 0}
+.spot{background:#fff;border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin:0 0 22px;box-shadow:0 4px 18px rgba(0,0,0,.05);display:grid;grid-template-columns:minmax(0,1.15fr) minmax(250px,.85fr);gap:8px 18px;align-items:start}
+.spot-copy{min-width:0}
+.spot h3{font-size:1.28rem;margin-bottom:4px}
+.spot .lead{color:var(--muted);margin-bottom:8px;font-size:.95rem}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;align-content:start}
+.gallery figure{margin:0;background:#fff;border:1px solid var(--border);border-radius:8px;overflow:hidden}
+.gallery img{width:100%;height:104px;object-fit:contain;background:#f6f7f7;display:block;cursor:zoom-in}
+.gallery figcaption{font-size:.7rem;color:var(--muted);padding:3px 6px 5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.specs{width:100%;border-collapse:collapse;margin:6px 0 10px;font-size:.88rem}
+.specs td{border-bottom:1px solid var(--border);padding:5px 8px;vertical-align:top}
+.specs td:first-child{color:var(--muted);width:34%}
+.spot ul{margin:4px 0 8px;padding-inline-start:18px}
+.spot li{margin:2px 0;font-size:.92rem}
 .spot a,.consumable-card a{color:var(--accent)}
-.sheet{width:min(100%,560px);height:auto;display:block;margin:14px auto;border:1px solid var(--border);border-radius:12px;background:#fff}
-.sheet-wide{width:min(100%,920px)}
-.sheet-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0 16px}
-.sheet-row figure{margin:0}
-.sheet-row img{width:100%;height:auto;display:block;border:1px solid var(--border);border-radius:10px;background:#fff}
-.sheet-row figcaption,.sheet-cap{font-size:.8rem;color:var(--muted);text-align:center;margin-top:6px}
+#lightbox{position:fixed;inset:0;background:rgba(10,16,16,.88);z-index:400;display:flex;align-items:center;justify-content:center;padding:24px}
+#lightbox[hidden]{display:none}
+#lightbox img{max-width:min(980px,100%);max-height:88vh;object-fit:contain;background:#fff;border-radius:10px}
+#lightbox-close{position:absolute;top:10px;inset-inline-end:14px;background:transparent;border:0;color:#fff;font-size:2rem;line-height:1;cursor:pointer}
 .categories{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
 .cat-card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 3px 10px rgba(0,0,0,.05)}
 .trust-bar{display:flex;flex-wrap:wrap;justify-content:center;gap:16px 28px;margin:20px 0 28px;font-size:.92rem;color:var(--muted)}
@@ -174,7 +172,7 @@ h2{font-size:1.9rem;text-align:center;margin-bottom:8px}
 .lang-content{display:none}
 .lang-content.active{display:block}
 footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-size:.88rem}
-@media(max-width:768px){.hero h1{font-size:1.7rem}.logo{font-size:1.5rem}}
+@media(max-width:860px){.spot{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(auto-fill,minmax(132px,1fr))}.hero h1{font-size:1.7rem}.logo{font-size:1.5rem}}
 </style>
 </head>
 <body>
@@ -568,21 +566,9 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
       </div>
 
       <div class="spot" id="glue-007">
-        <h3>QianLi 007 Edge Glue Removal</h3>
+      <div class="spot-copy">
+<h3>QianLi 007 Edge Glue Removal</h3>
         <p class="lead">Low-CG ultra-stable handle on the 012 iHilt Plus. Hand-polished gold blades for clearing underfill and edge glue around chips after the board is heated.</p>
-        <img class="spot-hero" src="images/007/hero.jpg" alt="QianLi 007 Edge Glue Removal with low center-of-gravity handle">
-        <div class="gallery">
-            <figure><img src="images/007/box.jpg" alt="Retail box, 007 edge glue remover"><figcaption>Retail box, 007 edge glue remover</figcaption></figure>
-            <figure><img src="images/007/showcase.jpg" alt="012 iHilt Plus handles and gold 007 blades"><figcaption>012 iHilt Plus handles and gold 007 blades</figcaption></figure>
-            <figure><img src="images/007/specs.jpg" alt="Package and blade dimensions"><figcaption>Package and blade dimensions</figcaption></figure>
-            <figure><img src="images/007/handle.jpg" alt="Aluminum-alloy low-CG handle"><figcaption>Aluminum-alloy low-CG handle</figcaption></figure>
-            <figure><img src="images/007/chuck.jpg" alt="Wrap-around ultra-stable chuck"><figcaption>Wrap-around ultra-stable chuck</figcaption></figure>
-            <figure><img src="images/007/blade.jpg" alt="Hand-polished blade, 0.1 mm tip"><figcaption>Hand-polished blade, 0.1 mm tip</figcaption></figure>
-            <figure><img src="images/007/use.jpg" alt="Clear adhesive around the chip"><figcaption>Clear adhesive around the chip</figcaption></figure>
-            <figure><img src="images/007/blades.jpg" alt="Gold blade shapes for edge glue"><figcaption>Gold blade shapes for edge glue</figcaption></figure>
-            <figure><img src="images/007/materials.jpg" alt="Handle stock and blade steel"><figcaption>Handle stock and blade steel</figcaption></figure>
-            <figure><img src="images/007/laser.jpg" alt="Laser-cut blade edges"><figcaption>Laser-cut blade edges</figcaption></figure>
-        </div>
         <table class="specs">
           <tr><td>Brand</td><td>QianLi</td></tr>
           <tr><td>Model</td><td>007 Edge Glue Removal (Low-CG Ultra-Stable Handle)</td></tr>
@@ -604,11 +590,25 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         </ul>
         <a href="#quote" class="btn">Inquire about the 007</a>
       </div>
+      <div class="gallery">
+          <figure><img src="images/007/hero.jpg" alt="QianLi 007 Edge Glue Removal with low center-of-gravity handle"><figcaption>QianLi 007 Edge Glue Removal with low center-of-gravity handle</figcaption></figure>
+          <figure><img src="images/007/box.jpg" alt="Retail box, 007 edge glue remover"><figcaption>Retail box, 007 edge glue remover</figcaption></figure>
+          <figure><img src="images/007/showcase.jpg" alt="012 iHilt Plus handles and gold 007 blades"><figcaption>012 iHilt Plus handles and gold 007 blades</figcaption></figure>
+          <figure><img src="images/007/specs.jpg" alt="Package and blade dimensions"><figcaption>Package and blade dimensions</figcaption></figure>
+          <figure><img src="images/007/handle.jpg" alt="Aluminum-alloy low-CG handle"><figcaption>Aluminum-alloy low-CG handle</figcaption></figure>
+          <figure><img src="images/007/chuck.jpg" alt="Wrap-around ultra-stable chuck"><figcaption>Wrap-around ultra-stable chuck</figcaption></figure>
+          <figure><img src="images/007/blade.jpg" alt="Hand-polished blade, 0.1 mm tip"><figcaption>Hand-polished blade, 0.1 mm tip</figcaption></figure>
+          <figure><img src="images/007/use.jpg" alt="Clear adhesive around the chip"><figcaption>Clear adhesive around the chip</figcaption></figure>
+          <figure><img src="images/007/blades.jpg" alt="Gold blade shapes for edge glue"><figcaption>Gold blade shapes for edge glue</figcaption></figure>
+          <figure><img src="images/007/materials.jpg" alt="Handle stock and blade steel"><figcaption>Handle stock and blade steel</figcaption></figure>
+          <figure><img src="images/007/laser.jpg" alt="Laser-cut blade edges"><figcaption>Laser-cut blade edges</figcaption></figure>
+      </div>
+    </div>
 
       <div class="spot" id="bumblebee">
-        <h3>QianLi 936 Bumblebee Iron Tips</h3>
+      <div class="spot-copy">
+<h3>QianLi 936 Bumblebee Iron Tips</h3>
         <p class="lead">936-style soldering tips with an oxygen-free copper core. Point, bent, and knife shapes in 0.2 mm, 0.3+ mm, and 0.4+ mm for phone-board repair.</p>
-        <img class="sheet" src="images/bee/hero.jpg" alt="QianLi 936 Bumblebee iron tips">
         <ul>
           <li>Five-layer construction: oxygen-free copper core, iron, nickel, chrome, and a tinned protective coating on the working tip.</li>
           <li>Fast heat-up, high hardness, wear resistance, anti-rust, and a smooth lead-free surface.</li>
@@ -634,21 +634,23 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
           <tr><td>J, bent</td><td>Connectors, fine parts, and solder bridges. Larger sizes for bridge repair.</td></tr>
           <tr><td>K, knife</td><td>Pull welding, vertical soldering, connectors, and glue or paste removal.</td></tr>
         </table>
-        <img class="sheet-wide sheet" src="images/bee/lineup.jpg" alt="Bumblebee I, J, and K tips">
-        <figure style="margin:0"><img class="sheet" src="images/bee/models.jpg" alt="I, J, and K tips in 0.2 mm, 0.3+ mm, and 0.4+ mm"><figcaption class="sheet-cap">I, J, and K tips in 0.2 mm, 0.3+ mm, and 0.4+ mm</figcaption></figure>
-        <figure style="margin:0"><img class="sheet" src="images/bee/coating.jpg" alt="Copper core with iron, nickel, chrome, and tinned layers"><figcaption class="sheet-cap">Copper core with iron, nickel, chrome, and tinned layers</figcaption></figure>
-        <figure style="margin:0"><img class="sheet" src="images/bee/sizes.jpg" alt="0.2 mm point tip next to a 0.3+ mm tip"><figcaption class="sheet-cap">0.2 mm point tip next to a 0.3+ mm tip</figcaption></figure>
-        <figure style="margin:0"><img class="sheet" src="images/bee/copper.jpg" alt="Oxygen-free copper core for faster heat-up"><figcaption class="sheet-cap">Oxygen-free copper core for faster heat-up</figcaption></figure>
-        <figure style="margin:0"><img class="sheet" src="images/bee/features.jpg" alt="Rapid heating, multi-layer coating, lead-free, anti-oxidation"><figcaption class="sheet-cap">Rapid heating, multi-layer coating, lead-free, anti-oxidation</figcaption></figure>
-        <figure style="margin:0"><img class="sheet" src="images/bee/details.jpg" alt="Blister size about 94 by 31 mm"><figcaption class="sheet-cap">Blister size about 94 by 31 mm</figcaption></figure>
-        <figure style="margin:0"><img class="sheet" src="images/bee/packs.jpg" alt="New black blister and the older color packs"><figcaption class="sheet-cap">New black blister and the older color packs</figcaption></figure>
-        <div class="sheet-row">
-          <figure><img src="images/bee/model-i.jpg" alt="Model I point tip, 10.5 mm"><figcaption>Model I, point, 10.5 mm</figcaption></figure>
-          <figure><img src="images/bee/model-j.jpg" alt="Model J bent tip, 11.5 mm"><figcaption>Model J, bent, 11.5 mm</figcaption></figure>
-          <figure><img src="images/bee/model-k.jpg" alt="Model K knife tip, 13.5 mm, 45 degrees"><figcaption>Model K, knife, 13.5 mm, 45°</figcaption></figure>
-        </div>
         <a href="#quote" class="btn">Inquire about Bumblebee tips</a>
       </div>
+      <div class="gallery">
+          <figure><img src="images/bee/hero.jpg" alt="QianLi 936 Bumblebee iron tips"><figcaption>QianLi 936 Bumblebee iron tips</figcaption></figure>
+          <figure><img src="images/bee/lineup.jpg" alt="Bumblebee I, J, and K tips"><figcaption>Bumblebee I, J, and K tips</figcaption></figure>
+          <figure><img src="images/bee/models.jpg" alt="I, J, and K tips in 0.2 mm, 0.3+ mm, and 0.4+ mm"><figcaption>I, J, and K tips in 0.2 mm, 0.3+ mm, and 0.4+ mm</figcaption></figure>
+          <figure><img src="images/bee/coating.jpg" alt="Copper core with iron, nickel, chrome, and tinned layers"><figcaption>Copper core with iron, nickel, chrome, and tinned layers</figcaption></figure>
+          <figure><img src="images/bee/sizes.jpg" alt="0.2 mm point tip next to a 0.3+ mm tip"><figcaption>0.2 mm point tip next to a 0.3+ mm tip</figcaption></figure>
+          <figure><img src="images/bee/copper.jpg" alt="Oxygen-free copper core for faster heat-up"><figcaption>Oxygen-free copper core for faster heat-up</figcaption></figure>
+          <figure><img src="images/bee/features.jpg" alt="Rapid heating, multi-layer coating, lead-free, anti-oxidation"><figcaption>Rapid heating, multi-layer coating, lead-free, anti-oxidation</figcaption></figure>
+          <figure><img src="images/bee/details.jpg" alt="Blister size about 94 by 31 mm"><figcaption>Blister size about 94 by 31 mm</figcaption></figure>
+          <figure><img src="images/bee/packs.jpg" alt="New black blister and the older color packs"><figcaption>New black blister and the older color packs</figcaption></figure>
+          <figure><img src="images/bee/model-i.jpg" alt="Model I point tip, 10.5 mm"><figcaption>Model I point tip, 10.5 mm</figcaption></figure>
+          <figure><img src="images/bee/model-j.jpg" alt="Model J bent tip, 11.5 mm"><figcaption>Model J bent tip, 11.5 mm</figcaption></figure>
+          <figure><img src="images/bee/model-k.jpg" alt="Model K knife tip, 13.5 mm, 45 degrees"><figcaption>Model K knife tip, 13.5 mm, 45 degrees</figcaption></figure>
+      </div>
+    </div>
 
       <div class="cat-section" id="rework-tools">
         <h3>Rework Tools & Consumables</h3>
@@ -1136,21 +1138,9 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
       </div>
 
       <div class="spot" id="glue-007-ar">
-        <h3>QianLi 007 لإزالة لاصق الحافة</h3>
+      <div class="spot-copy">
+<h3>QianLi 007 لإزالة لاصق الحافة</h3>
         <p class="lead">مقبض 012 iHilt Plus منخفض مركز الثقل. شفرات ذهبية مصقولة يدوياً لإزالة اللاصق حول الشريحة بعد تسخين اللوحة.</p>
-        <img class="spot-hero" src="images/007/hero.jpg" alt="QianLi 007 لإزالة لاصق الحافة">
-        <div class="gallery">
-            <figure><img src="images/007/box.jpg" alt="علبة 007 لإزالة لاصق الحافة"><figcaption>علبة 007 لإزالة لاصق الحافة</figcaption></figure>
-            <figure><img src="images/007/showcase.jpg" alt="مقبض 012 iHilt Plus وشفرات 007 الذهبية"><figcaption>مقبض 012 iHilt Plus وشفرات 007 الذهبية</figcaption></figure>
-            <figure><img src="images/007/specs.jpg" alt="أبعاد العبوة والشفرة"><figcaption>أبعاد العبوة والشفرة</figcaption></figure>
-            <figure><img src="images/007/handle.jpg" alt="مقبض سبائك الألومنيوم منخفض مركز الثقل"><figcaption>مقبض سبائك الألومنيوم منخفض مركز الثقل</figcaption></figure>
-            <figure><img src="images/007/chuck.jpg" alt="ظرف لفّ محيط ثابت"><figcaption>ظرف لفّ محيط ثابت</figcaption></figure>
-            <figure><img src="images/007/blade.jpg" alt="شفرة مصقولة يدوياً، طرف 0.1 مم"><figcaption>شفرة مصقولة يدوياً، طرف 0.1 مم</figcaption></figure>
-            <figure><img src="images/007/use.jpg" alt="إزالة اللاصق حول الشريحة"><figcaption>إزالة اللاصق حول الشريحة</figcaption></figure>
-            <figure><img src="images/007/blades.jpg" alt="أشكال الشفرة الذهبية"><figcaption>أشكال الشفرة الذهبية</figcaption></figure>
-            <figure><img src="images/007/materials.jpg" alt="خامة المقبض والفولاذ"><figcaption>خامة المقبض والفولاذ</figcaption></figure>
-            <figure><img src="images/007/laser.jpg" alt="حواف مقطوعة بالليزر"><figcaption>حواف مقطوعة بالليزر</figcaption></figure>
-        </div>
         <table class="specs">
           <tr><td>العلامة</td><td>QianLi</td></tr>
           <tr><td>الطراز</td><td>007 Edge Glue Removal (Low-CG Ultra-Stable Handle)</td></tr>
@@ -1172,11 +1162,25 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         </ul>
         <p><a href="#quote" class="btn">استفسر عن 007</a></p>
       </div>
+      <div class="gallery">
+          <figure><img src="images/007/hero.jpg" alt="QianLi 007 لإزالة لاصق الحافة"><figcaption>QianLi 007 لإزالة لاصق الحافة</figcaption></figure>
+          <figure><img src="images/007/box.jpg" alt="علبة 007 لإزالة لاصق الحافة"><figcaption>علبة 007 لإزالة لاصق الحافة</figcaption></figure>
+          <figure><img src="images/007/showcase.jpg" alt="مقبض 012 iHilt Plus وشفرات 007 الذهبية"><figcaption>مقبض 012 iHilt Plus وشفرات 007 الذهبية</figcaption></figure>
+          <figure><img src="images/007/specs.jpg" alt="أبعاد العبوة والشفرة"><figcaption>أبعاد العبوة والشفرة</figcaption></figure>
+          <figure><img src="images/007/handle.jpg" alt="مقبض سبائك الألومنيوم منخفض مركز الثقل"><figcaption>مقبض سبائك الألومنيوم منخفض مركز الثقل</figcaption></figure>
+          <figure><img src="images/007/chuck.jpg" alt="ظرف لفّ محيط ثابت"><figcaption>ظرف لفّ محيط ثابت</figcaption></figure>
+          <figure><img src="images/007/blade.jpg" alt="شفرة مصقولة يدوياً، طرف 0.1 مم"><figcaption>شفرة مصقولة يدوياً، طرف 0.1 مم</figcaption></figure>
+          <figure><img src="images/007/use.jpg" alt="إزالة اللاصق حول الشريحة"><figcaption>إزالة اللاصق حول الشريحة</figcaption></figure>
+          <figure><img src="images/007/blades.jpg" alt="أشكال الشفرة الذهبية"><figcaption>أشكال الشفرة الذهبية</figcaption></figure>
+          <figure><img src="images/007/materials.jpg" alt="خامة المقبض والفولاذ"><figcaption>خامة المقبض والفولاذ</figcaption></figure>
+          <figure><img src="images/007/laser.jpg" alt="حواف مقطوعة بالليزر"><figcaption>حواف مقطوعة بالليزر</figcaption></figure>
+      </div>
+    </div>
 
       <div class="spot" id="bumblebee-ar">
-        <h3>رؤوس مكواة QianLi 936 Bumblebee</h3>
+      <div class="spot-copy">
+<h3>رؤوس مكواة QianLi 936 Bumblebee</h3>
         <p class="lead">رؤوس لحام بمقاس 936 وقلب نحاس خالٍ من الأكسجين. أشكال مدببة ومنحنية وسكينة بمقاسات 0.2 و0.3+ و0.4+ مم.</p>
-        <img class="sheet" src="images/bee/hero.jpg" alt="رؤوس مكواة QianLi 936 Bumblebee">
         <ul>
           <li>خمس طبقات: قلب نحاس خالٍ من الأكسجين، ثم حديد ونيكل وكروم، وطبقة قصدير واقية على رأس العمل.</li>
           <li>تسخين سريع وصلابة عالية ومقاومة للتآكل والصدأ، وسطح أملس خالٍ من الرصاص.</li>
@@ -1202,21 +1206,23 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
           <tr><td>J المنحني</td><td>للموصلات والقطع الدقيقة وجسور القصدير.</td></tr>
           <tr><td>K السكين</td><td>للسحب واللحام العمودي والموصلات وإزالة اللاصق.</td></tr>
         </table>
-        <img class="sheet-wide sheet" src="images/bee/lineup.jpg" alt="أشكال I وJ وK">
-        <figure style="margin:0"><img class="sheet" src="images/bee/models.jpg" alt="أشكال I وJ وK بمقاسات 0.2 و0.3+ و0.4+ مم"><figcaption class="sheet-cap">أشكال I وJ وK بمقاسات 0.2 و0.3+ و0.4+ مم</figcaption></figure>
-        <figure style="margin:0"><img class="sheet" src="images/bee/coating.jpg" alt="قلب نحاس مع طبقات الحديد والنيكل والكروم والقصدير"><figcaption class="sheet-cap">قلب نحاس مع طبقات الحديد والنيكل والكروم والقصدير</figcaption></figure>
-        <figure style="margin:0"><img class="sheet" src="images/bee/sizes.jpg" alt="مقارنة رأس 0.2 مم مع 0.3+ مم"><figcaption class="sheet-cap">مقارنة رأس 0.2 مم مع 0.3+ مم</figcaption></figure>
-        <figure style="margin:0"><img class="sheet" src="images/bee/copper.jpg" alt="قلب نحاس خالٍ من الأكسجين لتسخين أسرع"><figcaption class="sheet-cap">قلب نحاس خالٍ من الأكسجين لتسخين أسرع</figcaption></figure>
-        <figure style="margin:0"><img class="sheet" src="images/bee/features.jpg" alt="تسخين سريع وطلاء متعدد الطبقات وخالٍ من الرصاص"><figcaption class="sheet-cap">تسخين سريع وطلاء متعدد الطبقات وخالٍ من الرصاص</figcaption></figure>
-        <figure style="margin:0"><img class="sheet" src="images/bee/details.jpg" alt="مقاس العبوة حوالي 94 في 31 مم"><figcaption class="sheet-cap">مقاس العبوة حوالي 94 في 31 مم</figcaption></figure>
-        <figure style="margin:0"><img class="sheet" src="images/bee/packs.jpg" alt="العبوة السوداء الجديدة والعبوات الملونة القديمة"><figcaption class="sheet-cap">العبوة السوداء الجديدة والعبوات الملونة القديمة</figcaption></figure>
-        <div class="sheet-row">
-          <figure><img src="images/bee/model-i.jpg" alt="موديل I المدبب"><figcaption>موديل I، مدبب، 10.5 مم</figcaption></figure>
-          <figure><img src="images/bee/model-j.jpg" alt="موديل J المنحني"><figcaption>موديل J، منحني، 11.5 مم</figcaption></figure>
-          <figure><img src="images/bee/model-k.jpg" alt="موديل K السكين"><figcaption>موديل K، سكين، 13.5 مم، 45°</figcaption></figure>
-        </div>
         <p><a href="#quote" class="btn">استفسر عن رؤوس Bumblebee</a></p>
       </div>
+      <div class="gallery">
+          <figure><img src="images/bee/hero.jpg" alt="رؤوس مكواة QianLi 936 Bumblebee"><figcaption>رؤوس مكواة QianLi 936 Bumblebee</figcaption></figure>
+          <figure><img src="images/bee/lineup.jpg" alt="أشكال I وJ وK"><figcaption>أشكال I وJ وK</figcaption></figure>
+          <figure><img src="images/bee/models.jpg" alt="أشكال I وJ وK بمقاسات 0.2 و0.3+ و0.4+ مم"><figcaption>أشكال I وJ وK بمقاسات 0.2 و0.3+ و0.4+ مم</figcaption></figure>
+          <figure><img src="images/bee/coating.jpg" alt="قلب نحاس مع طبقات الحديد والنيكل والكروم والقصدير"><figcaption>قلب نحاس مع طبقات الحديد والنيكل والكروم والقصدير</figcaption></figure>
+          <figure><img src="images/bee/sizes.jpg" alt="مقارنة رأس 0.2 مم مع 0.3+ مم"><figcaption>مقارنة رأس 0.2 مم مع 0.3+ مم</figcaption></figure>
+          <figure><img src="images/bee/copper.jpg" alt="قلب نحاس خالٍ من الأكسجين لتسخين أسرع"><figcaption>قلب نحاس خالٍ من الأكسجين لتسخين أسرع</figcaption></figure>
+          <figure><img src="images/bee/features.jpg" alt="تسخين سريع وطلاء متعدد الطبقات وخالٍ من الرصاص"><figcaption>تسخين سريع وطلاء متعدد الطبقات وخالٍ من الرصاص</figcaption></figure>
+          <figure><img src="images/bee/details.jpg" alt="مقاس العبوة حوالي 94 في 31 مم"><figcaption>مقاس العبوة حوالي 94 في 31 مم</figcaption></figure>
+          <figure><img src="images/bee/packs.jpg" alt="العبوة السوداء الجديدة والعبوات الملونة القديمة"><figcaption>العبوة السوداء الجديدة والعبوات الملونة القديمة</figcaption></figure>
+          <figure><img src="images/bee/model-i.jpg" alt="موديل I المدبب"><figcaption>موديل I المدبب</figcaption></figure>
+          <figure><img src="images/bee/model-j.jpg" alt="موديل J المنحني"><figcaption>موديل J المنحني</figcaption></figure>
+          <figure><img src="images/bee/model-k.jpg" alt="موديل K السكين"><figcaption>موديل K السكين</figcaption></figure>
+      </div>
+    </div>
 
       <div class="cat-section">
         <h3>أدوات إعادة العمل والمستهلكات</h3>
@@ -1314,6 +1320,7 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
 </footer>
 
 <script src="https://tally.so/widgets/embed.js"></script>
+<div id="lightbox" hidden><button type="button" id="lightbox-close" aria-label="Close">×</button><img alt=""></div>
 <script>
 const langBtns = document.querySelectorAll('.lang-btn');
 function setLang(lang) {
@@ -1329,6 +1336,19 @@ function setLang(lang) {
 }
 langBtns.forEach(btn => btn.addEventListener('click', () => setLang(btn.dataset.lang)));
 setLang(localStorage.getItem('qianli-lang') || 'en');
+
+const lightbox = document.getElementById('lightbox');
+const lightboxImg = lightbox.querySelector('img');
+document.querySelectorAll('.gallery img').forEach(img => {
+  img.addEventListener('click', () => {
+    lightboxImg.src = img.currentSrc || img.src;
+    lightboxImg.alt = img.alt;
+    lightbox.hidden = false;
+  });
+});
+document.getElementById('lightbox-close').addEventListener('click', () => { lightbox.hidden = true; });
+lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.hidden = true; });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') lightbox.hidden = true; });
 </script>
 </body>
 </html>
