@@ -4,7 +4,7 @@
 
 Catalog: https://xielyly99-cmyk.github.io/qianli-repair-tools/
 
-QianLi supplies phone repair tools from Shenzhen for distributors and repair shops. On each product page, English is in #content-en and Arabic is in #content-ar.
+QianLi supplies phone repair tools from Shenzhen for distributors and repair shops. English and Arabic share the same page URL.
 
 ## How a buyer inquires
 
