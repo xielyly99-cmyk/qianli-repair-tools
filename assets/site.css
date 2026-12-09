@@ -135,11 +135,9 @@ section{position:relative}
 /* ---------- trust ---------- */
 .trust{background:#fff}
 .trust-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.factory{border:2px dashed #d9b36a;background:var(--ph-bg);border-radius:22px;min-height:430px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;position:relative}
-.ph-label{position:absolute;top:18px;left:18px;background:var(--ph);color:#fff;font-size:12px;font-weight:800;padding:5px 10px;border-radius:6px;letter-spacing:.5px}
-.factory .fic{width:84px;height:84px;border-radius:50%;background:#fff;border:1px dashed #d9b36a;display:flex;align-items:center;justify-content:center;color:var(--ph);margin-bottom:18px}
-.factory h3{font-size:22px;margin-bottom:8px}
-.factory p{color:#7a6236;font-size:15px;line-height:1.6;max-width:380px}
+.factory{border:1px solid var(--line);background:var(--teal-dd);border-radius:22px;overflow:hidden;position:relative;padding:0;min-height:430px}
+/* Physical left/bottom so the bottom-left QianLi watermark stays in frame, including in RTL. */
+#factory-photo img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:left bottom;transform:none}
 .certs{background:linear-gradient(160deg,#0c6b6b 0%,#07393a 100%);border-radius:22px;padding:30px;color:#fff;display:flex;flex-direction:column}
 .certs .ch{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:20px}
 .certs h3{font-size:22px}
@@ -492,9 +490,12 @@ html[dir="rtl"] .inq-about{direction:rtl;text-align:right}
 .g-count,bdi[dir="ltr"]{direction:ltr;unicode-bidi:isolate}
 .sg td,.note-p,.steps li,.notes li{overflow-wrap:break-word}
 html[dir="rtl"] .crumb-chev,html[dir="rtl"] .i-dir{transform:scaleX(-1)}
+html[dir="rtl"] #factory-photo,html[dir="rtl"] #factory-photo img{transform:none}
 .p-foot .btn{min-width:0}
 
 @media (max-width:1100px){
+  .factory{aspect-ratio:3/2;min-height:0}
+  #factory-photo img{object-position:center center}
   .nav,.hdr-actions .lang,.hdr-actions .btn-teal{display:none}
   .burger{display:flex}
   .hdr-actions{margin-inline-start:auto}
