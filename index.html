@@ -136,7 +136,18 @@ h2{font-size:1.65rem;text-align:center;margin-bottom:8px}h2.page-title{font-size
 .product-card h3{font-size:1.15rem;margin-bottom:6px}
 .product-card p{color:var(--muted);font-size:.94rem}
 .tag{display:inline-block;background:#e6f3f3;color:var(--accent);font-size:.75rem;font-weight:600;padding:3px 9px;border-radius:20px;margin-bottom:8px}
-.cat-section{margin-bottom:26px}
+.cat-section{margin-bottom:26px;scroll-margin-top:var(--catalog-scroll,133px)}
+.catalog-group{scroll-margin-top:var(--catalog-scroll,133px)}
+.catalog-section{padding-top:0}
+.catalog-jump{position:sticky;top:var(--header-h,73px);z-index:90;background:#fff;border-bottom:1px solid var(--border)}
+.catalog-jump-row{display:flex;align-items:center;gap:10px;min-height:52px;padding-top:8px;padding-bottom:8px}
+.jump-chips{display:flex;flex-wrap:nowrap;gap:8px;overflow-x:auto;flex:1 1 auto;min-width:0;overscroll-behavior-x:contain;scrollbar-width:thin;mask-image:linear-gradient(to right,#000 calc(100% - 16px),transparent)}
+html[dir="rtl"] .jump-chips{mask-image:linear-gradient(to left,#000 calc(100% - 16px),transparent)}
+.jump-chip{flex:0 0 auto;white-space:nowrap;text-decoration:none;text-align:center;background:#e6f3f3;color:var(--accent);border:1px solid #d5e6e6;border-radius:999px;padding:6px 12px;font-size:.84rem;font-weight:600;line-height:1.2}
+.jump-chip:hover,.jump-chip:focus-visible{background:var(--accent);color:#fff;border-color:var(--accent)}
+.model-filter{flex:0 0 auto;width:9.75rem;max-width:48%;height:34px;border:1px solid var(--border);border-radius:8px;padding:0 10px;background:#fff;color:var(--text);font:inherit;font-size:.9rem;appearance:none;-webkit-appearance:none}
+.model-filter:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.product-card.is-filtered-out,.consumable-card.is-filtered-out,.catalog-group.is-filtered-out,.cat-section.is-filtered-out{display:none}
 .cat-section h3{font-size:1.4rem;margin-bottom:12px;color:var(--accent)}
 .cat-section p{margin-bottom:10px}
 .consumables{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px;margin-top:16px}
@@ -199,8 +210,24 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
     </div>
   </section>
 
-  <section>
+  <section class="catalog-section">
+    <nav class="catalog-jump" aria-label="Product categories">
+      <div class="container catalog-jump-row">
+        <div class="jump-chips">
+          <a class="jump-chip" href="#featured-models">Featured Models</a>
+          <a class="jump-chip" href="#optical-camera">Optical Camera</a>
+          <a class="jump-chip" href="#thermal-imaging">Thermal Imaging</a>
+          <a class="jump-chip" href="#reballing">Board Layering &amp; Reballing</a>
+          <a class="jump-chip" href="#diagnostic">Diagnostic Tools</a>
+          <a class="jump-chip" href="#test-programming">Test &amp; Programming</a>
+          <a class="jump-chip" href="#disassembly">Disassembly Tools</a>
+          <a class="jump-chip" href="#rework-tools">Rework Tools &amp; Consumables</a>
+        </div>
+        <input class="model-filter" type="search" placeholder="Find a model" aria-label="Find a model" autocomplete="off" enterkeyhint="search">
+      </div>
+    </nav>
     <div class="container">
+      <div class="catalog-group" id="featured-models">
       <h2>Featured Models</h2>
       <p class="section-sub">High-demand tools for board-level repair shops and distributors.</p>
       <div class="product-grid">
@@ -220,6 +247,7 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
             <p>256×192 pocket thermal camera, −20°C to 120°C, focus 2 mm to infinity. Body 60×24×41.5 mm, 84 g. Type-C 5V 1A. CE EMC and FCC. <a href="fireeye.html">Fire Eye Ultra — specs & photos</a></p>
           </div>
         </div>
+      </div>
       </div>
 
       <div class="cat-section" id="optical-camera">
@@ -638,8 +666,24 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
     </div>
   </section>
 
-  <section>
+  <section class="catalog-section">
+    <nav class="catalog-jump" aria-label="أقسام المنتجات">
+      <div class="container catalog-jump-row">
+        <div class="jump-chips">
+          <a class="jump-chip" href="#featured-models-ar">الموديلات المميزة</a>
+          <a class="jump-chip" href="#optical-camera-ar">كاميرا بصرية</a>
+          <a class="jump-chip" href="#thermal-imaging-ar">التصوير الحراري</a>
+          <a class="jump-chip" href="#reballing-ar">طبقات اللوحة وإعادة الكرات</a>
+          <a class="jump-chip" href="#diagnostic-ar">أدوات التشخيص</a>
+          <a class="jump-chip" href="#test-programming-ar">الفحص والبرمجة</a>
+          <a class="jump-chip" href="#disassembly-ar">أدوات التفكيك</a>
+          <a class="jump-chip" href="#rework-tools-ar">أدوات إعادة العمل والمستهلكات</a>
+        </div>
+        <input class="model-filter" type="search" placeholder="ابحث عن موديل" aria-label="ابحث عن موديل" autocomplete="off" enterkeyhint="search">
+      </div>
+    </nav>
     <div class="container">
+      <div class="catalog-group" id="featured-models-ar">
       <h2>الموديلات المميزة</h2>
       <div class="product-grid">
         <div class="product-card">
@@ -660,7 +704,9 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         </div>
       </div>
 
-      <div class="cat-section">
+      </div>
+
+      <div class="cat-section" id="optical-camera-ar">
         <h3>كاميرا بصرية</h3>
         <div class="consumables">
           <div class="consumable-card">
@@ -679,7 +725,7 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         <p style="text-align:center;margin-top:16px"><a href="#quote" class="btn">استفسر عن الكاميرات البصرية</a></p>
       </div>
 
-      <div class="cat-section">
+      <div class="cat-section" id="thermal-imaging-ar">
         <h3>التصوير الحراري</h3>
         <p>كاميرات حرارية وأجهزة نقل الصورة لتشخيص القصر والنقاط الساخنة على لوحات الهواتف.</p>
         <div class="consumables">
@@ -707,7 +753,7 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         <p style="text-align:center;margin-top:16px"><a href="#quote" class="btn">استفسر عن الكاميرات الحرارية</a></p>
       </div>
 
-      <div class="cat-section">
+      <div class="cat-section" id="reballing-ar">
         <h3>طبقات اللوحة وإعادة الكرات</h3>
         <p>منصات إعادة كرات الإطار الأوسط وقوالب المحاذاة ومحطات فك اللحام لإصلاح لوحات آيفون.</p>
         <div class="consumables">
@@ -767,7 +813,7 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         <p style="text-align:center;margin-top:16px"><a href="#quote" class="btn">استفسر عن منصات إعادة الكرات</a></p>
       </div>
 
-      <div class="cat-section">
+      <div class="cat-section" id="diagnostic-ar">
         <h3>أدوات التشخيص</h3>
         <p>أجهزة فحص منفذ الشحن ودوائر Type-C وتيار مستمر لتشخيص أعطال التغذية قبل الإصلاح.</p>
         <div class="consumables">
@@ -791,7 +837,7 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         <p style="text-align:center;margin-top:16px"><a href="#quote" class="btn">استفسر عن أدوات التشخيص</a></p>
       </div>
 
-      <div class="cat-section">
+      <div class="cat-section" id="test-programming-ar">
         <h3>الفحص والبرمجة</h3>
         <p>أدوات تنشيط ومعايرة وبرمجة جهاز إسقاط النقاط لإصلاح Face ID وسلسلة X-12.</p>
         <div class="consumables">
@@ -823,7 +869,7 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
         <p style="text-align:center;margin-top:16px"><a href="#quote" class="btn">استفسر عن الفحص والبرمجة</a></p>
       </div>
 
-      <div class="cat-section">
+      <div class="cat-section" id="disassembly-ar">
         <h3>أدوات التفكيك</h3>
         <p>مفكات وشفرات إزالة اللاصق وعتلات وملقط وأقلام تلميع لفتح الهواتف يومياً.</p>
         <div class="consumables">
@@ -949,7 +995,7 @@ footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-si
 
       
 
-      <div class="cat-section">
+      <div class="cat-section" id="rework-tools-ar">
         <h3>أدوات إعادة العمل والمستهلكات</h3>
         <p>محطات لحام ومنصات فك اللحام ورؤوس مكواة ومواد قناع اللحام للحام الدقيق.</p>
         <div class="consumables">
@@ -1063,9 +1109,43 @@ function setLang(lang) {
   const cta = document.querySelector('.header-cta');
   if (cta) cta.textContent = cta.dataset[lang];
   localStorage.setItem('qianli-lang', lang);
+  syncCatalogOffset();
 }
 langBtns.forEach(btn => btn.addEventListener('click', () => setLang(btn.dataset.lang)));
 setLang(localStorage.getItem('qianli-lang') || 'en');
+
+function syncCatalogOffset() {
+  const header = document.querySelector('header');
+  const jump = document.querySelector('.lang-content.active .catalog-jump');
+  if (!header || !jump) return;
+  const headerH = Math.ceil(header.getBoundingClientRect().height);
+  const jumpH = Math.ceil(jump.getBoundingClientRect().height);
+  document.documentElement.style.setProperty('--header-h', headerH + 'px');
+  document.documentElement.style.setProperty('--catalog-scroll', (headerH + jumpH + 8) + 'px');
+}
+syncCatalogOffset();
+window.addEventListener('resize', syncCatalogOffset);
+
+function applyModelFilter(root, raw) {
+  const q = raw.trim().toLowerCase();
+  root.querySelectorAll('.catalog-group, .cat-section').forEach(section => {
+    let shown = 0;
+    section.querySelectorAll('.product-card, .consumable-card').forEach(card => {
+      const title = card.querySelector('h3, h4');
+      const name = title ? title.textContent.toLowerCase() : '';
+      const match = q === '' || name.includes(q);
+      card.classList.toggle('is-filtered-out', !match);
+      if (match) shown += 1;
+    });
+    section.classList.toggle('is-filtered-out', q !== '' && shown === 0);
+  });
+}
+document.querySelectorAll('.model-filter').forEach(input => {
+  const root = input.closest('.lang-content');
+  const run = () => applyModelFilter(root, input.value);
+  input.addEventListener('input', run);
+  input.addEventListener('search', run);
+});
 
 const lightbox = document.getElementById('lightbox');
 const lightboxImg = lightbox.querySelector('img');
