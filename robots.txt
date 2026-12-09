@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xielyly99-cmyk.github.io/qianli-repair-tools/sitemap.xml
