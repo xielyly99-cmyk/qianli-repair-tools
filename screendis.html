@@ -3,6 +3,12 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>try{var l=localStorage.getItem('qianli-lang')||'en';document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+
 <title>QianLi Curved Screen Disassembler Wholesale | T=0.1 mm</title>
 <meta name="description" content="Wholesale QianLi curved screen disassembler. The handle is marked T=0.1 mm. Also called a curved screen pry spudger." />
 <meta name="keywords" content="QianLi screen disassembler, curved screen pry spudger, T=0.1mm pry sheet, phone screen opening tool" />
@@ -21,170 +27,263 @@
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0T9XEFSZ1D"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0T9XEFSZ1D');</script>
-<style>
-:root{--bg:#f4f8f8;--text:#1a2a2a;--accent:#0c6b6b;--wa:#25d366;--muted:#5a7070;--border:#e2ecec}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
-body.rtl{direction:rtl;text-align:right;font-family:Tahoma,Arial,sans-serif}
-.container{max-width:1120px;margin:0 auto;padding:0 20px}
-header{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
-header .container{display:flex;justify-content:space-between;align-items:center;height:72px;gap:12px}
-.logo{font-size:1.9rem;font-weight:800;color:#1a1a1a;text-decoration:none}
-.logo .red{color:#e10600}
-.lang-switch{display:flex;gap:6px}
-.lang-btn{background:transparent;border:1px solid var(--border);padding:6px 12px;border-radius:6px;cursor:pointer}
-.lang-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
-.header-cta{background:var(--accent);color:#fff;padding:9px 18px;border-radius:6px;text-decoration:none;font-weight:600;white-space:nowrap}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-weight:600;margin:6px}
-.btn-wa{background:var(--wa)}
-section{padding:28px 0}
-h1{font-size:1.85rem;line-height:1.25;margin-bottom:8px}
-h2.page-title{font-size:1.85rem;font-weight:700;line-height:1.25;margin:0 0 8px}
-.lead{color:var(--muted);margin-bottom:12px;font-size:1.02rem}
-.crumbs{font-size:.88rem;margin:0 0 10px;color:var(--muted)}
-.crumbs a{color:var(--accent)}
-.subjump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.subjump a{border:1px solid var(--border);background:#fff;color:var(--accent);text-decoration:none;border-radius:999px;padding:5px 12px;font-size:.85rem;font-weight:650}
-.specs{width:100%;border-collapse:collapse;margin:6px 0 12px;font-size:.92rem;background:#fff;border-radius:12px;overflow:hidden}
-.specs td{border-bottom:1px solid var(--border);padding:7px 10px;vertical-align:top}
-.specs td:first-child{color:var(--muted);width:28%}
-.specs,.sheets{scroll-margin-top:88px}
-ul.points{margin:4px 0 12px;padding-inline-start:18px}
-ul.points li{margin:4px 0}
-.lang-content{display:none}
-.lang-content.active{display:block}
-.sheets h2{font-size:1.35rem;margin-bottom:12px}
-.sheet{width:min(100%,760px);margin:0 auto 16px;background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden}
-.sheet img{width:100%;height:auto;display:block;cursor:zoom-in;background:#f6f7f7}
-.sheet figcaption{font-size:.85rem;color:var(--muted);padding:8px 12px 10px}
-#lightbox{position:fixed;inset:0;background:rgba(10,16,16,.88);z-index:400;display:flex;align-items:center;justify-content:center;padding:24px}
-#lightbox[hidden]{display:none}
-#lightbox img{max-width:min(1100px,100%);max-height:90vh;object-fit:contain;background:#fff;border-radius:10px}
-#lightbox-close{position:absolute;top:10px;inset-inline-end:14px;background:transparent;border:0;color:#fff;font-size:2rem;line-height:1;cursor:pointer}
-footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-size:.88rem}
-footer a{color:#fff}
-@media(max-width:860px){h1,h2.page-title{font-size:1.45rem}.logo{font-size:1.45rem}.specs td:first-child{width:38%}}
-</style>
 </head>
 <body>
-<header>
-  <div class="container">
-    <a href="index.html" class="logo">Qi<span class="red">a</span>nLi</a>
-    <div class="lang-switch">
-      <button class="lang-btn active" data-lang="en">English</button>
-      <button class="lang-btn" data-lang="ar">العربية</button>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 6h18v12H3z"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M3 21V10l6 3.5V10l6 3.5V6l6 3v12H3Z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M7 17h2m3 0h2m3 0h2"/></symbol>
+  <symbol id="i-cert" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="m8.5 13.5-1.5 7 5-2.5 5 2.5-1.5-7"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="m4 7.5 8 4.5 8-4.5M12 12v9"/></symbol>
+  <symbol id="i-support" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 13a8 8 0 0 1 16 0v5a2 2 0 0 1-2 2h-3v-6h5M4 13v3a2 2 0 0 0 2 2h3v-6H4"/></symbol>
+  <symbol id="i-scope" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
+<div class="topbar">
+  <div class="wrap">
+    <div class="l"><span><i class="dot"></i><span class="t-en">Factory-Direct Wholesale · Shenzhen, China</span><span class="t-ar">جملة مباشرة من المصنع · شنزن، الصين</span></span><span><span class="t-en">Serving distributors in the Middle East &amp; worldwide</span><span class="t-ar">نخدم الموزعين في الشرق الأوسط والعالم</span></span></div>
+    <div class="r">
+      <a href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="14" height="14" aria-hidden="true"><use href="#i-wa"/></svg><span class="t-en">WhatsApp <bdi dir="ltr">+852 5245 9362</bdi></span><span class="t-ar">واتساب <bdi dir="ltr">+852 5245 9362</bdi></span></a>
+      <a href="mailto:xielyly99@gmail.com"><svg width="14" height="14" aria-hidden="true"><use href="#i-mail"/></svg>xielyly99@gmail.com</a>
     </div>
-    <a href="index.html#quote" class="header-cta" data-en="Get Quote" data-ar="احصل على عرض" data-en-href="index.html#quote" data-ar-href="index.html#quote-ar">Get Quote</a>
+  </div>
+</div>
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="QianLi" width="58" height="58">
+      <span class="bt"><b>QianLi</b><span><span class="t-en">Phone Repair Tools</span><span class="t-ar">أدوات إصلاح الهواتف</span></span></span>
+    </a>
+    
+    <nav class="nav">
+      <div class="nav-dd">
+        <a class="active" href="index.html#products"><span class="t-en">Products</span><span class="t-ar">المنتجات</span> <svg width="14" height="14" aria-hidden="true"><use href="#i-chev"/></svg></a>
+        
+  <div class="dd">
+    <a class="dd-item" href="index.html#optical-camera"><div class="dd-thumb"><img src="assets/gorilla_head.jpg" alt="" class="blend"></div><div><b><span class="t-en">Optical Camera</span><span class="t-ar">كاميرا بصرية</span></b><span><span class="t-en">3 models</span><span class="t-ar">3 طرازات</span></span></div></a><a class="dd-item" href="index.html#thermal-imaging"><div class="dd-thumb"><img src="assets/cat_thermal.jpg" alt="" class="blend"></div><div><b><span class="t-en">Thermal Imaging</span><span class="t-ar">التصوير الحراري</span></b><span><span class="t-en">5 models</span><span class="t-ar">5 طرازات</span></span></div></a><a class="dd-item" href="index.html#reballing"><div class="dd-thumb"><img src="assets/cat_reball.jpg" alt="" class="blend"></div><div><b><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></b><span><span class="t-en">13 models</span><span class="t-ar">13 طرازات</span></span></div></a><a class="dd-item" href="index.html#diagnostic"><div class="dd-thumb"><img src="assets/cat_diag.jpg" alt="" class="blend"></div><div><b><span class="t-en">Diagnostic Tools</span><span class="t-ar">أدوات التشخيص</span></b><span><span class="t-en">4 models</span><span class="t-ar">4 طرازات</span></span></div></a><a class="dd-item" href="index.html#test-programming"><div class="dd-thumb"><img src="assets/cat_test.jpg" alt="" class="blend"></div><div><b><span class="t-en">Test &amp; Programming</span><span class="t-ar">الفحص والبرمجة</span></b><span><span class="t-en">6 models</span><span class="t-ar">6 طرازات</span></span></div></a><a class="dd-item hl" href="index.html#disassembly"><div class="dd-thumb"><img src="assets/cat_disasm.jpg" alt="" class="blend"></div><div><b><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></b><span><span class="t-en">29 models</span><span class="t-ar">29 طرازات</span></span></div></a><a class="dd-item" href="index.html#rework-tools"><div class="dd-thumb"><img src="assets/cat_rework.jpg" alt="" class="blend"></div><div><b><span class="t-en">Rework Tools &amp; Consumables</span><span class="t-ar">أدوات إعادة العمل والمستهلكات</span></b><span><span class="t-en">14 models</span><span class="t-ar">14 طرازات</span></span></div></a>
+    <div class="dd-cta">
+      <div><small><span class="t-en">Wholesale</span><span class="t-ar">الجملة</span></small>
+        <h4><span class="t-en">Need pricing for several models?</span><span class="t-ar">تحتاج أسعاراً لعدة طرازات؟</span></h4>
+        <p><span class="t-en">Send your model list and target quantity. Our factory sales team replies with a quotation.</span><span class="t-ar">أرسل قائمة الطرازات والكمية. فريق مبيعات المصنع يرد بعرض السعر.</span></p>
+      </div>
+      <a class="btn btn-white" href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span> <svg width="14" height="14" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+      </div>
+      <a href="index.html#about"><span class="t-en">About / Factory</span><span class="t-ar">عن المصنع</span></a>
+      <a href="index.html#certificates"><span class="t-en">Certificates</span><span class="t-ar">الشهادات</span></a>
+      <a href="index.html#faq"><span class="t-en">FAQ</span><span class="t-ar">الأسئلة الشائعة</span></a>
+      <a href="index.html#quote"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a>
+    </nav>
+    <div class="hdr-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en">EN</button>
+        <button type="button" data-set-lang="ar">العربية</button>
+      </div>
+      <a class="btn btn-teal" href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span></a>
+      <a class="btn btn-wa" href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span><span class="t-en">WhatsApp</span><span class="t-ar">واتساب</span></span></a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
   </div>
 </header>
 
-<div class="lang-content active" id="content-en">
-<section>
-  <div class="container">
-    <p class="crumbs"><a href="index.html#disassembly">Disassembly Tools</a> / Screen disassembler</p>
-    <div class="subjump">
-      <a href="#specs">Specs</a>
-      <a href="#photos">Photos</a>
-    </div>
-    <h1>QianLi Screen Disassembler</h1>
-    <p class="lead">Curved-screen pry spudger. The handle is marked screen disassembler and T=0.1 mm. The Chinese name on the tool is 曲屏拆机片, a pry piece made for curved screens.</p>
-    <table class="specs" id="specs">
-      <tr><td>Brand</td><td>QianLi</td></tr>
-      <tr><td>Name</td><td>Screen Disassembler. Also printed: Curved Screen Pry Spudger.</td></tr>
-      <tr><td>On the handle</td><td>Curved screen disassembler. Chinese name: 曲屏拆机片.</td></tr>
-      <tr><td>Thickness</td><td>T=0.1 mm</td></tr>
-      <tr><td>Use</td><td>Opening a curved phone screen.</td></tr>
-    </table>
-    <ul class="points">
-        <li>A thin card with a rounded tip and a black handle.</li>
-        <li>The same T=0.1 mm mark is on the handle photos.</li>
-      </ul>
-    <p><a href="https://wa.me/85252459362" class="btn btn-wa" target="_blank">WhatsApp</a> <a href="index.html#quote" class="btn">Request a Quote</a></p>
+<div class="drawer" id="drawer">
+  <a href="index.html#products"><span class="t-en">Products</span><span class="t-ar">المنتجات</span></a>
+  <a class="sub" href="index.html#optical-camera" data-filter="optical-camera" data-jump="#optical-camera"><span class="t-en">Optical Camera</span><span class="t-ar">كاميرا بصرية</span></a><a class="sub" href="index.html#thermal-imaging" data-filter="thermal-imaging" data-jump="#thermal-imaging"><span class="t-en">Thermal Imaging</span><span class="t-ar">التصوير الحراري</span></a><a class="sub" href="index.html#reballing" data-filter="reballing" data-jump="#reballing"><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></a><a class="sub" href="index.html#diagnostic" data-filter="diagnostic" data-jump="#diagnostic"><span class="t-en">Diagnostic Tools</span><span class="t-ar">أدوات التشخيص</span></a><a class="sub" href="index.html#test-programming" data-filter="test-programming" data-jump="#test-programming"><span class="t-en">Test &amp; Programming</span><span class="t-ar">الفحص والبرمجة</span></a><a class="sub" href="index.html#disassembly" data-filter="disassembly" data-jump="#disassembly"><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></a><a class="sub" href="index.html#rework-tools" data-filter="rework-tools" data-jump="#rework-tools"><span class="t-en">Rework Tools &amp; Consumables</span><span class="t-ar">أدوات إعادة العمل والمستهلكات</span></a>
+  <a href="index.html#about"><span class="t-en">About / Factory</span><span class="t-ar">عن المصنع</span></a>
+  <a href="index.html#certificates"><span class="t-en">Certificates</span><span class="t-ar">الشهادات</span></a>
+  <a href="index.html#faq"><span class="t-en">FAQ</span><span class="t-ar">الأسئلة الشائعة</span></a>
+  <a href="index.html#quote"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a>
+  <a href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span></a>
+  <div class="drawer-lang">
+    <button type="button" data-set-lang="en">English</button>
+    <button type="button" data-set-lang="ar">العربية</button>
   </div>
-</section>
 </div>
-
-<div class="lang-content" id="content-ar">
-<section>
-  <div class="container">
-    <p class="crumbs"><a href="index.html#disassembly">أدوات التفكيك</a> / أداة فصل الشاشة</p>
-    <div class="subjump">
-      <a href="#specs-ar">المواصفات</a>
-      <a href="#photos">الصور</a>
+<main>
+<section class="pd-top">
+  <div class="wrap">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="index.html"><span class="t-en">Home</span><span class="t-ar">الرئيسية</span></a><svg width="14" height="14" class="crumb-chev" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <a href="index.html#products"><span class="t-en">Products</span><span class="t-ar">المنتجات</span></a><svg width="14" height="14" class="crumb-chev" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <a href="index.html#disassembly"><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></a><svg width="14" height="14" class="crumb-chev" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <b><span class="t-en">Screen disassembler</span><span class="t-ar">أداة فصل الشاشة</span></b>
+    </nav>
+    <div class="pd-hero">
+      <div class="gallery" data-gallery>
+        <div class="g-main">
+          <span class="g-badge"><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></span>
+          <img src="images/screendis/p1-Product-Image-1.jpg" alt="Curved screen pry spudger marked T=0.1 mm" data-alt-en="Curved screen pry spudger marked T=0.1 mm" data-alt-ar="أداة فصل الشاشة المنحنية QianLi" data-zoom>
+          <span class="g-count">1 / 3</span>
+        </div>
+        <div class="g-thumbs"><button type="button" class="t on" data-src="images/screendis/p1-Product-Image-1.jpg" data-alt-en="Curved screen pry spudger marked T=0.1 mm" data-alt-ar="عتلة شاشة منحنية. المقبض معلَّم T=0.1 مم."><img src="images/screendis/p1-Product-Image-1.jpg" alt="Curved screen pry spudger marked T=0.1 mm"></button><button type="button" class="t" data-src="images/screendis/banner.jpg" data-alt-en="QianLi screen disassembler for curved phones" data-alt-ar="أداة فصل شاشة للهواتف المنحنية. العنوان الصيني: 曲屏拆机片."><img src="images/screendis/banner.jpg" alt="QianLi screen disassembler for curved phones"></button><button type="button" class="t" data-src="images/screendis/p2-Product-Image-2.jpg" data-alt-en="Screen disassembler retail card" data-alt-ar="بطاقة البيع. نص المقبض: أداة شاشة منحنية، T=0.1 مم."><img src="images/screendis/p2-Product-Image-2.jpg" alt="Screen disassembler retail card"></button><a class="t more" href="#photos"><span>+5</span><small><span class="t-en">Marketing posters</span><span class="t-ar">صور المنتج</span></small></a></div>
+      </div>
+      <div class="pd-info">
+        <div class="cat-pill"><i></i><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></div>
+        <h1><span class="t-en">QianLi Screen Disassembler</span><span class="t-ar">أداة فصل الشاشة المنحنية QianLi</span></h1>
+        <p class="pd-sum"><span class="t-en">Curved-screen pry spudger. The handle is marked screen disassembler and T=0.1 mm. The Chinese name on the tool is 曲屏拆机片, a pry piece made for curved screens.</span><span class="t-ar">عتلة فتح للشاشات المنحنية. المقبض معلَّم screen disassembler وT=0.1 مم. الاسم الصيني على الأداة هو 曲屏拆机片، قطعة فتح مصنوعة للشاشات المنحنية.</span></p>
+        <ul class="sell only-en"><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span>A thin card with a rounded tip and a black handle</span></li><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span>The same T=0.1 mm mark is on the handle photos</span></li></ul>
+        <ul class="sell only-ar"><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span>بطاقة رقيقة بطرف مدوّر ومقبض أسود</span></li><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span>علامة T=0.1 مم نفسها على صور المقبض</span></li></ul>
+        <div class="key only-en"><div><span>Brand</span><span>QianLi</span></div><div><span>Name</span><span>Screen Disassembler. Also printed: Curved Screen Pry Spudger.</span></div><div><span>On the handle</span><span>Curved screen disassembler. Chinese name: 曲屏拆机片.</span></div><div><span>Thickness</span><span>T=0.1 mm</span></div><div><span>Use</span><span>Opening a curved phone screen.</span></div></div>
+        <div class="key only-ar"><div><span>العلامة</span><span>QianLi</span></div><div><span>الاسم</span><span>Screen Disassembler. مطبوع أيضاً: Curved Screen Pry Spudger.</span></div><div><span>على المقبض</span><span>أداة تفكيك شاشة منحنية. الاسم الصيني: 曲屏拆机片.</span></div><div><span>السماكة</span><span>T=0.1 مم</span></div><div><span>الاستعمال</span><span>فتح شاشة هاتف منحنية.</span></div></div>
+        <div class="pd-cta">
+          <a class="btn btn-teal" href="#quote"><span class="t-en">Get Wholesale Quote</span><span class="t-ar">اطلب عرض سعر</span> <svg width="18" height="18" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-wa" href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg><span class="t-en">WhatsApp Sales</span><span class="t-ar">واتساب</span></a>
+        </div>
+        <div class="trust-mini"><span><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Factory-Direct Wholesale</span><span class="t-ar">جملة مباشرة من المصنع</span></span><span><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Sample kits available</span><span class="t-ar">عينات متاحة</span></span><span><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Reply within 24 hours</span><span class="t-ar">رد خلال 24 ساعة</span></span></div>
+      </div>
     </div>
-    <h2 class="page-title">أداة فصل الشاشة المنحنية QianLi</h2>
-    <p class="lead">عتلة فتح للشاشات المنحنية. المقبض معلَّم screen disassembler وT=0.1 مم. الاسم الصيني على الأداة هو 曲屏拆机片، قطعة فتح مصنوعة للشاشات المنحنية.</p>
-    <table class="specs" id="specs-ar">
-      <tr><td>العلامة</td><td>QianLi</td></tr>
-      <tr><td>الاسم</td><td>Screen Disassembler. مطبوع أيضاً: Curved Screen Pry Spudger.</td></tr>
-      <tr><td>على المقبض</td><td>أداة تفكيك شاشة منحنية. الاسم الصيني: 曲屏拆机片.</td></tr>
-      <tr><td>السماكة</td><td>T=0.1 مم</td></tr>
-      <tr><td>الاستعمال</td><td>فتح شاشة هاتف منحنية.</td></tr>
-    </table>
-    <ul class="points">
-        <li>بطاقة رقيقة بطرف مدوّر ومقبض أسود.</li>
-        <li>علامة T=0.1 مم نفسها على صور المقبض.</li>
-      </ul>
-    <p><a href="https://wa.me/85252459362" class="btn btn-wa" target="_blank">واتساب</a> <a href="index.html#quote-ar" class="btn">اطلب عرضاً</a></p>
   </div>
 </section>
-</div>
-
-<section class="sheets" id="photos">
-  <div class="container">
-    <h2 data-en="Photos" data-ar="الصور">Photos</h2>
-    <figure class="sheet"><img src="images/screendis/banner.jpg" alt="QianLi screen disassembler for curved phones"><figcaption data-en="Screen disassembler for curved phones. Chinese title: 曲屏拆机片." data-ar="أداة فصل شاشة للهواتف المنحنية. العنوان الصيني: 曲屏拆机片.">Screen disassembler for curved phones. Chinese title: 曲屏拆机片.</figcaption></figure>
-    <figure class="sheet"><img src="images/screendis/p1-Product-Image-1.jpg" alt="Curved screen pry spudger marked T=0.1 mm" loading="lazy"><figcaption data-en="Curved screen pry spudger. Handle marked T=0.1 mm." data-ar="عتلة شاشة منحنية. المقبض معلَّم T=0.1 مم.">Curved screen pry spudger. Handle marked T=0.1 mm.</figcaption></figure>
-    <figure class="sheet"><img src="images/screendis/p2-Product-Image-2.jpg" alt="Screen disassembler retail card" loading="lazy"><figcaption data-en="Retail card. Handle text: curved screen disassembler, T=0.1 mm." data-ar="بطاقة البيع. نص المقبض: أداة شاشة منحنية، T=0.1 مم.">Retail card. Handle text: curved screen disassembler, T=0.1 mm.</figcaption></figure>
-    <figure class="sheet"><img src="images/screendis/p3-Product-Image-3.jpg" alt="Edge of the screen disassembler handle" loading="lazy"><figcaption data-en="Handle edge." data-ar="حافة المقبض.">Handle edge.</figcaption></figure>
-    <figure class="sheet"><img src="images/screendis/p4-Product-Image-4.jpg" alt="Screen disassembler handle marked T=0.1 mm" loading="lazy"><figcaption data-en="Handle marked T=0.1 mm, curved screen disassembler." data-ar="المقبض معلَّم T=0.1 مم، أداة شاشة منحنية.">Handle marked T=0.1 mm, curved screen disassembler.</figcaption></figure>
+<section class="pd-sec alt" id="specs">
+  <span id="specs-ar"></span>
+  <div class="wrap">
+    <div class="pd-head">
+      <div><div class="eyebrow"><i></i><span class="t-en">Specifications</span><span class="t-ar">المواصفات</span></div><h2><span class="t-en">Specifications</span><span class="t-ar">المواصفات</span></h2></div>
+      <p><span class="t-en">Specifications for this model. Ordering options are listed below.</span><span class="t-ar">مواصفات هذا الطراز. خيارات الطلب موضحة أدناه.</span></p>
+    </div>
+    <div class="spec-layout">
+      <div class="spec-groups">
+        <div class="pass-en"><div class="sg"><h3><span class="si"><svg width="17" height="17" aria-hidden="true"><use href="#i-box"/></svg></span>Specifications</h3><table><tr><td>Brand</td><td>QianLi</td></tr><tr><td>Name</td><td>Screen Disassembler. Also printed: Curved Screen Pry Spudger.</td></tr><tr><td>On the handle</td><td>Curved screen disassembler. Chinese name: 曲屏拆机片.</td></tr><tr><td>Thickness</td><td>T=0.1 mm</td></tr><tr><td>Use</td><td>Opening a curved phone screen.</td></tr></table></div><div class="sg wide"><h3><span class="si"><svg width="17" height="17" aria-hidden="true"><use href="#i-box"/></svg></span>Notes</h3><ul class="notes"><li>A thin card with a rounded tip and a black handle.</li><li>The same T=0.1 mm mark is on the handle photos.</li></ul></div></div>
+        <div class="pass-ar"><div class="sg"><h3><span class="si"><svg width="17" height="17" aria-hidden="true"><use href="#i-box"/></svg></span>المواصفات</h3><table><tr><td>العلامة</td><td>QianLi</td></tr><tr><td>الاسم</td><td>Screen Disassembler. مطبوع أيضاً: Curved Screen Pry Spudger.</td></tr><tr><td>على المقبض</td><td>أداة تفكيك شاشة منحنية. الاسم الصيني: 曲屏拆机片.</td></tr><tr><td>السماكة</td><td>T=0.1 مم</td></tr><tr><td>الاستعمال</td><td>فتح شاشة هاتف منحنية.</td></tr></table></div><div class="sg wide"><h3><span class="si"><svg width="17" height="17" aria-hidden="true"><use href="#i-box"/></svg></span>ملاحظات</h3><ul class="notes"><li>بطاقة رقيقة بطرف مدوّر ومقبض أسود.</li><li>علامة T=0.1 مم نفسها على صور المقبض.</li></ul></div></div>
+        
+      </div>
+      <aside class="cert-side"><div class="help-card">
+          <h3><span class="t-en">Need a configuration list?</span><span class="t-ar">تحتاج قائمة بالتجهيز؟</span></h3>
+          <p><span class="t-en">Tell us the set and quantity. Our factory sales team replies with a quotation.</span><span class="t-ar">أخبرنا بالطقم والكمية. فريق مبيعات المصنع يرد بعرض السعر.</span></p>
+          <a class="btn btn-teal" href="#quote"><span class="t-en">Get Wholesale Quote</span><span class="t-ar">اطلب عرض سعر</span> <svg width="16" height="16" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline" href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="17" height="17" aria-hidden="true"><use href="#i-wa"/></svg><span class="t-en">WhatsApp Sales</span><span class="t-ar">واتساب</span></a>
+        </div></aside>
+    </div>
   </div>
 </section>
-
-<div id="lightbox" hidden><button type="button" id="lightbox-close" aria-label="Close">×</button><img alt=""></div>
-<footer>
-  <div class="container">
-    <p>QianLi (潜力) – Professional Phone Repair Tools Manufacturer</p>
-    <p>Factory Direct Wholesale | Shenzhen, China | Middle East &amp; Global Distributors</p>
-    <p style="margin-top:10px"><a href="https://wa.me/85252459362">WhatsApp</a> | <a href="mailto:xielyly99@gmail.com">Email</a></p>
-    <p style="margin-top:12px;font-size:.8rem">© 2026 QianLi</p>
+<section class="pd-sec" id="photos">
+  <div class="wrap">
+    <details class="mm">
+      <summary>
+        <div class="mm-l">
+          <div class="mm-ic"><svg width="26" height="26" aria-hidden="true"><use href="#i-box"/></svg></div>
+          <div>
+            <h2><span class="t-en">Marketing Materials</span><span class="t-ar">المواد التسويقية</span></h2>
+            <p><span class="t-en">5 product images for distributors.</span><span class="t-ar">5 صورة منتج للموزعين.</span></p>
+          </div>
+        </div>
+        <span class="mm-toggle"><span class="lbl-closed"><span class="t-en">Show 5 images</span><span class="t-ar">عرض 5 صورة</span></span><span class="lbl-open"><span class="t-en">Hide images</span><span class="t-ar">إخفاء الصور</span></span><svg width="16" height="16" aria-hidden="true"><use href="#i-chev"/></svg></span>
+      </summary>
+      <div class="mm-body"><div class="mm-grid"><div class="mm-item"><div class="mi"><img src="images/screendis/banner.jpg" alt="QianLi screen disassembler for curved phones" data-alt-en="Screen disassembler for curved phones. Chinese title: 曲屏拆机片." data-alt-ar="أداة فصل شاشة للهواتف المنحنية. العنوان الصيني: 曲屏拆机片." loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">Screen disassembler for curved phones. Chinese title: 曲屏拆机片.</span><span class="t-ar">أداة فصل شاشة للهواتف المنحنية. العنوان الصيني: 曲屏拆机片.</span></span></div><div class="mm-item"><div class="mi"><img src="images/screendis/p1-Product-Image-1.jpg" alt="Curved screen pry spudger marked T=0.1 mm" data-alt-en="Curved screen pry spudger. Handle marked T=0.1 mm." data-alt-ar="عتلة شاشة منحنية. المقبض معلَّم T=0.1 مم." loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">Curved screen pry spudger. Handle marked T=0.1 mm.</span><span class="t-ar">عتلة شاشة منحنية. المقبض معلَّم T=0.1 مم.</span></span></div><div class="mm-item"><div class="mi"><img src="images/screendis/p2-Product-Image-2.jpg" alt="Screen disassembler retail card" data-alt-en="Retail card. Handle text: curved screen disassembler, T=0.1 mm." data-alt-ar="بطاقة البيع. نص المقبض: أداة شاشة منحنية، T=0.1 مم." loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">Retail card. Handle text: curved screen disassembler, T=0.1 mm.</span><span class="t-ar">بطاقة البيع. نص المقبض: أداة شاشة منحنية، T=0.1 مم.</span></span></div><div class="mm-item"><div class="mi"><img src="images/screendis/p3-Product-Image-3.jpg" alt="Edge of the screen disassembler handle" data-alt-en="Handle edge." data-alt-ar="حافة المقبض." loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">Handle edge.</span><span class="t-ar">حافة المقبض.</span></span></div><div class="mm-item"><div class="mi"><img src="images/screendis/p4-Product-Image-4.jpg" alt="Screen disassembler handle marked T=0.1 mm" data-alt-en="Handle marked T=0.1 mm, curved screen disassembler." data-alt-ar="المقبض معلَّم T=0.1 مم، أداة شاشة منحنية." loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">Handle marked T=0.1 mm, curved screen disassembler.</span><span class="t-ar">المقبض معلَّم T=0.1 مم، أداة شاشة منحنية.</span></span></div></div></div>
+    </details>
+  </div>
+</section>
+<section class="pd-sec alt" id="related">
+  <div class="wrap">
+    <div class="pd-head">
+      <div><div class="eyebrow"><i></i><span class="t-en">Related Products</span><span class="t-ar">منتجات ذات صلة</span></div><h2><span class="t-en">More in Disassembly Tools</span><span class="t-ar">المزيد في أدوات التفكيك</span></h2></div>
+      <a class="link-arrow" href="index.html#disassembly"><span class="t-en">View category</span><span class="t-ar">عرض الفئة</span> <svg width="16" height="16" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="rel-grid">
+      <article class="p">
+      <a href="flyfish2d.html"><div class="p-img"><span class="p-badge"><span class="t-en">Disassembly</span><span class="t-ar">تفكيك</span></span><img src="images/thumbs/flyfish2d.jpg" alt="QianLi 2D Flyfish Screwdrivers (Models A to J)" data-alt-en="QianLi 2D Flyfish Screwdrivers (Models A to J)" data-alt-ar="QianLi 2D Flyfish Screwdrivers (Models A to J)" loading="lazy" decoding="async" class="blend"></div></a>
+      <div class="p-body">
+        <h3><a href="flyfish2d.html"><span class="t-en">QianLi 2D Flyfish Screwdrivers (Models A to J)</span><span class="t-ar">QianLi 2D Flyfish Screwdrivers (Models A to J)</span></a></h3>
+        <ul class="specs"><li><span class="t-en">Flat 2D screwdriver set, models A to J, for phone screws during disassembly</span><span class="t-ar">مجموعة مفكات مسطحة من A إلى J لبراغي الهاتف أثناء التفكيك</span></li></ul>
+        <div class="p-foot">
+          <a class="btn btn-outline" href="flyfish2d.html#quote"><span class="t-en">Inquire</span><span class="t-ar">استفسر</span> <svg width="15" height="15" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="ico" href="https://wa.me/85252459362" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        </div>
+      </div>
+    </article><article class="p">
+      <a href="ithor3d.html"><div class="p-img"><span class="p-badge"><span class="t-en">Disassembly</span><span class="t-ar">تفكيك</span></span><img src="images/thumbs/ithor3d.jpg" alt="QianLi 3D iThor Screwdrivers (Models A to J)" data-alt-en="QianLi 3D iThor Screwdrivers (Models A to J)" data-alt-ar="QianLi 3D iThor Screwdrivers (Models A to J)" loading="lazy" decoding="async" class="blend"></div></a>
+      <div class="p-body">
+        <h3><a href="ithor3d.html"><span class="t-en">QianLi 3D iThor Screwdrivers (Models A to J)</span><span class="t-ar">QianLi 3D iThor Screwdrivers (Models A to J)</span></a></h3>
+        <ul class="specs"><li><span class="t-en">3D iThor screwdriver set, models A to J, for deeper and angled screw points</span><span class="t-ar">مجموعة مفكات iThor ثلاثية الأبعاد من A إلى J للنقاط العميقة والمائلة</span></li></ul>
+        <div class="p-foot">
+          <a class="btn btn-outline" href="ithor3d.html#quote"><span class="t-en">Inquire</span><span class="t-ar">استفسر</span> <svg width="15" height="15" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="ico" href="https://wa.me/85252459362" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        </div>
+      </div>
+    </article>
+      <a class="rel-cta" href="index.html#disassembly">
+        <div class="eyebrow" style="color:#9fd3d3"><i></i><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></div>
+        <h3><span class="t-en">Browse all 29 models</span><span class="t-ar">تصفح 29 طرازات</span></h3>
+        <p><span class="t-en">From the same factory category.</span><span class="t-ar">من فئة المصنع نفسها.</span></p>
+        <span class="btn btn-white"><span class="t-en">View Category</span><span class="t-ar">عرض الفئة</span> <svg width="16" height="16" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+<section class="sec inquiry" id="quote">
+  <span id="quote-ar"></span>
+  <div class="wrap">
+    <div class="inq">
+      <div class="inq-l">
+        <div class="eyebrow"><i></i><span class="t-en">Wholesale Inquiry</span><span class="t-ar">استفسار الجملة</span></div>
+        <h2><span class="t-en">Request a Wholesale Quote</span><span class="t-ar">اطلب عرض سعر سريع</span></h2>
+        <p><span class="t-en">Tell us the models and quantities you need. Get pricing for Gorilla 6558 microscopes, Fire Eye Ultra thermal cameras or other models.</span><span class="t-ar">أخبرنا بالطرازات والكميات. للأسعار على مجهر Gorilla 6558 وكاميرا Fire Eye Ultra الحرارية أو غيرها.</span></p>
+        <ul class="inq-points"><li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Low MOQ for trial orders</span><span class="t-ar">حد أدنى منخفض للطلبات التجريبية</span></li><li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Sample kit available</span><span class="t-ar">عينات متاحة</span></li><li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Reply within 24 hours</span><span class="t-ar">رد خلال 24 ساعة</span></li></ul>
+        <div class="contact-list">
+          <a href="https://wa.me/85252459362" target="_blank" rel="noopener"><span class="cic"><svg width="19" height="19" aria-hidden="true"><use href="#i-wa"/></svg></span><span><small>WhatsApp</small>+852 5245 9362</span></a>
+          <a href="mailto:xielyly99@gmail.com"><span class="cic"><svg width="19" height="19" aria-hidden="true"><use href="#i-mail"/></svg></span><span><small><span class="t-en">Email</span><span class="t-ar">البريد</span></small>xielyly99@gmail.com</span></a>
+          <div><span class="cic"><svg width="19" height="19" aria-hidden="true"><use href="#i-pin"/></svg></span><span><small><span class="t-en">Factory Sales</span><span class="t-ar">مبيعات المصنع</span></small><span class="t-en">Lyly – QianLi, Shenzhen, China</span><span class="t-ar">ليلى – QianLi، شنزن، الصين</span></span></div>
+        </div>
+      </div>
+      <div class="inq-r">
+        <p class="inq-about"><span class="t-en">Inquiring about: Screen disassembler</span><span class="t-ar">الاستفسار عن: أداة فصل الشاشة</span></p>
+        <iframe class="tally-frame" data-tally-src="https://tally.so/embed/BEkADN?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="520" frameborder="0" title="QianLi Wholesale Inquiry"></iframe>
+        <p class="form-note"><span class="t-en">We reply within 24 hours. Your details are used only to answer your inquiry.</span><span class="t-ar">نرد خلال 24 ساعة. تُستخدم بياناتك للرد على استفسارك فقط.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="f-brand"><span class="lg"><img src="assets/logo.png" alt="QianLi" width="64" height="64"></span><span><b>QianLi (潜力)</b><span><span class="t-en">Professional Phone Repair Tools Manufacturer</span><span class="t-ar">مصنع أدوات احترافية لإصلاح الهواتف</span></span></span></div>
+        <p class="desc"><span class="t-en">Factory-direct wholesale catalog of QianLi phone repair tools for distributors and repair shops. Microscopes, thermal cameras, reballing platforms, diagnostic testers and rework stations.</span><span class="t-ar">كتالوج جملة مباشر من مصنع QianLi لأدوات إصلاح الهواتف، للموزعين وورش الإصلاح. مجاهر وكاميرات حرارية ومنصات إعادة كرات اللحام وأجهزة فحص ومحطات إعادة عمل.</span></p>
+      </div>
+      <div>
+        <h5><span class="t-en">Products</span><span class="t-ar">المنتجات</span></h5>
+        <ul><li><a href="index.html#optical-camera"><span class="t-en">Optical Camera</span><span class="t-ar">كاميرا بصرية</span></a></li>
+<li><a href="index.html#thermal-imaging"><span class="t-en">Thermal Imaging</span><span class="t-ar">التصوير الحراري</span></a></li>
+<li><a href="index.html#reballing"><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></a></li>
+<li><a href="index.html#diagnostic"><span class="t-en">Diagnostic Tools</span><span class="t-ar">أدوات التشخيص</span></a></li>
+<li><a href="index.html#test-programming"><span class="t-en">Test &amp; Programming</span><span class="t-ar">الفحص والبرمجة</span></a></li>
+<li><a href="index.html#disassembly"><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></a></li>
+<li><a href="index.html#rework-tools"><span class="t-en">Rework Tools &amp; Consumables</span><span class="t-ar">أدوات إعادة العمل والمستهلكات</span></a></li></ul>
+      </div>
+      <div>
+        <h5><span class="t-en">Company</span><span class="t-ar">الشركة</span></h5>
+        <ul>
+          <li><a href="index.html#about"><span class="t-en">About / Factory</span><span class="t-ar">عن المصنع</span></a></li>
+          <li><a href="index.html#certificates"><span class="t-en">Certificates</span><span class="t-ar">الشهادات</span></a></li>
+          <li><a href="index.html#faq"><span class="t-en">FAQ</span><span class="t-ar">الأسئلة الشائعة</span></a></li>
+          <li><a href="index.html#quote"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a></li>
+          <li><a href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h5><span class="t-en">Contact</span><span class="t-ar">تواصل</span></h5>
+        <ul class="f-contact">
+          <li><svg width="17" height="17" aria-hidden="true"><use href="#i-wa"/></svg><a href="https://wa.me/85252459362" target="_blank" rel="noopener"><span class="t-en">WhatsApp <bdi dir="ltr">+852 5245 9362</bdi></span><span class="t-ar">واتساب <bdi dir="ltr">+852 5245 9362</bdi></span></a></li>
+          <li><svg width="17" height="17" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:xielyly99@gmail.com">xielyly99@gmail.com</a></li>
+          <li><svg width="17" height="17" aria-hidden="true"><use href="#i-pin"/></svg><span><span class="t-en">Shenzhen, China</span><span class="t-ar">شنزن، الصين</span></span></li>
+        </ul>
+        <div class="f-soc"><a href="https://wa.me/85252459362" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="19" height="19" aria-hidden="true"><use href="#i-wa"/></svg></a><a href="mailto:xielyly99@gmail.com" aria-label="Email"><svg width="19" height="19" aria-hidden="true"><use href="#i-mail"/></svg></a></div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span><span class="t-en">© 2026 QianLi. All rights reserved.</span><span class="t-ar">© 2026 QianLi. جميع الحقوق محفوظة.</span></span>
+      <div class="f-lang"><button type="button" data-set-lang="en">English</button><button type="button" data-set-lang="ar">العربية</button></div>
+    </div>
   </div>
 </footer>
-<script>
-const langBtns = document.querySelectorAll('.lang-btn');
-function setLang(lang) {
-  langBtns.forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
-  document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('active'));
-  document.getElementById('content-' + lang).classList.add('active');
-  document.body.classList.toggle('rtl', lang === 'ar');
-  document.documentElement.lang = lang;
-  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-  const cta = document.querySelector('.header-cta');
-  if (cta) {
-    cta.textContent = cta.dataset[lang];
-    cta.href = cta.dataset[lang + 'Href'];
-  }
-  document.querySelectorAll('[data-en][data-ar]').forEach(el => {
-    if (el === cta) return;
-    el.textContent = el.dataset[lang];
-  });
-  localStorage.setItem('qianli-lang', lang);
-}
-langBtns.forEach(btn => btn.addEventListener('click', () => setLang(btn.dataset.lang)));
-setLang(localStorage.getItem('qianli-lang') || 'en');
-const lightbox = document.getElementById('lightbox');
-const lightboxImg = lightbox.querySelector('img');
-document.querySelectorAll('.sheet img').forEach(img => {
-  img.addEventListener('click', () => {
-    lightboxImg.src = img.currentSrc || img.src;
-    lightboxImg.alt = img.alt;
-    lightbox.hidden = false;
-  });
-});
-document.getElementById('lightbox-close').addEventListener('click', () => { lightbox.hidden = true; });
-lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.hidden = true; });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') lightbox.hidden = true; });
-</script>
+<div id="lightbox" hidden><button type="button" id="lightbox-close" aria-label="Close">×</button><img alt=""></div>
+<script src="https://tally.so/widgets/embed.js"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>

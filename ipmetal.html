@@ -3,6 +3,12 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>try{var l=localStorage.getItem('qianli-lang')||'en';document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+
 <title>QianLi iP-01 / iP-02 Metal Middle Layer Reballing Platform</title>
 <meta name="description" content="Wholesale QianLi iP-01 and iP-02 CNC aluminum reballing platforms for iPhone X, XS, XS Max, 11, and 11 Pro/Max. Remove the stencil before hot air." />
 <meta name="keywords" content="QianLi iP-02 metal reballing platform, iP-01 iPhone X XS stencil, middle frame reballing platform, CNC aluminum reballing fixture, iPhone 11 Pro Max middle layer" />
@@ -21,203 +27,263 @@
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-0T9XEFSZ1D"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0T9XEFSZ1D');</script>
-<style>
-:root{--bg:#f4f8f8;--text:#1a2a2a;--accent:#0c6b6b;--wa:#25d366;--muted:#5a7070;--border:#e2ecec}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
-body.rtl{direction:rtl;text-align:right;font-family:Tahoma,Arial,sans-serif}
-.container{max-width:1120px;margin:0 auto;padding:0 20px}
-header{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
-header .container{display:flex;justify-content:space-between;align-items:center;height:72px;gap:12px}
-.logo{font-size:1.9rem;font-weight:800;color:#1a1a1a;text-decoration:none}
-.logo .red{color:#e10600}
-.lang-switch{display:flex;gap:6px}
-.lang-btn{background:transparent;border:1px solid var(--border);padding:6px 12px;border-radius:6px;cursor:pointer}
-.lang-btn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
-.header-cta{background:var(--accent);color:#fff;padding:9px 18px;border-radius:6px;text-decoration:none;font-weight:600;white-space:nowrap}
-.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 26px;border-radius:8px;text-decoration:none;font-weight:600;margin:6px}
-.btn-wa{background:var(--wa)}
-section{padding:28px 0}
-h1{font-size:1.85rem;line-height:1.25;margin-bottom:8px}
-.lead{color:var(--muted);margin-bottom:12px;font-size:1.02rem}
-.crumbs{font-size:.88rem;margin:0 0 10px;color:var(--muted)}
-.crumbs a{color:var(--accent)}
-.subjump{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
-.subjump a{border:1px solid var(--border);background:#fff;color:var(--accent);text-decoration:none;border-radius:999px;padding:5px 12px;font-size:.85rem;font-weight:650}
-.specs{width:100%;border-collapse:collapse;margin:6px 0 12px;font-size:.92rem;background:#fff;border-radius:12px;overflow:hidden}
-.specs td{border-bottom:1px solid var(--border);padding:7px 10px;vertical-align:top}
-.specs td:first-child{color:var(--muted);width:34%}
-.specs,.sheets{scroll-margin-top:88px}
-ul.points{margin:4px 0 12px;padding-inline-start:18px}
-ul.points li{margin:4px 0}
-.lang-content{display:none}
-.lang-content.active{display:block}
-.sheets h2{font-size:1.35rem;margin-bottom:12px}
-.sheet{width:min(100%,760px);margin:0 auto 16px;background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden}
-.sheet img{width:100%;height:auto;display:block;cursor:zoom-in;background:#f6f7f7}
-.sheet figcaption{font-size:.85rem;color:var(--muted);padding:8px 12px 10px}
-#lightbox{position:fixed;inset:0;background:rgba(10,16,16,.88);z-index:400;display:flex;align-items:center;justify-content:center;padding:24px}
-#lightbox[hidden]{display:none}
-#lightbox img{max-width:min(1100px,100%);max-height:90vh;object-fit:contain;background:#fff;border-radius:10px}
-#lightbox-close{position:absolute;top:10px;inset-inline-end:14px;background:transparent;border:0;color:#fff;font-size:2rem;line-height:1;cursor:pointer}
-footer{background:#1a2a2a;color:#d0e0e0;text-align:center;padding:30px 0;font-size:.88rem}
-footer a{color:#fff}
-@media(max-width:860px){h1{font-size:1.45rem}.logo{font-size:1.45rem}.specs td:first-child{width:42%}}
-</style>
 </head>
 <body>
-<header>
-  <div class="container">
-    <a href="index.html" class="logo">Qi<span class="red">a</span>nLi</a>
-    <div class="lang-switch">
-      <button class="lang-btn active" data-lang="en">English</button>
-      <button class="lang-btn" data-lang="ar">العربية</button>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 6h18v12H3z"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M3 21V10l6 3.5V10l6 3.5V6l6 3v12H3Z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M7 17h2m3 0h2m3 0h2"/></symbol>
+  <symbol id="i-cert" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="m8.5 13.5-1.5 7 5-2.5 5 2.5-1.5-7"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="m4 7.5 8 4.5 8-4.5M12 12v9"/></symbol>
+  <symbol id="i-support" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 13a8 8 0 0 1 16 0v5a2 2 0 0 1-2 2h-3v-6h5M4 13v3a2 2 0 0 0 2 2h3v-6H4"/></symbol>
+  <symbol id="i-scope" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
+<div class="topbar">
+  <div class="wrap">
+    <div class="l"><span><i class="dot"></i><span class="t-en">Factory-Direct Wholesale · Shenzhen, China</span><span class="t-ar">جملة مباشرة من المصنع · شنزن، الصين</span></span><span><span class="t-en">Serving distributors in the Middle East &amp; worldwide</span><span class="t-ar">نخدم الموزعين في الشرق الأوسط والعالم</span></span></div>
+    <div class="r">
+      <a href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="14" height="14" aria-hidden="true"><use href="#i-wa"/></svg><span class="t-en">WhatsApp <bdi dir="ltr">+852 5245 9362</bdi></span><span class="t-ar">واتساب <bdi dir="ltr">+852 5245 9362</bdi></span></a>
+      <a href="mailto:xielyly99@gmail.com"><svg width="14" height="14" aria-hidden="true"><use href="#i-mail"/></svg>xielyly99@gmail.com</a>
     </div>
-    <a href="index.html#quote" class="header-cta" data-en="Get Quote" data-ar="احصل على عرض" data-en-href="index.html#quote" data-ar-href="index.html#quote-ar">Get Quote</a>
+  </div>
+</div>
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="QianLi" width="58" height="58">
+      <span class="bt"><b>QianLi</b><span><span class="t-en">Phone Repair Tools</span><span class="t-ar">أدوات إصلاح الهواتف</span></span></span>
+    </a>
+    
+    <nav class="nav">
+      <div class="nav-dd">
+        <a class="active" href="index.html#products"><span class="t-en">Products</span><span class="t-ar">المنتجات</span> <svg width="14" height="14" aria-hidden="true"><use href="#i-chev"/></svg></a>
+        
+  <div class="dd">
+    <a class="dd-item" href="index.html#optical-camera"><div class="dd-thumb"><img src="assets/gorilla_head.jpg" alt="" class="blend"></div><div><b><span class="t-en">Optical Camera</span><span class="t-ar">كاميرا بصرية</span></b><span><span class="t-en">3 models</span><span class="t-ar">3 طرازات</span></span></div></a><a class="dd-item" href="index.html#thermal-imaging"><div class="dd-thumb"><img src="assets/cat_thermal.jpg" alt="" class="blend"></div><div><b><span class="t-en">Thermal Imaging</span><span class="t-ar">التصوير الحراري</span></b><span><span class="t-en">5 models</span><span class="t-ar">5 طرازات</span></span></div></a><a class="dd-item hl" href="index.html#reballing"><div class="dd-thumb"><img src="assets/cat_reball.jpg" alt="" class="blend"></div><div><b><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></b><span><span class="t-en">13 models</span><span class="t-ar">13 طرازات</span></span></div></a><a class="dd-item" href="index.html#diagnostic"><div class="dd-thumb"><img src="assets/cat_diag.jpg" alt="" class="blend"></div><div><b><span class="t-en">Diagnostic Tools</span><span class="t-ar">أدوات التشخيص</span></b><span><span class="t-en">4 models</span><span class="t-ar">4 طرازات</span></span></div></a><a class="dd-item" href="index.html#test-programming"><div class="dd-thumb"><img src="assets/cat_test.jpg" alt="" class="blend"></div><div><b><span class="t-en">Test &amp; Programming</span><span class="t-ar">الفحص والبرمجة</span></b><span><span class="t-en">6 models</span><span class="t-ar">6 طرازات</span></span></div></a><a class="dd-item" href="index.html#disassembly"><div class="dd-thumb"><img src="assets/cat_disasm.jpg" alt="" class="blend"></div><div><b><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></b><span><span class="t-en">29 models</span><span class="t-ar">29 طرازات</span></span></div></a><a class="dd-item" href="index.html#rework-tools"><div class="dd-thumb"><img src="assets/cat_rework.jpg" alt="" class="blend"></div><div><b><span class="t-en">Rework Tools &amp; Consumables</span><span class="t-ar">أدوات إعادة العمل والمستهلكات</span></b><span><span class="t-en">14 models</span><span class="t-ar">14 طرازات</span></span></div></a>
+    <div class="dd-cta">
+      <div><small><span class="t-en">Wholesale</span><span class="t-ar">الجملة</span></small>
+        <h4><span class="t-en">Need pricing for several models?</span><span class="t-ar">تحتاج أسعاراً لعدة طرازات؟</span></h4>
+        <p><span class="t-en">Send your model list and target quantity. Our factory sales team replies with a quotation.</span><span class="t-ar">أرسل قائمة الطرازات والكمية. فريق مبيعات المصنع يرد بعرض السعر.</span></p>
+      </div>
+      <a class="btn btn-white" href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span> <svg width="14" height="14" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+      </div>
+      <a href="index.html#about"><span class="t-en">About / Factory</span><span class="t-ar">عن المصنع</span></a>
+      <a href="index.html#certificates"><span class="t-en">Certificates</span><span class="t-ar">الشهادات</span></a>
+      <a href="index.html#faq"><span class="t-en">FAQ</span><span class="t-ar">الأسئلة الشائعة</span></a>
+      <a href="index.html#quote"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a>
+    </nav>
+    <div class="hdr-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en">EN</button>
+        <button type="button" data-set-lang="ar">العربية</button>
+      </div>
+      <a class="btn btn-teal" href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span></a>
+      <a class="btn btn-wa" href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span><span class="t-en">WhatsApp</span><span class="t-ar">واتساب</span></span></a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
   </div>
 </header>
 
-<div class="lang-content active" id="content-en">
-  <section>
-    <div class="container">
-      <p class="crumbs"><a href="index.html#reballing">Board Layering & Reballing</a> / iP-01 / iP-02 Metal</p>
-      <div class="subjump"><a href="#specs">Specs</a><a href="#photos">Photos</a></div>
-      <h1>QianLi iP-01 / iP-02 Metal Middle Layer Reballing Platform</h1>
-      <p class="lead">CNC aluminum middle-layer reballing platforms. iP-02 covers iPhone 11 and 11 Pro/Max. iP-01 covers iPhone X and XS/XS Max. Take the stencil off before hot air.</p>
-      <table class="specs" id="specs">
-        <tr><td>Brand</td><td>QianLi (潜力)</td></tr>
-        <tr><td>Name</td><td>Metal Reballing Platform.</td></tr>
-        <tr><td>Codes</td><td>iP-01 and iP-02. The SKU photos are two separate kits, not one fixture that fits every phone</td></tr>
-        <tr><td>iP-02 plates</td><td>Two plates. One marked Phone 11. One marked Phone 11 Pro/Max</td></tr>
-        <tr><td>iP-01 plates</td><td>Two plates. One marked Phone X. One marked Phone Xs/Xs Max</td></tr>
-        <tr><td>Table’s model lines</td><td>1: Phone X/XS/XS Max. 2: Phone 11 and 11 Pro. 3: Phone 11 Pro Max.</td></tr>
-        <tr><td>Body</td><td>CNC aluminum frame. Black stencil held by set screws</td></tr>
-        <tr><td>Size, table</td><td>Phone Pro / Pro Max 79 × 63 × 17 mm</td></tr>
-        <tr><td>Size, drawing</td><td>Stack of the 11 Pro/Max plates: 99.00 × 60.00 × 15.00 mm</td></tr>
-        <tr><td>Box, drawing</td><td>101.50 × 62.00 × 17.50 mm.</td></tr>
-        <tr><td>Not included</td><td>Motherboard.</td></tr>
-        <tr><td>Use</td><td>1. Put the motherboard into the planting card slot. 2. Align the stencil with the positioning buckle. 3. Scrape solder paste into the black stencil. 4. Remove the black stencil, then hot air until the paste melts</td></tr>
-        
-        
-      </table>
-      <ul class="points">
-        <li>Not the synthetic-stone 3-in-1 (that page is the iPhone 11 stone plate) and not the 10-in-1. Order this one when you want the CNC metal frame.</li>
-        <li>Order by the phone name on the plate: X, or Xs/Xs Max.</li>
-        <li>One exploded render labels the upper piece Phone 11 and the lower piece Phone 11/Pro Max, and the X render does the same with Phone X over Xs/Xs Max. The flat SKU photos are the orderable plates.</li>
-        
-        <li>Openings in the close-up are rounded squares.</li>
-        <li>Set screws clamp the black stencil in the aluminum frame. “200 day-and-night” on a lifestyle photo is advertising copy, not a spec.</li>
-        <li>Those prices are not used here. Ask for the current wholesale quote.</li>
-      </ul>
-      <a href="index.html#quote" class="btn">Request iP-01 / iP-02 pricing</a>
-      <a href="https://wa.me/85252459362" class="btn btn-wa" target="_blank">WhatsApp</a>
-    </div>
-  </section>
+<div class="drawer" id="drawer">
+  <a href="index.html#products"><span class="t-en">Products</span><span class="t-ar">المنتجات</span></a>
+  <a class="sub" href="index.html#optical-camera" data-filter="optical-camera" data-jump="#optical-camera"><span class="t-en">Optical Camera</span><span class="t-ar">كاميرا بصرية</span></a><a class="sub" href="index.html#thermal-imaging" data-filter="thermal-imaging" data-jump="#thermal-imaging"><span class="t-en">Thermal Imaging</span><span class="t-ar">التصوير الحراري</span></a><a class="sub" href="index.html#reballing" data-filter="reballing" data-jump="#reballing"><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></a><a class="sub" href="index.html#diagnostic" data-filter="diagnostic" data-jump="#diagnostic"><span class="t-en">Diagnostic Tools</span><span class="t-ar">أدوات التشخيص</span></a><a class="sub" href="index.html#test-programming" data-filter="test-programming" data-jump="#test-programming"><span class="t-en">Test &amp; Programming</span><span class="t-ar">الفحص والبرمجة</span></a><a class="sub" href="index.html#disassembly" data-filter="disassembly" data-jump="#disassembly"><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></a><a class="sub" href="index.html#rework-tools" data-filter="rework-tools" data-jump="#rework-tools"><span class="t-en">Rework Tools &amp; Consumables</span><span class="t-ar">أدوات إعادة العمل والمستهلكات</span></a>
+  <a href="index.html#about"><span class="t-en">About / Factory</span><span class="t-ar">عن المصنع</span></a>
+  <a href="index.html#certificates"><span class="t-en">Certificates</span><span class="t-ar">الشهادات</span></a>
+  <a href="index.html#faq"><span class="t-en">FAQ</span><span class="t-ar">الأسئلة الشائعة</span></a>
+  <a href="index.html#quote"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a>
+  <a href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span></a>
+  <div class="drawer-lang">
+    <button type="button" data-set-lang="en">English</button>
+    <button type="button" data-set-lang="ar">العربية</button>
+  </div>
 </div>
-
-<div class="lang-content" id="content-ar">
-  <section>
-    <div class="container">
-      <p class="crumbs"><a href="index.html#reballing">طبقات اللوحة وإعادة الكرات</a> / iP-01 / iP-02 معدن</p>
-      <div class="subjump"><a href="#specs-ar">المواصفات</a><a href="#photos">الصور</a></div>
-      <h2 class="page-title">QianLi iP-01 / iP-02 منصة معدنية لإعادة كرات الطبقة الوسطى</h2>
-      <p class="lead">منصات ألومنيوم CNC لإعادة كرات الطبقة الوسطى. iP-02 لآيفون 11 و11 برو/ماكس. iP-01 لآيفون X وXS/XS Max. انزع الشبكة قبل الهواء الساخن.</p>
-      <table class="specs" id="specs-ar">
-        <tr><td>العلامة</td><td>QianLi (潜力)</td></tr>
-        <tr><td>الاسم</td><td>Metal Reballing Platform. مطبوع أيضاً Middle Frame Reballing Platform و金属中层植锡平台</td></tr>
-        <tr><td>الرموز</td><td>iP-01 وiP-02. صور SKU طقمان منفصلان، وليسا قاعدة واحدة لكل الهواتف</td></tr>
-        <tr><td>صفائح iP-02</td><td>صفيحتان. واحدة معلَّمة Phone 11. والأخرى Phone 11 Pro/Max</td></tr>
-        <tr><td>صفائح iP-01</td><td>صفيحتان. واحدة معلَّمة Phone X. والأخرى Phone Xs/Xs Max</td></tr>
-        <tr><td>أسطر الجدول</td><td>1: Phone X/XS/XS Max. 2: Phone 11 و11 Pro. 3: Phone 11 Pro Max.</td></tr>
-        <tr><td>الجسم</td><td>إطار ألومنيوم CNC. الشبكة السوداء مثبتة ببراغي ضبط</td></tr>
-        <tr><td>المقاس في الجدول</td><td>Phone Pro / Pro Max ‏79 × 63 × 17 مم</td></tr>
-        <tr><td>المقاس في الرسم</td><td>رصة صفائح 11 برو/ماكس: 99.00 × 60.00 × 15.00 مم</td></tr>
-        <tr><td>الصندوق في الرسم</td><td>101.50 × 62.00 × 17.50 مم.</td></tr>
-        <tr><td>غير مشمول</td><td>اللوحة الأم. المكشطة ومسدس الهواء في رسم التعليمات غير مذكورين في العلبة</td></tr>
-        <tr><td>الخطوات المطبوعة</td><td>1. ضع اللوحة في فتحة الزرع. 2. حاذي الشبكة مع مشبك التموضع. 3. ادهن معجون اللحام داخل الشبكة السوداء. 4. انزع الشبكة السوداء ثم الهواء الساخن حتى يذوب المعجون</td></tr>
-        <tr><td>التحذير</td><td>مطبوع على الصفائح: انزع الشبكة قبل التسخين</td></tr>
-        
-      </table>
-      <ul class="points">
-        <li>ليست منصة الحجر الاصطناعي 3 في 1 (تلك صفحة لوحة آيفون 11 الحجرية) وليست 10 في 1. اطلب هذه عندما تريد إطار CNC المعدني.</li>
-        <li>اطلب حسب اسم الهاتف على الصفيحة: X أو Xs/Xs Max. لا تعامل السطر الإنجليزي المشترك كطراز ثالث.</li>
-        <li>رسم مفكك يعلّم القطعة العليا Phone 11 والسفلى Phone 11/Pro Max، ورسم X يفعل الشيء نفسه: Phone X فوق Xs/Xs Max. صور SKU المسطحة هي الصفائح التي تُطلب. طابق الشبكة مع الهاتف المطبوع على تلك الصفيحة.</li>
-        
-        <li>الفتحات في اللقطة القريبة مربعات بزوايا مدوّرة.</li>
-        <li>براغي الضبط تثبت الشبكة السوداء في إطار الألومنيوم. عبارة «200 يوم وليلة» في صورة دعائية ليست مواصفة.</li>
-        <li>تلك الأسعار غير مستخدمة هنا. اطلب عرض الجملة الحالي.</li>
-      </ul>
-      <a href="index.html#quote-ar" class="btn">اطلب سعر iP-01 / iP-02</a>
-      <a href="https://wa.me/85252459362" class="btn btn-wa" target="_blank">واتساب</a>
+<main>
+<section class="pd-top">
+  <div class="wrap">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="index.html"><span class="t-en">Home</span><span class="t-ar">الرئيسية</span></a><svg width="14" height="14" class="crumb-chev" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <a href="index.html#products"><span class="t-en">Products</span><span class="t-ar">المنتجات</span></a><svg width="14" height="14" class="crumb-chev" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <a href="index.html#reballing"><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></a><svg width="14" height="14" class="crumb-chev" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <b><span class="t-en">iP-02 Metal</span><span class="t-ar">iP-02 معدن</span></b>
+    </nav>
+    <div class="pd-hero">
+      <div class="gallery" data-gallery>
+        <div class="g-main">
+          <span class="g-badge"><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></span>
+          <img src="images/ipmetal/hero.jpg" alt="QianLi iP-01 and iP-02 metal middle layer reballing platforms" data-alt-en="QianLi iP-01 and iP-02 metal middle layer reballing platforms" data-alt-ar="QianLi iP-01 / iP-02 منصة معدنية لإعادة كرات الطبقة الوسطى" data-zoom>
+          <span class="g-count">1 / 3</span>
+        </div>
+        <div class="g-thumbs"><button type="button" class="t on" data-src="images/ipmetal/hero.jpg" data-alt-en="QianLi iP-01 and iP-02 metal middle layer reballing platforms" data-alt-ar="iP-01 لـ X / XS / XS Max وiP-02 لـ 11 / 11 برو / ماكس. ألومنيوم CNC. بلا سعر في هذه الصورة"><img src="images/ipmetal/hero.jpg" alt="QianLi iP-01 and iP-02 metal middle layer reballing platforms"></button><button type="button" class="t" data-src="images/ipmetal/banner.jpg" data-alt-en="Banner for iP-01 and iP-02 metal reballing platforms" data-alt-ar="لافتة. الطرازات المطبوعة: آيفون 11 / 11 برو / برو ماكس وX / XS / XS Max"><img src="images/ipmetal/banner.jpg" alt="Banner for iP-01 and iP-02 metal reballing platforms"></button><button type="button" class="t" data-src="images/ipmetal/face11.jpg" data-alt-en="iP-02 Phone 11 metal reballing platform face" data-alt-ar="وجه iP-02 معلَّم Phone 11."><img src="images/ipmetal/face11.jpg" alt="iP-02 Phone 11 metal reballing platform face"></button><a class="t more" href="#photos"><span>+15</span><small><span class="t-en">Marketing posters</span><span class="t-ar">صور المنتج</span></small></a></div>
+      </div>
+      <div class="pd-info">
+        <div class="cat-pill"><i></i><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></div>
+        <h1><span class="t-en">QianLi iP-01 / iP-02 Metal Middle Layer Reballing Platform</span><span class="t-ar">QianLi iP-01 / iP-02 منصة معدنية لإعادة كرات الطبقة الوسطى</span></h1>
+        <p class="pd-sum"><span class="t-en">CNC aluminum middle-layer reballing platforms. iP-02 covers iPhone 11 and 11 Pro/Max. iP-01 covers iPhone X and XS/XS Max. Take the stencil off before hot air.</span><span class="t-ar">منصات ألومنيوم CNC لإعادة كرات الطبقة الوسطى. iP-02 لآيفون 11 و11 برو/ماكس. iP-01 لآيفون X وXS/XS Max. انزع الشبكة قبل الهواء الساخن.</span></p>
+        <ul class="sell sell-1 only-en"><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span>Not the synthetic-stone 3-in-1 (that page is the iPhone 11 stone plate) and not the 10-in-1. Order this one when you want the CNC metal frame</span></li><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span>Order by the phone name on the plate: X, or Xs/Xs Max</span></li><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span>Openings in the close-up are rounded squares</span></li><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span>Set screws clamp the black stencil in the aluminum frame. “200 day-and-night” on a lifestyle photo is advertising copy, not a spec</span></li></ul>
+        <ul class="sell sell-1 only-ar"><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span>ليست منصة الحجر الاصطناعي 3 في 1 (تلك صفحة لوحة آيفون 11 الحجرية) وليست 10 في 1. اطلب هذه عندما تريد إطار CNC المعدني</span></li><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span>اطلب حسب اسم الهاتف على الصفيحة: X أو Xs/Xs Max. لا تعامل السطر الإنجليزي المشترك كطراز ثالث</span></li><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span>الفتحات في اللقطة القريبة مربعات بزوايا مدوّرة</span></li><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span>براغي الضبط تثبت الشبكة السوداء في إطار الألومنيوم. عبارة «200 يوم وليلة» في صورة دعائية ليست مواصفة</span></li></ul>
+        <div class="key only-en"><div><span>Brand</span><span>QianLi (潜力)</span></div><div><span>Name</span><span>Metal Reballing Platform.</span></div><div><span>iP-02 plates</span><span>Two plates. One marked Phone 11. One marked Phone 11 Pro/Max</span></div><div><span>iP-01 plates</span><span>Two plates. One marked Phone X. One marked Phone Xs/Xs Max</span></div><div><span>Table’s model lines</span><span>1: Phone X/XS/XS Max. 2: Phone 11 and 11 Pro. 3: Phone 11 Pro Max.</span></div></div>
+        <div class="key only-ar"><div><span>العلامة</span><span>QianLi (潜力)</span></div><div><span>الاسم</span><span>Metal Reballing Platform. مطبوع أيضاً Middle Frame Reballing Platform و金属中层植锡平台</span></div><div><span>الرموز</span><span>iP-01 وiP-02. صور SKU طقمان منفصلان، وليسا قاعدة واحدة لكل الهواتف</span></div><div><span>صفائح iP-02</span><span>صفيحتان. واحدة معلَّمة Phone 11. والأخرى Phone 11 Pro/Max</span></div><div><span>صفائح iP-01</span><span>صفيحتان. واحدة معلَّمة Phone X. والأخرى Phone Xs/Xs Max</span></div></div>
+        <div class="pd-cta">
+          <a class="btn btn-teal" href="#quote"><span class="t-en">Get Wholesale Quote</span><span class="t-ar">اطلب عرض سعر</span> <svg width="18" height="18" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-wa" href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg><span class="t-en">WhatsApp Sales</span><span class="t-ar">واتساب</span></a>
+        </div>
+        <div class="trust-mini"><span><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Factory-Direct Wholesale</span><span class="t-ar">جملة مباشرة من المصنع</span></span><span><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Sample kits available</span><span class="t-ar">عينات متاحة</span></span><span><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Reply within 24 hours</span><span class="t-ar">رد خلال 24 ساعة</span></span></div>
+      </div>
     </div>
-  </section>
-</div>
-
-<section class="sheets" id="photos">
-  <div class="container">
-    <h2 data-en="Photos" data-ar="الصور">Photos</h2>
-    <figure class="sheet"><img src="images/ipmetal/hero.jpg" alt="QianLi iP-01 and iP-02 metal middle layer reballing platforms"><figcaption data-en="iP-01 (X / XS / XS Max) and iP-02 (11 / 11 Pro / Max). CNC aluminum." data-ar="iP-01 لـ X / XS / XS Max وiP-02 لـ 11 / 11 برو / ماكس. ألومنيوم CNC. بلا سعر في هذه الصورة">iP-01 (X / XS / XS Max) and iP-02 (11 / 11 Pro / Max). CNC aluminum.</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/banner.jpg" alt="Banner for iP-01 and iP-02 metal reballing platforms" loading="lazy"><figcaption data-en="Banner." data-ar="لافتة. الطرازات المطبوعة: آيفون 11 / 11 برو / برو ماكس وX / XS / XS Max">Banner.</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/face11.jpg" alt="iP-02 Phone 11 metal reballing platform face" loading="lazy"><figcaption data-en="iP-02 face, marked Phone 11." data-ar="وجه iP-02 معلَّم Phone 11.">iP-02 face, marked Phone 11.</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/sku11.jpg" alt="iP-02 SKU plates for iPhone 11 and 11 Pro Max" loading="lazy"><figcaption data-en="iP-02 SKU: top plate Phone 11, bottom plate Phone 11 Pro/Max. Two plates, not one shared 3-in-1" data-ar="SKU لـ iP-02: العليا Phone 11، والسفلى Phone 11 Pro/Max. صفيحتان، وليستا 3 في 1 مشتركة">iP-02 SKU: top plate Phone 11, bottom plate Phone 11 Pro/Max. Two plates, not one shared 3-in-1</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/skux.jpg" alt="iP-01 SKU plates for iPhone X and XS Max" loading="lazy"><figcaption data-en="iP-01 SKU: Xs/Xs Max on top, Phone X below. Order by the phone name on the plate" data-ar="SKU لـ iP-01: Xs/Xs Max في الأعلى وPhone X في الأسفل. الترويسة تطبع أيضاً السطر الإنجليزي iP-02. اطلب حسب اسم الهاتف على الصفيحة">iP-01 SKU: Xs/Xs Max on top, Phone X below. Order by the phone name on the plate</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/models.jpg" alt="Exploded view of iPhone 11 and X series metal platforms" loading="lazy"><figcaption data-en="Model overview. The 11 render labels the upper piece Phone 11 and the lower piece 11/Pro Max. The X render labels Phone X over Xs/Xs Max. Match the stencil to the plate you ordered" data-ar="نظرة على الطرازات. رسم 11 يعلّم القطعة العليا Phone 11 والسفلى 11/Pro Max. رسم X يعلّم Phone X فوق Xs/Xs Max. طابق الشبكة مع الصفيحة التي طلبتها">Model overview. The 11 render labels the upper piece Phone 11 and the lower piece 11/Pro Max. The X render labels Phone X over Xs/Xs Max. Match the stencil to the plate you ordered</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/xsopen.jpg" alt="Phone X stencil lifted off the XS Max metal base" loading="lazy"><figcaption data-en="X-series stack open: Phone X stencil over an Xs/Xs Max base, board between them. Board is not in the box" data-ar="رصة سلسلة X مفتوحة: شبكة Phone X فوق قاعدة Xs/Xs Max، واللوحة بينهما.">X-series stack open: Phone X stencil over an Xs/Xs Max base, board between them. Board is not in the box</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/packing.jpg" alt="Packing drawing and conflicting size table" loading="lazy"><figcaption data-en="Box note: motherboard not included" data-ar="لا تتطابق. ملاحظة الصندوق: اللوحة غير مشمولة">Box note: motherboard not included</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/steps.jpg" alt="Four printed steps for the metal reballing platform" loading="lazy"><figcaption data-en="Scraper and gun are not listed as included" data-ar="الخطوات المطبوعة: ضع اللوحة، حاذي الشبكة على المشبك، ادهن المعجون، انزع الشبكة، ثم الهواء الساخن. المكشطة والمسدس غير مذكورين كمشمولين">Scraper and gun are not listed as included</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/align.jpg" alt="Positioning buckle on the metal reballing platform" loading="lazy"><figcaption data-en="Positioning buckle for the stencil." data-ar="مشبك تموضع للشبكة.">Positioning buckle for the stencil.</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/screws.jpg" alt="Set screws holding the black stencil in the aluminum frame" loading="lazy"><figcaption data-en="Set screws fix the black stencil in the aluminum frame." data-ar="براغي الضبط تثبت الشبكة السوداء في إطار الألومنيوم. لا رقم لعمر الخدمة">Set screws fix the black stencil in the aluminum frame.</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/mesh.jpg" alt="Laser-cut openings in the black stencil" loading="lazy"><figcaption data-en="Laser-cut openings, rounded squares." data-ar="فتحات مقطوعة بالليزر، مربعات بزوايا مدوّرة. لا خطوة ولا سماكة مطبوعة">Laser-cut openings, rounded squares.</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/cnc.jpg" alt="CNC fit of a board into the metal platform" loading="lazy"><figcaption data-en="CNC fit graphic for the 11 Pro/Max plate." data-ar="رسم ملاءمة CNC لصفيحة 11 برو/ماكس. لا تفاوت مقيس مطبوع">CNC fit graphic for the 11 Pro/Max plate.</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/slot.jpg" alt="Board seated in the 11 Pro Max metal platform" loading="lazy"><figcaption data-en="11 Pro/Max plate with a board in the slot, stencil closed. The “200 day” line on this photo is advertising, not a spec" data-ar="صفيحة 11 برو/ماكس واللوحة في الفتحة والشبكة مغلقة. سطر «200 يوم» في الصورة دعائي وليس مواصفة">11 Pro/Max plate with a board in the slot, stencil closed. The “200 day” line on this photo is advertising, not a spec</figcaption></figure>
-    <figure class="sheet"><img src="images/ipmetal/scene.jpg" alt="iPhone 11 metal frame with the remove-stencil warning" loading="lazy"><figcaption data-en="iP-02 frame marked iPhone 11. Side text repeats: remove the stencil before heating" data-ar="إطار iP-02 معلَّم iPhone 11. النص الجانبي يكرر: انزع الشبكة قبل التسخين">iP-02 frame marked iPhone 11. Side text repeats: remove the stencil before heating</figcaption></figure>
   </div>
 </section>
-
-<div id="lightbox" hidden><button type="button" id="lightbox-close" aria-label="Close">×</button><img alt=""></div>
-<footer>
-  <div class="container">
-    <p>QianLi (潜力) – Professional Phone Repair Tools Manufacturer</p>
-    <p>Factory Direct Wholesale | Shenzhen, China | Middle East & Global Distributors</p>
-    <p style="margin-top:10px"><a href="https://wa.me/85252459362">WhatsApp</a> | <a href="mailto:xielyly99@gmail.com">Email</a></p>
-    <p style="margin-top:12px;font-size:.8rem">© 2026 QianLi</p>
+<section class="pd-sec alt" id="specs">
+  <span id="specs-ar"></span>
+  <div class="wrap">
+    <div class="pd-head">
+      <div><div class="eyebrow"><i></i><span class="t-en">Specifications</span><span class="t-ar">المواصفات</span></div><h2><span class="t-en">Specifications</span><span class="t-ar">المواصفات</span></h2></div>
+      <p><span class="t-en">Specifications for this model. Ordering options are listed below.</span><span class="t-ar">مواصفات هذا الطراز. خيارات الطلب موضحة أدناه.</span></p>
+    </div>
+    <div class="spec-layout">
+      <div class="spec-groups">
+        <div class="pass-en"><div class="sg wide"><h3><span class="si"><svg width="17" height="17" aria-hidden="true"><use href="#i-box"/></svg></span>Specifications</h3><table><tr><td>Brand</td><td>QianLi (潜力)</td></tr><tr><td>Name</td><td>Metal Reballing Platform.</td></tr><tr><td>Codes</td><td>iP-01 and iP-02. The SKU photos are two separate kits, not one fixture that fits every phone</td></tr><tr><td>iP-02 plates</td><td>Two plates. One marked Phone 11. One marked Phone 11 Pro/Max</td></tr><tr><td>iP-01 plates</td><td>Two plates. One marked Phone X. One marked Phone Xs/Xs Max</td></tr><tr><td>Table’s model lines</td><td>1: Phone X/XS/XS Max. 2: Phone 11 and 11 Pro. 3: Phone 11 Pro Max.</td></tr><tr><td>Body</td><td>CNC aluminum frame. Black stencil held by set screws</td></tr><tr><td>Size, table</td><td>Phone Pro / Pro Max <bdi dir="ltr">79 × 63 × 17</bdi> mm</td></tr><tr><td>Size, drawing</td><td>Stack of the 11 Pro/Max plates: <bdi dir="ltr">99.00 × 60.00 × 15.00</bdi> mm</td></tr><tr><td>Box, drawing</td><td><bdi dir="ltr">101.50 × 62.00 × 17.50</bdi> mm.</td></tr><tr><td>Not included</td><td>Motherboard.</td></tr><tr><td>Use</td><td>1. Put the motherboard into the planting card slot. 2. Align the stencil with the positioning buckle. 3. Scrape solder paste into the black stencil. 4. Remove the black stencil, then hot air until the paste melts</td></tr></table></div><div class="sg wide"><h3><span class="si"><svg width="17" height="17" aria-hidden="true"><use href="#i-box"/></svg></span>Notes</h3><ul class="notes"><li>Not the synthetic-stone 3-in-1 (that page is the iPhone 11 stone plate) and not the 10-in-1. Order this one when you want the CNC metal frame.</li><li>Order by the phone name on the plate: X, or Xs/Xs Max.</li><li>One exploded render labels the upper piece Phone 11 and the lower piece Phone 11/Pro Max, and the X render does the same with Phone X over Xs/Xs Max. The flat SKU photos are the orderable plates.</li><li>Openings in the close-up are rounded squares.</li><li>Set screws clamp the black stencil in the aluminum frame. “200 day-and-night” on a lifestyle photo is advertising copy, not a spec.</li><li>Those prices are not used here. Ask for the current wholesale quote.</li></ul></div></div>
+        <div class="pass-ar"><div class="sg wide"><h3><span class="si"><svg width="17" height="17" aria-hidden="true"><use href="#i-box"/></svg></span>المواصفات</h3><table><tr><td>العلامة</td><td>QianLi (潜力)</td></tr><tr><td>الاسم</td><td>Metal Reballing Platform. مطبوع أيضاً Middle Frame Reballing Platform و金属中层植锡平台</td></tr><tr><td>الرموز</td><td>iP-01 وiP-02. صور SKU طقمان منفصلان، وليسا قاعدة واحدة لكل الهواتف</td></tr><tr><td>صفائح iP-02</td><td>صفيحتان. واحدة معلَّمة Phone 11. والأخرى Phone 11 Pro/Max</td></tr><tr><td>صفائح iP-01</td><td>صفيحتان. واحدة معلَّمة Phone X. والأخرى Phone Xs/Xs Max</td></tr><tr><td>أسطر الجدول</td><td>1: Phone X/XS/XS Max. 2: Phone 11 و11 Pro. 3: Phone 11 Pro Max.</td></tr><tr><td>الجسم</td><td>إطار ألومنيوم CNC. الشبكة السوداء مثبتة ببراغي ضبط</td></tr><tr><td>المقاس في الجدول</td><td>Phone Pro / Pro Max ‏<bdi dir="ltr">79 × 63 × 17</bdi> مم</td></tr><tr><td>المقاس في الرسم</td><td>رصة صفائح 11 برو/ماكس: <bdi dir="ltr">99.00 × 60.00 × 15.00</bdi> مم</td></tr><tr><td>الصندوق في الرسم</td><td><bdi dir="ltr">101.50 × 62.00 × 17.50</bdi> مم.</td></tr><tr><td>غير مشمول</td><td>اللوحة الأم. المكشطة ومسدس الهواء في رسم التعليمات غير مذكورين في العلبة</td></tr><tr><td>الخطوات المطبوعة</td><td>1. ضع اللوحة في فتحة الزرع. 2. حاذي الشبكة مع مشبك التموضع. 3. ادهن معجون اللحام داخل الشبكة السوداء. 4. انزع الشبكة السوداء ثم الهواء الساخن حتى يذوب المعجون</td></tr><tr><td>التحذير</td><td>مطبوع على الصفائح: انزع الشبكة قبل التسخين</td></tr></table></div><div class="sg wide"><h3><span class="si"><svg width="17" height="17" aria-hidden="true"><use href="#i-box"/></svg></span>ملاحظات</h3><ul class="notes"><li>ليست منصة الحجر الاصطناعي 3 في 1 (تلك صفحة لوحة آيفون 11 الحجرية) وليست 10 في 1. اطلب هذه عندما تريد إطار CNC المعدني.</li><li>اطلب حسب اسم الهاتف على الصفيحة: X أو Xs/Xs Max. لا تعامل السطر الإنجليزي المشترك كطراز ثالث.</li><li>رسم مفكك يعلّم القطعة العليا Phone 11 والسفلى Phone 11/Pro Max، ورسم X يفعل الشيء نفسه: Phone X فوق Xs/Xs Max. صور SKU المسطحة هي الصفائح التي تُطلب. طابق الشبكة مع الهاتف المطبوع على تلك الصفيحة.</li><li>الفتحات في اللقطة القريبة مربعات بزوايا مدوّرة.</li><li>براغي الضبط تثبت الشبكة السوداء في إطار الألومنيوم. عبارة «200 يوم وليلة» في صورة دعائية ليست مواصفة.</li><li>تلك الأسعار غير مستخدمة هنا. اطلب عرض الجملة الحالي.</li></ul></div></div>
+        
+      </div>
+      <aside class="cert-side"><div class="help-card">
+          <h3><span class="t-en">Need a configuration list?</span><span class="t-ar">تحتاج قائمة بالتجهيز؟</span></h3>
+          <p><span class="t-en">Tell us the set and quantity. Our factory sales team replies with a quotation.</span><span class="t-ar">أخبرنا بالطقم والكمية. فريق مبيعات المصنع يرد بعرض السعر.</span></p>
+          <a class="btn btn-teal" href="#quote"><span class="t-en">Get Wholesale Quote</span><span class="t-ar">اطلب عرض سعر</span> <svg width="16" height="16" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-outline" href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="17" height="17" aria-hidden="true"><use href="#i-wa"/></svg><span class="t-en">WhatsApp Sales</span><span class="t-ar">واتساب</span></a>
+        </div></aside>
+    </div>
+  </div>
+</section>
+<section class="pd-sec" id="photos">
+  <div class="wrap">
+    <details class="mm">
+      <summary>
+        <div class="mm-l">
+          <div class="mm-ic"><svg width="26" height="26" aria-hidden="true"><use href="#i-box"/></svg></div>
+          <div>
+            <h2><span class="t-en">Marketing Materials</span><span class="t-ar">المواد التسويقية</span></h2>
+            <p><span class="t-en">15 product images for distributors.</span><span class="t-ar">15 صورة منتج للموزعين.</span></p>
+          </div>
+        </div>
+        <span class="mm-toggle"><span class="lbl-closed"><span class="t-en">Show 15 images</span><span class="t-ar">عرض 15 صورة</span></span><span class="lbl-open"><span class="t-en">Hide images</span><span class="t-ar">إخفاء الصور</span></span><svg width="16" height="16" aria-hidden="true"><use href="#i-chev"/></svg></span>
+      </summary>
+      <div class="mm-body"><div class="mm-grid"><div class="mm-item"><div class="mi"><img src="images/ipmetal/hero.jpg" alt="QianLi iP-01 and iP-02 metal middle layer reballing platforms" data-alt-en="iP-01 (X / XS / XS Max) and iP-02 (11 / 11 Pro / Max). CNC aluminum." data-alt-ar="iP-01 لـ X / XS / XS Max وiP-02 لـ 11 / 11 برو / ماكس. ألومنيوم CNC. بلا سعر في هذه الصورة" loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">iP-01 (X / XS / XS Max) and iP-02 (11 / 11 Pro / Max). CNC aluminum.</span><span class="t-ar">iP-01 لـ X / XS / XS Max وiP-02 لـ 11 / 11 برو / ماكس. ألومنيوم CNC. بلا سعر في هذه الصورة</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/banner.jpg" alt="Banner for iP-01 and iP-02 metal reballing platforms" data-alt-en="Banner." data-alt-ar="لافتة. الطرازات المطبوعة: آيفون 11 / 11 برو / برو ماكس وX / XS / XS Max" loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">Banner.</span><span class="t-ar">لافتة. الطرازات المطبوعة: آيفون 11 / 11 برو / برو ماكس وX / XS / XS Max</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/face11.jpg" alt="iP-02 Phone 11 metal reballing platform face" data-alt-en="iP-02 face, marked Phone 11." data-alt-ar="وجه iP-02 معلَّم Phone 11." loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">iP-02 face, marked Phone 11.</span><span class="t-ar">وجه iP-02 معلَّم Phone 11.</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/sku11.jpg" alt="iP-02 SKU plates for iPhone 11 and 11 Pro Max" data-alt-en="iP-02 SKU: top plate Phone 11, bottom plate Phone 11 Pro/Max. Two plates, not one shared 3-in-1" data-alt-ar="SKU لـ iP-02: العليا Phone 11، والسفلى Phone 11 Pro/Max. صفيحتان، وليستا 3 في 1 مشتركة" loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">iP-02 SKU: top plate Phone 11, bottom plate Phone 11 Pro/Max. Two plates, not one shared 3-in-1</span><span class="t-ar">SKU لـ iP-02: العليا Phone 11، والسفلى Phone 11 Pro/Max. صفيحتان، وليستا 3 في 1 مشتركة</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/skux.jpg" alt="iP-01 SKU plates for iPhone X and XS Max" data-alt-en="iP-01 SKU: Xs/Xs Max on top, Phone X below. Order by the phone name on the plate" data-alt-ar="SKU لـ iP-01: Xs/Xs Max في الأعلى وPhone X في الأسفل. الترويسة تطبع أيضاً السطر الإنجليزي iP-02. اطلب حسب اسم الهاتف على الصفيحة" loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">iP-01 SKU: Xs/Xs Max on top, Phone X below. Order by the phone name on the plate</span><span class="t-ar">SKU لـ iP-01: Xs/Xs Max في الأعلى وPhone X في الأسفل. الترويسة تطبع أيضاً السطر الإنجليزي iP-02. اطلب حسب اسم الهاتف على الصفيحة</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/models.jpg" alt="Exploded view of iPhone 11 and X series metal platforms" data-alt-en="Model overview. The 11 render labels the upper piece Phone 11 and the lower piece 11/Pro Max. The X render labels Phone X over Xs/Xs Max. Match the stencil to the plate you ordered" data-alt-ar="نظرة على الطرازات. رسم 11 يعلّم القطعة العليا Phone 11 والسفلى 11/Pro Max. رسم X يعلّم Phone X فوق Xs/Xs Max. طابق الشبكة مع الصفيحة التي طلبتها" loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">Model overview. The 11 render labels the upper piece Phone 11 and the lower piece 11/Pro Max. The X render labels Phone X over Xs/Xs Max. Match the stencil to the plate you ordered</span><span class="t-ar">نظرة على الطرازات. رسم 11 يعلّم القطعة العليا Phone 11 والسفلى 11/Pro Max. رسم X يعلّم Phone X فوق Xs/Xs Max. طابق الشبكة مع الصفيحة التي طلبتها</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/xsopen.jpg" alt="Phone X stencil lifted off the XS Max metal base" data-alt-en="X-series stack open: Phone X stencil over an Xs/Xs Max base, board between them. Board is not in the box" data-alt-ar="رصة سلسلة X مفتوحة: شبكة Phone X فوق قاعدة Xs/Xs Max، واللوحة بينهما." loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">X-series stack open: Phone X stencil over an Xs/Xs Max base, board between them. Board is not in the box</span><span class="t-ar">رصة سلسلة X مفتوحة: شبكة Phone X فوق قاعدة Xs/Xs Max، واللوحة بينهما.</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/packing.jpg" alt="Packing drawing and conflicting size table" data-alt-en="Box note: motherboard not included" data-alt-ar="لا تتطابق. ملاحظة الصندوق: اللوحة غير مشمولة" loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">Box note: motherboard not included</span><span class="t-ar">لا تتطابق. ملاحظة الصندوق: اللوحة غير مشمولة</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/steps.jpg" alt="Four printed steps for the metal reballing platform" data-alt-en="Scraper and gun are not listed as included" data-alt-ar="الخطوات المطبوعة: ضع اللوحة، حاذي الشبكة على المشبك، ادهن المعجون، انزع الشبكة، ثم الهواء الساخن. المكشطة والمسدس غير مذكورين كمشمولين" loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">Scraper and gun are not listed as included</span><span class="t-ar">الخطوات المطبوعة: ضع اللوحة، حاذي الشبكة على المشبك، ادهن المعجون، انزع الشبكة، ثم الهواء الساخن. المكشطة والمسدس غير مذكورين كمشمولين</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/align.jpg" alt="Positioning buckle on the metal reballing platform" data-alt-en="Positioning buckle for the stencil." data-alt-ar="مشبك تموضع للشبكة." loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">Positioning buckle for the stencil.</span><span class="t-ar">مشبك تموضع للشبكة.</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/screws.jpg" alt="Set screws holding the black stencil in the aluminum frame" data-alt-en="Set screws fix the black stencil in the aluminum frame." data-alt-ar="براغي الضبط تثبت الشبكة السوداء في إطار الألومنيوم. لا رقم لعمر الخدمة" loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">Set screws fix the black stencil in the aluminum frame.</span><span class="t-ar">براغي الضبط تثبت الشبكة السوداء في إطار الألومنيوم. لا رقم لعمر الخدمة</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/mesh.jpg" alt="Laser-cut openings in the black stencil" data-alt-en="Laser-cut openings, rounded squares." data-alt-ar="فتحات مقطوعة بالليزر، مربعات بزوايا مدوّرة. لا خطوة ولا سماكة مطبوعة" loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">Laser-cut openings, rounded squares.</span><span class="t-ar">فتحات مقطوعة بالليزر، مربعات بزوايا مدوّرة. لا خطوة ولا سماكة مطبوعة</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/cnc.jpg" alt="CNC fit of a board into the metal platform" data-alt-en="CNC fit graphic for the 11 Pro/Max plate." data-alt-ar="رسم ملاءمة CNC لصفيحة 11 برو/ماكس. لا تفاوت مقيس مطبوع" loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">CNC fit graphic for the 11 Pro/Max plate.</span><span class="t-ar">رسم ملاءمة CNC لصفيحة 11 برو/ماكس. لا تفاوت مقيس مطبوع</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/slot.jpg" alt="Board seated in the 11 Pro Max metal platform" data-alt-en="11 Pro/Max plate with a board in the slot, stencil closed. The “200 day” line on this photo is advertising, not a spec" data-alt-ar="صفيحة 11 برو/ماكس واللوحة في الفتحة والشبكة مغلقة. سطر «200 يوم» في الصورة دعائي وليس مواصفة" loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">11 Pro/Max plate with a board in the slot, stencil closed. The “200 day” line on this photo is advertising, not a spec</span><span class="t-ar">صفيحة 11 برو/ماكس واللوحة في الفتحة والشبكة مغلقة. سطر «200 يوم» في الصورة دعائي وليس مواصفة</span></span></div><div class="mm-item"><div class="mi"><img src="images/ipmetal/scene.jpg" alt="iPhone 11 metal frame with the remove-stencil warning" data-alt-en="iP-02 frame marked iPhone 11. Side text repeats: remove the stencil before heating" data-alt-ar="إطار iP-02 معلَّم iPhone 11. النص الجانبي يكرر: انزع الشبكة قبل التسخين" loading="lazy" decoding="async" data-zoom></div><span><span class="t-en">iP-02 frame marked iPhone 11. Side text repeats: remove the stencil before heating</span><span class="t-ar">إطار iP-02 معلَّم iPhone 11. النص الجانبي يكرر: انزع الشبكة قبل التسخين</span></span></div></div></div>
+    </details>
+  </div>
+</section>
+<section class="pd-sec alt" id="related">
+  <div class="wrap">
+    <div class="pd-head">
+      <div><div class="eyebrow"><i></i><span class="t-en">Related Products</span><span class="t-ar">منتجات ذات صلة</span></div><h2><span class="t-en">More in Board Layering &amp; Reballing</span><span class="t-ar">المزيد في طبقات اللوحة وإعادة الكرات</span></h2></div>
+      <a class="link-arrow" href="index.html#reballing"><span class="t-en">View category</span><span class="t-ar">عرض الفئة</span> <svg width="16" height="16" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="rel-grid">
+      <article class="p">
+      <a href="reball11.html"><div class="p-img"><span class="p-badge"><span class="t-en">Reballing</span><span class="t-ar">إعادة الكرات</span></span><img src="images/thumbs/reball11.jpg" alt="QianLi 3-in-1 Middle Frame Reballing Platform" data-alt-en="QianLi 3-in-1 Middle Frame Reballing Platform" data-alt-ar="QianLi 3-in-1 Middle Frame Reballing Platform" loading="lazy" decoding="async" class="blend"></div></a>
+      <div class="p-body">
+        <h3><a href="reball11.html"><span class="t-en">QianLi 3-in-1 Middle Frame Reballing Platform</span><span class="t-ar">QianLi 3-in-1 Middle Frame Reballing Platform</span></a></h3>
+        <ul class="specs"><li><span class="t-en">Synthetic-stone platform for iPhone 11, 11 Pro, and 11 Pro Max</span><span class="t-ar">منصة حجر اصطناعي لآيفون 11 و11 برو و11 برو ماكس</span></li><li><span class="t-en">Steel stencil and magnetic cover</span><span class="t-ar">شبكة فولاذ وغطاء مغناطيسي</span></li><li><span class="t-en">Platform <bdi dir="ltr">92×65×12.8</bdi> mm</span><span class="t-ar">المنصة <bdi dir="ltr">92×65×12.8</bdi> مم</span></li></ul>
+        <div class="p-foot">
+          <a class="btn btn-outline" href="reball11.html#quote"><span class="t-en">Inquire</span><span class="t-ar">استفسر</span> <svg width="15" height="15" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="ico" href="https://wa.me/85252459362" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        </div>
+      </div>
+    </article><article class="p">
+      <a href="reball12.html"><div class="p-img"><span class="p-badge"><span class="t-en">Reballing</span><span class="t-ar">إعادة الكرات</span></span><img src="images/thumbs/reball12.jpg" alt="QianLi 4-in-1 Middle Frame Reballing Platform" data-alt-en="QianLi 4-in-1 Middle Frame Reballing Platform" data-alt-ar="QianLi 4-in-1 Middle Frame Reballing Platform" loading="lazy" decoding="async" class="blend"></div></a>
+      <div class="p-body">
+        <h3><a href="reball12.html"><span class="t-en">QianLi 4-in-1 Middle Frame Reballing Platform</span><span class="t-ar">QianLi 4-in-1 Middle Frame Reballing Platform</span></a></h3>
+        <ul class="specs"><li><span class="t-en">For iPhone 12, 12 Pro, 12 Pro Max, and 12 mini</span><span class="t-ar">لآيفون 12 و12 برو و12 برو ماكس و12 ميني</span></li><li><span class="t-en">Three steel stencils</span><span class="t-ar">ثلاث شبكات فولاذ</span></li><li><span class="t-en">Platform <bdi dir="ltr">68×103×15.5</bdi> mm, 140 g</span><span class="t-ar">المنصة <bdi dir="ltr">68×103×15.5</bdi> مم، 140 غ</span></li></ul>
+        <div class="p-foot">
+          <a class="btn btn-outline" href="reball12.html#quote"><span class="t-en">Inquire</span><span class="t-ar">استفسر</span> <svg width="15" height="15" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="ico" href="https://wa.me/85252459362" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        </div>
+      </div>
+    </article>
+      <a class="rel-cta" href="index.html#reballing">
+        <div class="eyebrow" style="color:#9fd3d3"><i></i><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></div>
+        <h3><span class="t-en">Browse all 13 models</span><span class="t-ar">تصفح 13 طرازات</span></h3>
+        <p><span class="t-en">From the same factory category.</span><span class="t-ar">من فئة المصنع نفسها.</span></p>
+        <span class="btn btn-white"><span class="t-en">View Category</span><span class="t-ar">عرض الفئة</span> <svg width="16" height="16" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+  </div>
+</section>
+</main>
+<section class="sec inquiry" id="quote">
+  <span id="quote-ar"></span>
+  <div class="wrap">
+    <div class="inq">
+      <div class="inq-l">
+        <div class="eyebrow"><i></i><span class="t-en">Wholesale Inquiry</span><span class="t-ar">استفسار الجملة</span></div>
+        <h2><span class="t-en">Request a Wholesale Quote</span><span class="t-ar">اطلب عرض سعر سريع</span></h2>
+        <p><span class="t-en">Tell us the models and quantities you need. Get pricing for Gorilla 6558 microscopes, Fire Eye Ultra thermal cameras or other models.</span><span class="t-ar">أخبرنا بالطرازات والكميات. للأسعار على مجهر Gorilla 6558 وكاميرا Fire Eye Ultra الحرارية أو غيرها.</span></p>
+        <ul class="inq-points"><li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Low MOQ for trial orders</span><span class="t-ar">حد أدنى منخفض للطلبات التجريبية</span></li><li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Sample kit available</span><span class="t-ar">عينات متاحة</span></li><li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Reply within 24 hours</span><span class="t-ar">رد خلال 24 ساعة</span></li></ul>
+        <div class="contact-list">
+          <a href="https://wa.me/85252459362" target="_blank" rel="noopener"><span class="cic"><svg width="19" height="19" aria-hidden="true"><use href="#i-wa"/></svg></span><span><small>WhatsApp</small>+852 5245 9362</span></a>
+          <a href="mailto:xielyly99@gmail.com"><span class="cic"><svg width="19" height="19" aria-hidden="true"><use href="#i-mail"/></svg></span><span><small><span class="t-en">Email</span><span class="t-ar">البريد</span></small>xielyly99@gmail.com</span></a>
+          <div><span class="cic"><svg width="19" height="19" aria-hidden="true"><use href="#i-pin"/></svg></span><span><small><span class="t-en">Factory Sales</span><span class="t-ar">مبيعات المصنع</span></small><span class="t-en">Lyly – QianLi, Shenzhen, China</span><span class="t-ar">ليلى – QianLi، شنزن، الصين</span></span></div>
+        </div>
+      </div>
+      <div class="inq-r">
+        <p class="inq-about"><span class="t-en">Inquiring about: iP-02 Metal</span><span class="t-ar">الاستفسار عن: iP-02 معدن</span></p>
+        <iframe class="tally-frame" data-tally-src="https://tally.so/embed/BEkADN?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="520" frameborder="0" title="QianLi Wholesale Inquiry"></iframe>
+        <p class="form-note"><span class="t-en">We reply within 24 hours. Your details are used only to answer your inquiry.</span><span class="t-ar">نرد خلال 24 ساعة. تُستخدم بياناتك للرد على استفسارك فقط.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="f-brand"><span class="lg"><img src="assets/logo.png" alt="QianLi" width="64" height="64"></span><span><b>QianLi (潜力)</b><span><span class="t-en">Professional Phone Repair Tools Manufacturer</span><span class="t-ar">مصنع أدوات احترافية لإصلاح الهواتف</span></span></span></div>
+        <p class="desc"><span class="t-en">Factory-direct wholesale catalog of QianLi phone repair tools for distributors and repair shops. Microscopes, thermal cameras, reballing platforms, diagnostic testers and rework stations.</span><span class="t-ar">كتالوج جملة مباشر من مصنع QianLi لأدوات إصلاح الهواتف، للموزعين وورش الإصلاح. مجاهر وكاميرات حرارية ومنصات إعادة كرات اللحام وأجهزة فحص ومحطات إعادة عمل.</span></p>
+      </div>
+      <div>
+        <h5><span class="t-en">Products</span><span class="t-ar">المنتجات</span></h5>
+        <ul><li><a href="index.html#optical-camera"><span class="t-en">Optical Camera</span><span class="t-ar">كاميرا بصرية</span></a></li>
+<li><a href="index.html#thermal-imaging"><span class="t-en">Thermal Imaging</span><span class="t-ar">التصوير الحراري</span></a></li>
+<li><a href="index.html#reballing"><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></a></li>
+<li><a href="index.html#diagnostic"><span class="t-en">Diagnostic Tools</span><span class="t-ar">أدوات التشخيص</span></a></li>
+<li><a href="index.html#test-programming"><span class="t-en">Test &amp; Programming</span><span class="t-ar">الفحص والبرمجة</span></a></li>
+<li><a href="index.html#disassembly"><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></a></li>
+<li><a href="index.html#rework-tools"><span class="t-en">Rework Tools &amp; Consumables</span><span class="t-ar">أدوات إعادة العمل والمستهلكات</span></a></li></ul>
+      </div>
+      <div>
+        <h5><span class="t-en">Company</span><span class="t-ar">الشركة</span></h5>
+        <ul>
+          <li><a href="index.html#about"><span class="t-en">About / Factory</span><span class="t-ar">عن المصنع</span></a></li>
+          <li><a href="index.html#certificates"><span class="t-en">Certificates</span><span class="t-ar">الشهادات</span></a></li>
+          <li><a href="index.html#faq"><span class="t-en">FAQ</span><span class="t-ar">الأسئلة الشائعة</span></a></li>
+          <li><a href="index.html#quote"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a></li>
+          <li><a href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h5><span class="t-en">Contact</span><span class="t-ar">تواصل</span></h5>
+        <ul class="f-contact">
+          <li><svg width="17" height="17" aria-hidden="true"><use href="#i-wa"/></svg><a href="https://wa.me/85252459362" target="_blank" rel="noopener"><span class="t-en">WhatsApp <bdi dir="ltr">+852 5245 9362</bdi></span><span class="t-ar">واتساب <bdi dir="ltr">+852 5245 9362</bdi></span></a></li>
+          <li><svg width="17" height="17" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:xielyly99@gmail.com">xielyly99@gmail.com</a></li>
+          <li><svg width="17" height="17" aria-hidden="true"><use href="#i-pin"/></svg><span><span class="t-en">Shenzhen, China</span><span class="t-ar">شنزن، الصين</span></span></li>
+        </ul>
+        <div class="f-soc"><a href="https://wa.me/85252459362" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="19" height="19" aria-hidden="true"><use href="#i-wa"/></svg></a><a href="mailto:xielyly99@gmail.com" aria-label="Email"><svg width="19" height="19" aria-hidden="true"><use href="#i-mail"/></svg></a></div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span><span class="t-en">© 2026 QianLi. All rights reserved.</span><span class="t-ar">© 2026 QianLi. جميع الحقوق محفوظة.</span></span>
+      <div class="f-lang"><button type="button" data-set-lang="en">English</button><button type="button" data-set-lang="ar">العربية</button></div>
+    </div>
   </div>
 </footer>
-<script>
-const langBtns = document.querySelectorAll('.lang-btn');
-function setLang(lang) {
-  langBtns.forEach(btn => btn.classList.toggle('active', btn.dataset.lang === lang));
-  document.querySelectorAll('.lang-content').forEach(el => el.classList.remove('active'));
-  document.getElementById('content-' + lang).classList.add('active');
-  document.body.classList.toggle('rtl', lang === 'ar');
-  document.documentElement.lang = lang;
-  document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
-  const cta = document.querySelector('.header-cta');
-  if (cta) {
-    cta.textContent = cta.dataset[lang];
-    cta.href = cta.dataset[lang + 'Href'];
-  }
-  document.querySelectorAll('[data-en][data-ar]').forEach(el => {
-    if (el === cta) return;
-    el.textContent = el.dataset[lang];
-  });
-  localStorage.setItem('qianli-lang', lang);
-}
-langBtns.forEach(btn => btn.addEventListener('click', () => setLang(btn.dataset.lang)));
-setLang(localStorage.getItem('qianli-lang') || 'en');
-const lightbox = document.getElementById('lightbox');
-const lightboxImg = lightbox.querySelector('img');
-document.querySelectorAll('.sheet img').forEach(img => {
-  img.addEventListener('click', () => {
-    lightboxImg.src = img.currentSrc || img.src;
-    lightboxImg.alt = img.alt;
-    lightbox.hidden = false;
-  });
-});
-document.getElementById('lightbox-close').addEventListener('click', () => { lightbox.hidden = true; });
-lightbox.addEventListener('click', (e) => { if (e.target === lightbox) lightbox.hidden = true; });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') lightbox.hidden = true; });
-</script>
+<div id="lightbox" hidden><button type="button" id="lightbox-close" aria-label="Close">×</button><img alt=""></div>
+<script src="https://tally.so/widgets/embed.js"></script>
+<script src="assets/site.js"></script>
 </body>
 </html>
