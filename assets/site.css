@@ -478,6 +478,10 @@ html[lang="en"] .cat-intro:not(:has(.t-en)){display:none}
 .sell li{min-width:0}
 .sell li > span:last-child{min-width:0}
 .sell.sell-1{grid-template-columns:1fr}
+.v-gorilla{background:#fff}
+.v-gorilla img{object-fit:contain;object-position:center;background:#fff}
+.v-fireeye{background:#fff}
+.v-fireeye img{object-fit:contain;background:#fff;height:100%}
 .sg td,.note-p,.steps li,.notes li{overflow-wrap:break-word}
 .sg td a{color:var(--teal);text-decoration:underline;text-underline-offset:2px}
 .sg table.multi td:first-child{width:auto;min-width:28%}
