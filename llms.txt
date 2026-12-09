@@ -1,0 +1,112 @@
+# QianLi Repair Tools
+
+> Shenzhen factory catalog of QianLi B2B wholesale phone repair tools. English and Arabic share the same page URLs.
+
+Catalog: https://xielyly99-cmyk.github.io/qianli-repair-tools/
+
+QianLi supplies phone repair tools from Shenzhen for distributors and repair shops. On each product page, English is in #content-en and Arabic is in #content-ar.
+
+## How a buyer inquires
+
+- WhatsApp: https://wa.me/85252459362
+- Email: xielyly99@gmail.com
+- Quote form on the catalog homepage: https://xielyly99-cmyk.github.io/qianli-repair-tools/#quote
+
+## Catalog
+
+- [QianLi phone repair tools catalog](https://xielyly99-cmyk.github.io/qianli-repair-tools/): microscopes, thermal cameras, reballing platforms, diagnostic testers, disassembly tools, and rework supplies.
+
+### Optical Camera
+
+- [QianLi 0.5X / 0.7X Microscope Barlow Lens](https://xielyly99-cmyk.github.io/qianli-repair-tools/barlow.html): 0.5X and 0.7X front lenses for the Gorilla objective. About 18 cm or 13 cm working distance, each ordered separately.
+- [QianLi Gorilla Trinocular 6558 Microscope](https://xielyly99-cmyk.github.io/qianli-repair-tools/gorilla.html): 6.5X–58X trinocular head for board-level repair. 0.5X and 0.7X Barlow lenses are ordered separately.
+- [QianLi Super Cam · AI Gorilla](https://xielyly99-cmyk.github.io/qianli-repair-tools/supercam.html): Sony 1/1.8 in 8MP camera, HDMI 4K60 and Type-C 3.1 4K30, DC 12V/2A. Silver Ocean, Starry Night, or vertical body. CE EMC.
+
+### Thermal Imaging
+
+- [QianLi Fire Eye Ultra Infrared Thermal Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/fireeye.html): 256×192, −20°C to 120°C, focus 2 mm to infinity. 60×24×41.5 mm, 84 g. Six palettes. Type-C 5V 1A. CE EMC and FCC.
+- [QianLi IR EYE Ultra Z-Fold Foldable Thermal Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/zfold.html): 256×192 foldable thermal camera, −20°C to 120°C. 81×41×21 mm, 111 g, with a Z-fold stand. Type-C 5V 1A. CE EMC and FCC.
+- [QianLi IRW9 Wireless Thermal Image Transfer Device](https://xielyly99-cmyk.github.io/qianli-repair-tools/irw9.html): Back-clip Wi-Fi transmitter for a thermal head. 137×40×29 mm, 149.6 g. Clamp 135–176 mm. Fireye P2 optional.
+- [QianLi Super Cam Infrared Thermal Imaging Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/supercam2.html): Stand-mounted PCB thermal camera. IR 19200, visible 1920×1080, RJ45, 12 V DC, 0–400°C at 12.5 cm, 1.1 kg.
+- [QianLi Super Cam X Series 3D Infrared Thermal Imaging](https://xielyly99-cmyk.github.io/qianli-repair-tools/supercamx.html): Bench 3D thermal cameras. X256 and X9mm: 260×200. X384: 288×384. VOx, −20°C to 120°C, USB-C 5V. CE EMC and FCC.
+
+### Board Layering & Reballing
+
+- [QianLi 3-in-1 Middle Frame Reballing Platform](https://xielyly99-cmyk.github.io/qianli-repair-tools/reball11.html): Synthetic-stone platform for iPhone 11, 11 Pro, and 11 Pro Max. Steel stencil and magnetic cover. Platform 92×65×12.8 mm.
+- [QianLi 4-in-1 Middle Frame Reballing Platform](https://xielyly99-cmyk.github.io/qianli-repair-tools/reball12.html): For iPhone 12, 12 Pro, 12 Pro Max, and 12 mini. Three steel stencils. Platform 68×103×15.5 mm, 140 g.
+- [QianLi 13 Series 4-in-1 Middle Frame Reballing Platform](https://xielyly99-cmyk.github.io/qianli-repair-tools/reball13.html): Four stencils for iPhone 13, 13 mini, 13 Pro, and 13 Pro Max. 100×60×10 mm, 83 g with the stencils.
+- [QianLi 10-in-1 Middle Frame Reballing Platform](https://xielyly99-cmyk.github.io/qianli-repair-tools/reball10.html): iPhone X through 12 mini on one double-sided fixture. Eight stencil plates. Platform 106×60×10 mm.
+- [QianLi 14 Series 4-in-1 Middle Frame Reballing Platform](https://xielyly99-cmyk.github.io/qianli-repair-tools/reball14.html): iPhone 14, 14 Plus, 14 Pro, and 14 Pro Max on one steel plate. 100×70×14.6 mm, 165 g.
+- [QianLi 17, 16e, 16, 15, and 14 middle-frame platforms](https://xielyly99-cmyk.github.io/qianli-repair-tools/reballset.html): Separate middle-frame fixtures for iPhone 17, 16, 16e, 15, and 14, each with its own steel stencils.
+- [QianLi Bumblebee reballing stencils](https://xielyly99-cmyk.github.io/qianli-repair-tools/beestencil.html): Reballing stencils QS01–QS73 for Apple and Android chips. Shown plates are T0.12 mm, rated −50°C to 500°C.
+- [QianLi i18 Pro / PM middle layered reballing platform](https://xielyly99-cmyk.github.io/qianli-repair-tools/i18mid.html): 2-in-1 platform for iPhone 18 Pro and 18 Pro Max. 90×54×12.8 mm, box 92.5×55×15.5 mm.
+- [QianLi iSocket Series Motherboard Tiered Test Fixture](https://xielyly99-cmyk.github.io/qianli-repair-tools/isocket.html): Aluminum layered test frames with BeCu spring probes, from iPhone 17 through X, plus HW Mate 60 Pro.
+- [QianLi iP-01 / iP-02 Metal Middle Layer Reballing Platform](https://xielyly99-cmyk.github.io/qianli-repair-tools/ipmetal.html): CNC aluminum platforms. iP-02 for iPhone 11 and 11 Pro/Max. iP-01 for iPhone X and XS/XS Max.
+- [QianLi 17, 16e, 16, 15, and 14 middle-frame platforms](https://xielyly99-cmyk.github.io/qianli-repair-tools/reballset.html): Synthetic-stone platforms for iPhone 14 through 17, with series-specific steel stencils.
+- [QianLi RD-02 unsoldering maintenance platform](https://xielyly99-cmyk.github.io/qianli-repair-tools/rd02.html): Synthetic-stone desoldering fixture for iPhone 11 and X-series boards. 135×90×18.5 mm, with 6-in-1 pockets.
+- [QianLi middle frame reballing platform for iPhone X, XS, and XS Max](https://xielyly99-cmyk.github.io/qianli-repair-tools/reballx.html): Synthetic-stone fixture for iPhone X, XS, and XS Max. 102.4×54.3×9.4 mm, with three steel stencils.
+
+### Diagnostic Tools
+
+- [QianLi iBridge A3 Tail Plug Comprehensive Analysis Tester](https://xielyly99-cmyk.github.io/qianli-repair-tools/ibridgea3.html): Lightning and Type-C tail-plug tester with a built-in 10440 cell. 72.4×53.6×14.2 mm, net 36.7 g.
+- [QianLi iBridge Type-C and Lightning DNDP boards](https://xielyly99-cmyk.github.io/qianli-repair-tools/dndp.html): Type-C V1.0 full 24-pin epitaxial board and Lightning V1.1 tail-plug detection board.
+- [QianLi iBridge Type-C Circuit Tester](https://xielyly99-cmyk.github.io/qianli-repair-tools/typectest.html): Cable tester for C-to-C and C-to-A. 51×42×10 mm, net 21 g, built-in button cell and pin LEDs.
+- [QianLi LT2 Individual Power Supply DC Diagnosis Meter](https://xielyly99-cmyk.github.io/qianli-repair-tools/lt2.html): Isolated DC meter, 92×68×90 mm, net 320 g. Digital 0–30V and 0–10A. Type-C powered. CE input DC 5V, 1A.
+
+### Test & Programming
+
+- [QianLi 88FID Dot Projector Activation Device](https://xielyly99-cmyk.github.io/qianli-repair-tools/88fid.html): Dot-projector activator with buckle-and-press start. Requires a PD/QC fast charger. Works with Apollo and iD Face.
+- [QianLi Apollo One Multifunctional Repair Tester](https://xielyly99-cmyk.github.io/qianli-repair-tools/apollo.html): Six-in-one repair tester, CE model Q4.0. 121.5×69×11 mm, 91.4 g, 320×480 display, 1000 mAh.
+- [QianLi Dot Projector IC Chip B for the X-12 Series](https://xielyly99-cmyk.github.io/qianli-repair-tools/x12b.html): X-12 dot projector IC chip B for experienced Face ID repair. Smaller and thinner, with a 0.1uF capacitor. Packs of 1, 10, or 50.
+- [QianLi Dot Projector Precision Calibrator](https://xielyly99-cmyk.github.io/qianli-repair-tools/calibrator.html): Aluminium-alloy Face ID alignment jig, 50.00×16.00×8.15 mm, 19.0 g. Box 64.00×44.00×20.00 mm. Do not press by force.
+- [QianLi Dot Projector Tag-on Flex, Version B](https://xielyly99-cmyk.github.io/qianli-repair-tools/tagb.html): Solder-free tag-on flex, Version B, for X-12 Face ID repair. No short and no alignment. One piece per pack, for iPhone X, XR, XS, XS Max, 11, and 12.
+- [QianLi 2D iThor Screwdrivers](https://xielyly99-cmyk.github.io/qianli-repair-tools/ithor2d.html): Aluminum-handle 2D set with CNC bits: J (T5), A (Phillips 1.3), B (tri-point 0.7), C (pentalobe 0.8), D (pinhead Phillips 2.5), and E (T2). Large ID marks.
+
+### Disassembly Tools
+
+- [QianLi 2D Flyfish Screwdrivers (Models A to J)](https://xielyly99-cmyk.github.io/qianli-repair-tools/flyfish2d.html): Flat 2D screwdriver set, models A to J, for phone screws during disassembly.
+- [QianLi 3D iThor Screwdrivers (Models A to J)](https://xielyly99-cmyk.github.io/qianli-repair-tools/ithor3d.html): 3D iThor screwdriver set, models A to J, for deeper and angled screw points.
+- [QianLi 3D Screen Disassembler](https://xielyly99-cmyk.github.io/qianli-repair-tools/screen3d.html): 3D screen opening tool for separating the display without digging into the panel.
+- [QianLi 007 Edge Glue Removal](https://xielyly99-cmyk.github.io/qianli-repair-tools/007.html): Glue-removal tool for lifting frame adhesive during screen and housing separation.
+- [QianLi 008 Glue Removal Blade](https://xielyly99-cmyk.github.io/qianli-repair-tools/glue008.html): Replacement glue-removal blade for cutting edge adhesive cleanly.
+- [QianLi 009 Plus Multi-functional Blades Set](https://xielyly99-cmyk.github.io/qianli-repair-tools/blades009.html): Blade set with a low center-of-gravity handle for a steadier grip while cutting adhesive.
+- [QianLi 011 Multi-Functional Blade](https://xielyly99-cmyk.github.io/qianli-repair-tools/blade011.html): Single multi-function blade on a low center-of-gravity handle.
+- [QianLi 012 iHilt Low Center of Gravity Handle](https://xielyly99-cmyk.github.io/qianli-repair-tools/ihilt012.html): iHilt handle with a low center of gravity, used with quick-change blades.
+- [QianLi 012 iHilt Mechanical Handle](https://xielyly99-cmyk.github.io/qianli-repair-tools/ihiltmech.html): Mechanical iHilt handle for controlled blade pressure during glue removal.
+- [QianLi 012 iHilt Steel Brush / Fur Brush](https://xielyly99-cmyk.github.io/qianli-repair-tools/ihiltbrush.html): Steel brush and fur brush tips on the iHilt handle for cleaning residue.
+- [QianLi 012 iHilt Plus Ultra-stable Clamping Handle](https://xielyly99-cmyk.github.io/qianli-repair-tools/ihiltplus.html): Clamping iHilt handle with a lower center of gravity for a steadier cut.
+- [QianLi 013 Quick-mount Auto-Clamp Knife Handle](https://xielyly99-cmyk.github.io/qianli-repair-tools/handle013.html): Auto-clamp handle for fast blade changes on the bench.
+- [QianLi Carbon Fiber Pry Bar](https://xielyly99-cmyk.github.io/qianli-repair-tools/cfpry.html): Carbon-fiber pry bar for opening frames and screens with less flex.
+- [QianLi DM800 Micro Self-Locking Grinding Pen](https://xielyly99-cmyk.github.io/qianli-repair-tools/dm800.html): Self-locking micro grinding pen for small solder and coating cleanup.
+- [QianLi Dot-Line-Plane Dual-end Blade Handle](https://xielyly99-cmyk.github.io/qianli-repair-tools/dlphandle.html): Dual-end, high-stability handle for dot, line, and plane blade work.
+- [QianLi DP Hand-polished Blade, Carbon Fiber Handle](https://xielyly99-cmyk.github.io/qianli-repair-tools/dphandle.html): Hand-polished blade on a carbon-fiber handle for fine adhesive cutting.
+- [QianLi DP Handmade Polished Blades](https://xielyly99-cmyk.github.io/qianli-repair-tools/dpblades.html): Handmade polished replacement blades for the DP handle.
+- [QianLi iBrush Aluminum Alloy Steel Brush / Fur Brush](https://xielyly99-cmyk.github.io/qianli-repair-tools/ibrush.html): Aluminum-alloy handle with a steel brush and a soft fur brush.
+- [QianLi iHandy Precision Polishing Pen DM460-K](https://xielyly99-cmyk.github.io/qianli-repair-tools/dm460.html): Quick-mount precision polishing pen for small-area cleanup.
+- [QianLi iNeeZy Round-type Handmade Tweezers](https://xielyly99-cmyk.github.io/qianli-repair-tools/ineezey-round.html): Round-tip handmade tweezers for lifting small parts and flex cables.
+- [QianLi iNeeZy Square-type Handmade Tweezers](https://xielyly99-cmyk.github.io/qianli-repair-tools/ineezey-square.html): Square-tip handmade tweezers for flat components and shields.
+- [QianLi iWhale Torque 3D Screwdriver](https://xielyly99-cmyk.github.io/qianli-repair-tools/iwhale.html): Torque-controlled 3D screwdriver to reduce stripped phone screws.
+- [QianLi iHandy TX01 Carbon Fiber Knife Handle](https://xielyly99-cmyk.github.io/qianli-repair-tools/tx01.html): Carbon-fiber universal repair knife handle for disassembly blades.
+- [QianLi Point-Line-Plane 3D Screwdriver](https://xielyly99-cmyk.github.io/qianli-repair-tools/plp3d.html): 3D screwdriver for point, line, and plane screw positions on the phone.
+- [QianLi Potential Universal Disassembly](https://xielyly99-cmyk.github.io/qianli-repair-tools/potential.html): Universal disassembly set for screens, frames, and batteries.
+- [QianLi Screen Disassembler](https://xielyly99-cmyk.github.io/qianli-repair-tools/screendis.html): Screen opening tool for separating the display from the frame.
+- [QianLi Screwdriver Bit Magnetizer](https://xielyly99-cmyk.github.io/qianli-repair-tools/magnetizer.html): Magnetizer for screwdriver bits so screws stay on the tip.
+- [QianLi Ultra Feel Screwdrivers (Models A to J)](https://xielyly99-cmyk.github.io/qianli-repair-tools/ultrafeel.html): Ultra Feel screwdriver set, models A to J, for fine screw feedback.
+- [QianLi Universal Disassembly Pry Sheet](https://xielyly99-cmyk.github.io/qianli-repair-tools/prysheet.html): Thin pry sheet for sliding under screens and batteries.
+
+### Rework Tools & Consumables
+
+- [QianLi 007 Edge Glue Removal](https://xielyly99-cmyk.github.io/qianli-repair-tools/007.html): Gold hand-polished blade, 0.12 mm thick, on the 012 iHilt Plus low-CG handle. Rated -50°C to 300°C.
+- [QianLi 936 Bumblebee Iron Tips](https://xielyly99-cmyk.github.io/qianli-repair-tools/bumblebee.html): 936 iron tips in I, J, and K shapes, sizes 0.2 / 0.3+ / 0.4+ mm. Oxygen-free copper core with iron, nickel, chrome, and tin coatings.
+- [QianLi F1X Integrated Smart Desoldering Platform](https://xielyly99-cmyk.github.io/qianli-repair-tools/f1x.html): Curve heating platform, 60×90 mm, 60–280°C. 110V or 220V versions. Optional iPhone modules. CE and FCC.
+- [QianLi H3T Triple-channel Soldering Station Adapter](https://xielyly99-cmyk.github.io/qianli-repair-tools/h3t.html): One 6-pin station to three irons. Lift to heat, dock to sleep. 105×94.5×46 mm. Irons ordered separately.
+- [QianLi H240 Smart Soldering Station](https://xielyly99-cmyk.github.io/qianli-repair-tools/h240.html): 240W, 100–480°C, rated 110–220V. Standard kit: 210 handle, C210-K tip, and HX1 sleep stand. CE and FCC.
+- [QianLi H400 Smart Soldering Station](https://xielyly99-cmyk.github.io/qianli-repair-tools/h400.html): 400W, 100–480°C. Standard kit: C210 and C245 handles, C210-K and C245-K tips, and the HX1 sleep stand. HQ3 cleaner is optional. CE and FCC.
+- [QianLi HQ3 Iron Cleaner and Sleep Station](https://xielyly99-cmyk.github.io/qianli-repair-tools/hq3.html): Auto-sensing copper-brush cleaning, and the iron sleeps when it is docked. Handle and tip are not included.
+- [QianLi Mini 210C Smart Fast-Charge Soldering Iron](https://xielyly99-cmyk.github.io/qianli-repair-tools/mini210c.html): 24W maximum, 60–480°C, PID control, PD or DC power. Takes 210-series tips.
+- [QianLi Portable Spot Welder, Macaron Generation 2](https://xielyly99-cmyk.github.io/qianli-repair-tools/macaron2.html): Six power gears, Type-C, and two pure-copper terminals. Battery board holders are separate kits.
+- [QianLi Explosion-proof 24K Gold-plated Solder Foil](https://xielyly99-cmyk.github.io/qianli-repair-tools/solderfoil.html): iAtlas 24K gold-plated foil in 0.08, 0.10, and 0.12 mm. Three-bottle packs, or a trial set of all three.
+- [QianLi Solder Mask Repair Green Oil Mesh](https://xielyly99-cmyk.github.io/qianli-repair-tools/greenmesh.html): Solder-mask meshes for iPhone, Qualcomm, HiSilicon, MediaTek, Samsung, and a universal mesh.
+- [QianLi Soldering Iron Tip, QL-210 Series](https://xielyly99-cmyk.github.io/qianli-repair-tools/ql210.html): QL210-I, QL210-J, and QL210-K cartridges for QL-210 irons and the Mini 210C.
+- [QianLi Soldering Iron Handle](https://xielyly99-cmyk.github.io/qianli-repair-tools/ironhandle.html): T115, T210, T245, and T470. T210 and T245 cords are 1.2 m. T470 is 1.5 m.
+- [QianLi Strong Tin Absorption Wire](https://xielyly99-cmyk.github.io/qianli-repair-tools/tinwire.html): Pure copper braid, 2.0 mm wide and 1.5 m long. Low residue and lead-free. One pouch or a five-pack.

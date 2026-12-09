@@ -1,0 +1,7 @@
+# Served with the catalog at /qianli-repair-tools/.
+# This is not the robots.txt for the github.io host root, and it does not control Google for that host.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://xielyly99-cmyk.github.io/qianli-repair-tools/sitemap.xml
