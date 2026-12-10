@@ -42,7 +42,6 @@ QianLi supplies phone repair tools from Shenzhen for distributors and repair sho
 - [QianLi i18 Pro / PM middle layered reballing platform](https://xielyly99-cmyk.github.io/qianli-repair-tools/i18mid.html): 2-in-1 platform for iPhone 18 Pro and 18 Pro Max. 90×54×12.8 mm, box 92.5×55×15.5 mm.
 - [QianLi iSocket Series Motherboard Tiered Test Fixture](https://xielyly99-cmyk.github.io/qianli-repair-tools/isocket.html): Aluminum layered test frames with BeCu spring probes, from iPhone 17 through X, plus HW Mate 60 Pro.
 - [QianLi iP-01 / iP-02 Metal Middle Layer Reballing Platform](https://xielyly99-cmyk.github.io/qianli-repair-tools/ipmetal.html): CNC aluminum platforms. iP-02 for iPhone 11 and 11 Pro/Max. iP-01 for iPhone X and XS/XS Max.
-- [QianLi 17, 16e, 16, 15, and 14 middle-frame platforms](https://xielyly99-cmyk.github.io/qianli-repair-tools/reballset.html): Synthetic-stone platforms for iPhone 14 through 17, with series-specific steel stencils.
 - [QianLi RD-02 unsoldering maintenance platform](https://xielyly99-cmyk.github.io/qianli-repair-tools/rd02.html): Synthetic-stone desoldering fixture for iPhone 11 and X-series boards. 135×90×18.5 mm, with 6-in-1 pockets.
 - [QianLi middle frame reballing platform for iPhone X, XS, and XS Max](https://xielyly99-cmyk.github.io/qianli-repair-tools/reballx.html): Synthetic-stone fixture for iPhone X, XS, and XS Max. 102.4×54.3×9.4 mm, with three steel stencils.
 
@@ -110,3 +109,11 @@ QianLi supplies phone repair tools from Shenzhen for distributors and repair sho
 - [QianLi Soldering Iron Tip, QL-210 Series](https://xielyly99-cmyk.github.io/qianli-repair-tools/ql210.html): QL210-I, QL210-J, and QL210-K cartridges for QL-210 irons and the Mini 210C.
 - [QianLi Soldering Iron Handle](https://xielyly99-cmyk.github.io/qianli-repair-tools/ironhandle.html): T115, T210, T245, and T470. T210 and T245 cords are 1.2 m. T470 is 1.5 m.
 - [QianLi Strong Tin Absorption Wire](https://xielyly99-cmyk.github.io/qianli-repair-tools/tinwire.html): Pure copper braid, 2.0 mm wide and 1.5 m long. Low residue and lead-free. One pouch or a five-pack.
+
+## Blog
+
+- [Blog | QianLi Phone Repair Tools](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog.html): Product introductions, buying guides and factory updates from QianLi, a Shenzhen factory-direct wholesale supplier of phone repair tools.
+- [Introducing the Gorilla Trinocular 6558 Microscope](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-gorilla-6558.html): A look at the QianLi Gorilla Trinocular 6558, a 6.5X–58X microscope for board-level repair: eyepieces, lighting, and optional modules.
+- [Microscope or Thermal Camera? How to Choose for Board-Level Repair](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-microscope-or-thermal-camera.html): Compare the QianLi Gorilla Trinocular 6558 microscope and the Fire Eye Ultra thermal camera for board-level repair.
+- [Inside the QianLi Workshop in Shenzhen](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-inside-qianli-workshop.html): A look at the QianLi workshop in Shenzhen, where distributors are supplied factory-direct.
+- [High-Turnover Phone Opening & Glue Removal Tools: Essential Daily Consumables for Repair Shop Distributors](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-opening-glue-removal-tools.html): Stocking guide for mobile repair distributors and workshop buyers. Compare high-turnover QianLi 2D/3D screwdrivers, iHilt glue removal handles, DP blades, and screen pry tools for mixed-SKU wholesale orders.
