@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="assets/blog.css">
 
 <title>How to Read QianLi iBridge Type-C and Lightning DNDP Boards | QianLi Blog</title>
-<meta name="description" content="How the QianLi iBridge DNDP page says to measure a Type-C tail plug: power off, pen colors, and the CC and D+/D− notes it prints." />
+<meta name="description" content="How to measure a Type-C tail plug with the QianLi iBridge DNDP boards: power off, pen colors, and the CC and D+/D− readings." />
 <meta name="keywords" content="QianLi iBridge DNDP, Type-C tail plug test, Lightning charging board, diode voltage drop" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-dndp-charging-boards.html" />
@@ -20,7 +20,7 @@
 <link rel="alternate" hreflang="x-default" href="https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-dndp-charging-boards.html" />
 <meta property="og:type" content="article" />
 <meta property="og:title" content="How to Read QianLi iBridge Type-C and Lightning DNDP Boards | QianLi Blog" />
-<meta property="og:description" content="How the QianLi iBridge DNDP page says to measure a Type-C tail plug: power off, pen colors, and the CC and D+/D− notes it prints." />
+<meta property="og:description" content="How to measure a Type-C tail plug with the QianLi iBridge DNDP boards: power off, pen colors, and the CC and D+/D− readings." />
 <meta property="og:url" content="https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-dndp-charging-boards.html" />
 <meta property="og:image" content="https://xielyly99-cmyk.github.io/qianli-repair-tools/images/dndp/demo.jpg" />
 <link rel="icon" type="image/x-icon" href="favicon.ico">
@@ -34,7 +34,7 @@
   "@context": "https://schema.org",
   "@type": "BlogPosting",
   "headline": "How to Read QianLi iBridge Type-C and Lightning DNDP Boards",
-  "description": "How the QianLi iBridge DNDP page says to measure a Type-C tail plug: power off, pen colors, and the CC and D+/D− notes it prints.",
+  "description": "How to measure a Type-C tail plug with the QianLi iBridge DNDP boards: power off, pen colors, and the CC and D+/D− readings.",
   "url": "https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-dndp-charging-boards.html",
   "mainEntityOfPage": "https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-dndp-charging-boards.html",
   "image": "https://xielyly99-cmyk.github.io/qianli-repair-tools/images/dndp/demo.jpg",
@@ -146,7 +146,7 @@
         <span><span class="t-en">December 2026</span><span class="t-ar">ديسمبر 2026</span></span>
       </div>
       <h1><span class="t-en">How to Read QianLi iBridge Type-C and Lightning DNDP Boards</span><span class="t-ar">كيف تقرأ لوحات QianLi iBridge من نوع Type-C وLightning لفحص DNDP</span></h1>
-      <p class="art-dek"><span class="t-en">The diode-drop method and the resistance windows the DNDP page prints. The phone and the meter are not included.</span><span class="t-ar">طريقة هبوط الديود ونوافذ المقاومة التي تطبعها صفحة DNDP. الهاتف والمقياس غير مشمولين.</span></p>
+      <p class="art-dek"><span class="t-en">The diode-drop method and the resistance windows. The phone and the meter are not included.</span><span class="t-ar">طريقة هبوط الديود ونوافذ المقاومة. الهاتف والمقياس غير مشمولين.</span></p>
       <div class="art-by"><img src="assets/logo.png" alt="QianLi"><span><span class="t-en">QianLi Factory Sales · Shenzhen, China</span><span class="t-ar">مبيعات مصنع QianLi · شنزن، الصين</span></span></div>
     </div>
     <div class="art-cover photo product-shot">
@@ -164,12 +164,12 @@
 <p><span class="t-en">The <a href="dndp.html">QianLi iBridge DNDP boards</a> are two tail-plug boards for charging-path checks. Type-C is marked V1.0. Lightning is marked V1.1. They are not the <a href="ibridgea3.html">iBridge A3 tester</a>. The phone and the meter are not included.</span><span class="t-ar">إن <a href="dndp.html">لوحات QianLi iBridge DNDP</a> لوحتا ذيل شحن لفحص مسار الشحن. ‏Type-C معلَّم V1.0. ‏Lightning معلَّم V1.1. ليستا <a href="ibridgea3.html">فاحص iBridge A3</a>. الهاتف والمقياس غير مشمولين.</span></p>
 <h2 id="s1"><span class="t-en">Two boards</span><span class="t-ar">لوحتان</span></h2>
 <p><span class="t-en">The Type-C board has a USB-C plug on one end and a USB-C socket on the other, with a full 24-pin map: A1–A12 and B12–B1, plus larger GND and VBUS pads. The Lightning board has a Lightning plug and a USB-C socket. Its front pads, left to right, are GND, S_1, DN1, DP1, VBUS, DN2, DP2, S_2. The back runs the same eight names the other way. J1 is by the Lightning plug. J2 is by the USB-C socket. There is no A1–B12 row on the Lightning board.</span><span class="t-ar">لوحة Type-C لها قابس USB-C في طرف ومقبس USB-C في الطرف الآخر، مع خريطة 24 طرفاً كاملة: A1–A12 وB12–B1، بالإضافة إلى وسادات GND وVBUS الأكبر. لوحة Lightning لها قابس Lightning ومقبس USB-C. وساداتها الأمامية من اليسار إلى اليمين: GND وS_1 وDN1 وDP1 وVBUS وDN2 وDP2 وS_2. الخلف يجري الأسماء الثمانية نفسها بالاتجاه الآخر. ‏J1 بجانب قابس Lightning. ‏J2 بجانب مقبس USB-C. لا صف A1–B12 على لوحة Lightning.</span></p>
-<h2 id="s2"><span class="t-en">How the page says to measure</span><span class="t-ar">كيف تقول الصفحة أن يُقاس</span></h2>
-<p><span class="t-en">The red-box note says to turn off the power when testing the diode voltage drop, which the page also calls “resistance.” The red pen touches GND and the black pen measures positive resistance. The black pen touches GND and the red pen measures negative resistance.</span><span class="t-ar">ملاحظة الإطار الأحمر تقول أن يُطفأ التيار عند اختبار هبوط جهد الديود، وهو ما تسمّيه الصفحة أيضاً «مقاومة». القلم الأحمر يلمس GND والقلم الأسود يقيس المقاومة الموجبة. القلم الأسود يلمس GND والقلم الأحمر يقيس المقاومة السالبة.</span></p>
+<h2 id="s2"><span class="t-en">How to measure</span><span class="t-ar">طريقة القياس</span></h2>
+<p><span class="t-en">Turn off the power when testing the diode voltage drop, also called resistance. The red pen touches GND and the black pen measures positive resistance. The black pen touches GND and the red pen measures negative resistance.</span><span class="t-ar">أطفئ التيار عند اختبار هبوط جهد الديود، ويسمّى أيضاً مقاومة. القلم الأحمر يلمس GND والقلم الأسود يقيس المقاومة الموجبة. القلم الأسود يلمس GND والقلم الأحمر يقيس المقاومة السالبة.</span></p>
 <div class="table-wrap">
 <table>
 <thead>
-<tr><th scope="col"><span class="t-en">Item</span><span class="t-ar">البند</span></th><th scope="col"><span class="t-en">What the page states</span><span class="t-ar">ما تذكره الصفحة</span></th></tr>
+<tr><th scope="col"><span class="t-en">Item</span><span class="t-ar">البند</span></th><th scope="col"><span class="t-en">Specification</span><span class="t-ar">المواصفة</span></th></tr>
 </thead>
 <tbody>
 <tr><td><span class="t-en">D− / D+</span><span class="t-ar">D− / D+</span></td><td><span class="t-en">Positive resistance 400–800. Negative resistance 1000–OL.</span><span class="t-ar">مقاومة موجبة 400–800. مقاومة سالبة 1000–OL.</span></td></tr>
@@ -177,13 +177,13 @@
 </tbody>
 </table>
 </div>
-<p><span class="t-en">On CC1 / CC2, the page says: if OL (open circuit or short circuit) or the resistance is too high to stay stable, the charger may show no charging icon, flicker intermittently, or charge from one side. If the multimeter reads 0000 short circuit or the resistance is too low, the charger will have no response and no charging icon in the power-on state.</span><span class="t-ar">على CC1 / CC2 تقول الصفحة: إذا كانت القراءة OL (دائرة مفتوحة أو قصر) أو كانت المقاومة عالية جداً فلا تبقى مستقرة، فقد لا يُظهر الشاحن أيقونة شحن أو تومض بشكل متقطع أو يشحن من جانب واحد. إذا قرأ المقياس 0000 قصراً أو كانت المقاومة منخفضة جداً، فلن يستجيب الشاحن ولن تظهر أيقونة شحن في حالة التشغيل.</span></p>
-<p><span class="t-en">On D− / D+, the page says: if D−(DN) / D+(DP) connecting to GND causes OL, fast charging and data transmission may not be enabled.</span><span class="t-ar">على D− / D+ تقول الصفحة: إذا سبّب وصل D−(DN) / D+(DP) بالأرض OL، فقد لا يُفعَّل الشحن السريع ونقل البيانات.</span></p>
+<p><span class="t-en">On CC1 / CC2: if OL (open circuit or short circuit) or the resistance is too high to stay stable, the charger may show no charging icon, flicker intermittently, or charge from one side. If the multimeter reads 0000 short circuit or the resistance is too low, the charger will have no response and no charging icon in the power-on state.</span><span class="t-ar">على CC1 / CC2: إذا كانت القراءة OL (دائرة مفتوحة أو قصر) أو كانت المقاومة عالية جداً فلا تبقى مستقرة، فقد لا يُظهر الشاحن أيقونة شحن أو تومض بشكل متقطع أو يشحن من جانب واحد. إذا قرأ المقياس 0000 قصراً أو كانت المقاومة منخفضة جداً، فلن يستجيب الشاحن ولن تظهر أيقونة شحن في حالة التشغيل.</span></p>
+<p><span class="t-en">On D− / D+: if D−(DN) / D+(DP) connecting to GND causes OL, fast charging and data transmission may not be enabled.</span><span class="t-ar">على D− / D+: إذا سبّب وصل D−(DN) / D+(DP) بالأرض OL، فقد لا يُفعَّل الشحن السريع ونقل البيانات.</span></p>
 <h2 id="s3"><span class="t-en">What to check</span><span class="t-ar">ما الذي تتحقق منه</span></h2>
 <ul class="ck-list">
 <li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span><span class="t-en"><b>Which board.</b> Type-C silk is V1.0. Lightning silk is V1.1.</span><span class="t-ar"><b>أي لوحة.</b> حرير Type-C هو V1.0. حرير Lightning هو V1.1.</span></span></li>
-<li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span><span class="t-en"><b>Power.</b> Turn the power off before the diode-drop check the red box describes.</span><span class="t-ar"><b>التيار.</b> أطفئ التيار قبل فحص هبوط الديود الذي يصفه الإطار الأحمر.</span></span></li>
-<li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span><span class="t-en"><b>What is not in the box.</b> The demo note says the phone and the meter are not included.</span><span class="t-ar"><b>ما ليس في العلبة.</b> ملاحظة العرض تقول إن الهاتف والمقياس غير مشمولين.</span></span></li>
+<li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span><span class="t-en"><b>Power.</b> Turn the power off before the diode-drop check.</span><span class="t-ar"><b>التيار.</b> أطفئ التيار قبل فحص هبوط الديود.</span></span></li>
+<li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span><span class="t-en"><b>What is not in the box.</b> The phone and the meter are not included.</span><span class="t-ar"><b>ما ليس في العلبة.</b> الهاتف والمقياس غير مشمولين.</span></span></li>
 </ul>
 <h2 id="s4"><span class="t-en">Wholesale inquiry</span><span class="t-ar">استفسار الجملة</span></h2>
 <p><span class="t-en">QianLi supplies the DNDP boards factory-direct from Shenzhen, and sample kits are available. Send the model and quantity you need, and our factory sales team replies with a quotation.</span><span class="t-ar">تورّد QianLi لوحات DNDP مباشرة من مصنع شنزن، والعينات متاحة. أرسل الطراز والكمية التي تحتاجها، وسيرد فريق مبيعات المصنع بعرض السعر.</span></p>
@@ -199,11 +199,11 @@
       </article>
 
       <aside class="art-side">
-        <nav class="toc" aria-label="On this page">
-<h4><span class="t-en">On this page</span><span class="t-ar">في هذه الصفحة</span></h4>
+        <nav class="toc" aria-label="In this article">
+<h4><span class="t-en">In this article</span><span class="t-ar">في هذا المقال</span></h4>
 <ol>
 <li><a href="#s1"><span class="t-en">Two boards</span><span class="t-ar">لوحتان</span></a></li>
-<li><a href="#s2"><span class="t-en">How the page says to measure</span><span class="t-ar">كيف تقول الصفحة أن يُقاس</span></a></li>
+<li><a href="#s2"><span class="t-en">How to measure</span><span class="t-ar">طريقة القياس</span></a></li>
 <li><a href="#s3"><span class="t-en">What to check</span><span class="t-ar">ما الذي تتحقق منه</span></a></li>
 <li><a href="#s4"><span class="t-en">Wholesale inquiry</span><span class="t-ar">استفسار الجملة</span></a></li>
 </ol>
