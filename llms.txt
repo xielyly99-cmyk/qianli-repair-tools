@@ -1,10 +1,10 @@
 # QianLi Repair Tools
 
-> Shenzhen factory catalog of QianLi B2B wholesale phone repair tools. English and Arabic share the same page URLs.
+> Shenzhen factory catalog of QianLi B2B wholesale mobile phone repair tools — soldering microscopes, PCB thermal cameras, reballing platforms, and related bench tools. English and Arabic share the same page URLs.
 
 Catalog: https://xielyly99-cmyk.github.io/qianli-repair-tools/
 
-QianLi supplies phone repair tools from Shenzhen for distributors and repair shops. English and Arabic share the same page URL.
+QianLi supplies mobile phone repair tools from Shenzhen for distributors and repair shops, including soldering microscopes and PCB thermal cameras. English and Arabic share the same page URL.
 
 ## How a buyer inquires
 
@@ -14,21 +14,21 @@ QianLi supplies phone repair tools from Shenzhen for distributors and repair sho
 
 ## Catalog
 
-- [QianLi phone repair tools catalog](https://xielyly99-cmyk.github.io/qianli-repair-tools/): microscopes, thermal cameras, reballing platforms, diagnostic testers, disassembly tools, and rework supplies.
+- [QianLi mobile phone repair tools catalog](https://xielyly99-cmyk.github.io/qianli-repair-tools/): soldering microscopes, PCB thermal cameras, reballing platforms, diagnostic testers, disassembly tools, and rework supplies.
 
 ### Optical Camera
 
 - [QianLi 0.5X / 0.7X Microscope Barlow Lens](https://xielyly99-cmyk.github.io/qianli-repair-tools/barlow.html): 0.5X and 0.7X front lenses for the Gorilla objective. About 18 cm or 13 cm working distance, each ordered separately.
-- [QianLi Gorilla Trinocular 6558 Microscope](https://xielyly99-cmyk.github.io/qianli-repair-tools/gorilla.html): 6.5X–58X trinocular head for board-level repair. 0.5X and 0.7X Barlow lenses are ordered separately.
+- [QianLi Gorilla Trinocular 6558 Soldering Microscope](https://xielyly99-cmyk.github.io/qianli-repair-tools/gorilla.html): 6.5X–58X trinocular stereo head for PCB inspection and micro-soldering. 0.5X and 0.7X Barlow lenses are ordered separately.
 - [QianLi Super Cam · AI Gorilla](https://xielyly99-cmyk.github.io/qianli-repair-tools/supercam.html): Sony 1/1.8 in 8MP camera, HDMI 4K60 and Type-C 3.1 4K30, DC 12V/2A. Silver Ocean, Starry Night, or vertical body. CE EMC.
 
 ### Thermal Imaging
 
-- [QianLi Fire Eye Ultra Infrared Thermal Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/fireeye.html): 256×192, −20°C to 120°C, focus 2 mm to infinity. 60×24×41.5 mm, 84 g. Six palettes. Type-C 5V 1A. CE EMC and FCC.
+- [QianLi Fire Eye Ultra PCB Thermal Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/fireeye.html): 256×192 pocket PCB thermal camera for phone board inspection, −20°C to 120°C, focus 2 mm to infinity. 60×24×41.5 mm, 84 g. Six palettes. Type-C 5V 1A. CE EMC and FCC.
 - [QianLi IR EYE Ultra Z-Fold Foldable Thermal Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/zfold.html): 256×192 foldable thermal camera, −20°C to 120°C. 81×41×21 mm, 111 g, with a Z-fold stand. Type-C 5V 1A. CE EMC and FCC.
 - [QianLi IRW9 Wireless Thermal Image Transfer Device](https://xielyly99-cmyk.github.io/qianli-repair-tools/irw9.html): Back-clip Wi-Fi transmitter for a thermal head. 137×40×29 mm, 149.6 g. Clamp 135–176 mm. Fireye P2 optional.
 - [QianLi Super Cam Infrared Thermal Imaging Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/supercam2.html): Stand-mounted PCB thermal camera. IR 19200, visible 1920×1080, RJ45, 12 V DC, 0–400°C at 12.5 cm, 1.1 kg.
-- [QianLi Super Cam X Series 3D Infrared Thermal Imaging](https://xielyly99-cmyk.github.io/qianli-repair-tools/supercamx.html): Bench 3D thermal cameras. X256 and X9mm: 260×200. X384: 288×384. VOx, −20°C to 120°C, USB-C 5V. CE EMC and FCC.
+- [QianLi Super Cam X Series 3D PCB Thermal Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/supercamx.html): Bench 3D thermal cameras. X256 and X9mm: 260×200. X384: 288×384. VOx, −20°C to 120°C, USB-C 5V. CE EMC and FCC.
 
 ### Board Layering & Reballing
 
