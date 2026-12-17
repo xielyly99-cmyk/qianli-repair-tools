@@ -67,7 +67,7 @@
   });
 
   var hash = (location.hash || "").replace("#", "");
-  if (hash && document.querySelector('.cat-block[data-cat="' + hash + '"]')) {
+  if (/^[a-z0-9_-]+$/i.test(hash) && document.querySelector('.cat-block[data-cat="' + hash + '"]')) {
     applyFilter(hash);
   }
 
@@ -107,4 +107,199 @@
       if (e.key === "Escape") { closeLb(); closeDrawer(); }
     });
   }
+})();
+
+// QianLi wholesale enquiries. No new third-party dependencies.
+(function () {
+  const one = (s, root=document) => root.querySelector(s);
+  const all = s => Array.from(document.querySelectorAll(s));
+  const home = one('.hero-cta');
+  const detail = one('.pd-cta');
+  if (!home && !detail) return;
+  const lang = (en,ar) => document.documentElement.lang === 'ar' ? ar : en;
+  const title = card => one(card ? 'h3 .t-en' : 'h1 .t-en', card || document)?.textContent.trim() || '';
+  const current = detail ? title() : '';
+  const wa = 'https://wa.me/85252459362';
+  const mail = 'mailto:xielyly99@gmail.com';
+  const links = all('a[href="'+wa+'"], a[href="'+mail+'"]');
+  const css = document.createElement('style');
+  css.textContent = `
+    .ql-field{font:inherit;font-size:16px;font-weight:400;width:100%;min-width:0;padding:12px;border:1px solid #b6cece;border-radius:10px;color:#132626;background:white}
+    .ql-field:focus{outline:3px solid #b7e4de;border-color:#076762}
+    .ql-search{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:0 0 16px}
+    .ql-search input{flex:1 1 270px;max-width:540px}
+    .ql-search output{font-size:14px;color:#345959}
+    .ql-search button,.ql-form{background:none;border:0;color:#075c59;text-decoration:underline;font:inherit;cursor:pointer}
+    .p[hidden],.cat-block[hidden],.ql-search [hidden]{display:none!important}
+    #ql-box{margin:auto;width:min(460px,94vw);max-height:92dvh;border:0;border-radius:20px;padding:24px;color:var(--ink);box-shadow:0 24px 80px #00242140}
+    #ql-box::backdrop{background:#062f3099}
+    body:has(#ql-box[open]){overflow:hidden}
+    #ql-box h2{font-size:24px;line-height:1.3;padding-inline-end:36px;letter-spacing:normal}
+    #ql-box p{font-size:14px;line-height:1.5;color:#466363;margin:10px 0 16px}
+    #ql-box label{display:block;font-size:14px;font-weight:700}
+    #ql-box input{margin-top:6px}
+    .ql-row{display:grid;grid-template-columns:1fr 1.5fr;gap:12px;margin:14px 0 18px}
+    .ql-close{position:absolute;top:12px;inset-inline-end:12px;background:#edf5f5;width:38px;height:38px;border:0;border-radius:50%;font-size:24px;cursor:pointer;color:#104949}
+    .ql-action{cursor:pointer;font-family:inherit;border:0;width:100%;display:flex;align-items:center;justify-content:center;background:#0c6b6b;color:white;font-size:15px;min-height:46px;font-weight:700;border-radius:10px;padding:8px;line-height:1.35;text-align:center}
+    .ql-wa{background:#107644}
+    #ql-box .ql-email{margin-top:9px;background:#eaf5f4;color:#085955}
+    .ql-form{display:block;margin:14px auto 0;font-size:14px;padding:5px}
+    .ql-dock{display:none}
+    @media(max-width:520px){.hero-cta,.pd-cta{flex-direction:column}.hero-cta .btn,.pd-cta .btn{flex:none;min-height:48px;width:100%}}
+    @media(max-width:760px){
+      .ql-dock{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;bottom:0;inset-inline:0;z-index:30;padding:9px 12px calc(9px + env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#fff;box-shadow:0 -6px 20px #0832320d}
+      body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+      .nav-open .ql-dock,body:has(#ql-box[open]) .ql-dock,.ql-dock[hidden]{display:none}
+      .p-foot{gap:5px;flex-wrap:wrap}
+      .p-foot .btn{padding:0 4px;font-size:13px;white-space:normal;line-height:1.2;text-align:center}
+      .p-foot .btn svg{display:none}
+      .p-body{padding:12px}
+      .p-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+      #ql-box{padding:20px 16px}
+    }`;
+  document.head.append(css);
+  const box = document.createElement('dialog');
+  box.id = 'ql-box';
+  box.setAttribute('aria-labelledby','ql-heading');
+  box.innerHTML = `<button class="ql-close" type="button">×</button>
+    <h2 id="ql-heading"></h2><p></p>
+    <label><span></span><input class="ql-field" dir="auto" maxlength="180"></label>
+    <div class="ql-row"><label><span></span><input class="ql-field" inputmode="numeric" maxlength="10" dir="auto"></label>
+    <label><span></span><input class="ql-field" dir="auto" maxlength="65" autocomplete="country-name"></label></div>
+    <button type="button" class="ql-action ql-wa"></button>
+    <button type="button" class="ql-action ql-email"></button><button type="button" class="ql-form"></button>`;
+  document.body.append(box);
+  const [product,qty,country] = box.querySelectorAll('input');
+  const dock = document.createElement('div');
+  dock.className='ql-dock';
+  dock.innerHTML='<a class="ql-action" href="#quote"></a><a class="ql-action ql-wa" target="_blank" rel="noopener"></a>';
+  document.body.append(dock);
+  const form = one('#quote');
+  if (form && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([e])=>{dock.hidden=e.isIntersecting}).observe(form);
+  }
+  function message(model,amount='',place='') {
+    return [lang('Hi Lyly, could you send me wholesale pricing for QianLi repair tools?', 'مرحباً ليلى، أود معرفة أسعار الجملة لأدوات صيانة الهواتف من QianLi.'),
+      model && lang('Product: ','المنتج: ')+model,
+      amount && lang('Quantity: ','الكمية: ')+amount,
+      place && lang('Ship to: ','بلد الشحن: ')+place,
+      lang('Please include the minimum order, lead time and '+(place?'shipping cost.':'available quantity discounts.'), 'يرجى توضيح الحد الأدنى للطلب ومدة التجهيز و'+(place?'تكلفة الشحن.':'خصومات الكميات.'))
+    ].filter(Boolean).join('\n');
+  }
+  function target(isWA,model,amount,place) {
+    const body=encodeURIComponent(message(model,amount,place));
+    return isWA ? wa+'?text='+body : mail+'?subject='+encodeURIComponent(lang('Wholesale quote – ','طلب عرض سعر بالجملة – ')+(model||'QianLi'))+'&body='+body;
+  }
+  // Only send fixed placement names and public catalogue IDs to GA4.
+  function track(event,channel,placement,id){
+    if(typeof window.gtag==='function')window.gtag('event',event,{
+      contact_channel:channel,placement,item_id:id,site_language:document.documentElement.lang
+    });
+  }
+  function context(a){
+    const card=a.closest('article.p');
+    return [card?'card':dock.contains(a)?'mobile_bar':a.closest('.hero-cta')?'hero':a.closest('.pd-cta')?'detail':'page',
+      card?one('h3 a',card)?.getAttribute('href')?.split('#')[0]:current?location.pathname.split('/').pop():'catalog'];
+  }
+  let origin=['page','catalog'];
+  [...links,dock.lastElementChild].forEach(a=>a.addEventListener('click',()=>{
+    track('contact_click',a.href.startsWith(wa)?'whatsapp':'email',...context(a));
+  }));
+  function launch(isWA){
+    const url=target(isWA,...[product,qty,country].map(x=>x.value.trim()));
+    if(isWA)window.open(url,'_blank','noopener');
+    else location.href=url;
+    track('contact_click',isWA?'whatsapp':'email','dialog_'+origin[0],origin[1]);
+  }
+  one('.ql-wa',box).onclick=()=>launch(true);
+  one('.ql-email',box).onclick=()=>launch(false);
+  one('.ql-close',box).onclick=()=>box.close();
+  one('.ql-form',box).onclick=()=>{
+    box.close();
+    track("contact_click","website_form",...origin);
+    if(form) form.scrollIntoView(); else location.href='index.html#quote';
+  };
+  function openQuote(e){
+    if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||!box.showModal)return;
+    e.preventDefault();
+    const card=e.currentTarget.closest('article.p');
+    const model=card?title(card):current;
+    if(product.value!==model)qty.value='';
+    product.value=model;
+    origin=context(e.currentTarget);
+    box.showModal();
+    track("quote_open","dialog",...origin);
+    one('.ql-close',box).focus();
+  }
+  [...all('.p-foot a[href$="#quote"],.hero-cta a[href="#quote"],.pd-cta a[href="#quote"]'),dock.firstElementChild]
+    .forEach(a=>a.addEventListener('click',openQuote));
+  const filters=one('.filters');
+  const cards=all('.cat-block article.p');
+  let search,refresh;
+  if(filters && cards.length){
+    const bar=document.createElement('div');
+    bar.className='ql-search';
+    bar.innerHTML='<input class="ql-field" type="search" maxlength="80"><output aria-live="polite"></output><button type="button" hidden></button>';
+    filters.before(bar);
+    search=one('input',bar);
+    const clear=one('button',bar);
+    const normalize=s=>s.toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]/g,'');
+    const index=cards.map(c=>[c,normalize(c.textContent)]);
+    refresh=()=>{
+      const terms=search.value.trim().split(/\s+/).map(normalize).filter(Boolean);
+      let count=0;
+      index.forEach(([c,t])=>{
+        c.hidden=!terms.every(q=>t.includes(q));
+        if(!c.hidden)count++;
+      });
+      const selected=one('.filters .on')?.dataset.filter||'all';
+      all('.cat-block').forEach(b=>{
+        b.hidden=terms.length?!one('article.p:not([hidden])',b):selected!=='all'&&selected!==b.dataset.cat;
+        const label=one('.cat-block-head > span',b);
+        if(label)label.hidden=!!terms.length;
+      });
+      clear.hidden=!search.value;
+      clear.textContent=lang('Clear','مسح');
+      one('output',bar).textContent=!terms.length?'':count?lang(count+' matches','عدد النتائج '+count):lang('No matches. Try a shorter model name.','لا توجد نتائج. جرّب اسماً أقصر.');
+    };
+    search.oninput=()=>{if(search.value)all('.filters [data-filter]').forEach(b=>b.classList.toggle('on',b.dataset.filter==='all'));refresh()};
+    clear.onclick=()=>{search.value='';refresh();search.focus()};
+    all('[data-filter]').forEach(b=>b.addEventListener('click',()=>{
+      search.value='';refresh()
+    }));
+  }
+  function localize(){
+    function set(s,en,ar){const el=one(s,box);if(el)el.textContent=lang(en,ar)}
+    set('h2','Get a wholesale quote','اطلب عرض سعر بالجملة');
+    set('p','Add what you know. All fields are optional. Review and send your request in WhatsApp or your email app.','كل الحقول اختيارية. راجع طلبك وأرسله عبر واتساب أو تطبيق البريد الإلكتروني.');
+    set('label span','Model or tool','الطراز أو الأداة');
+    set('.ql-row label span','Quantity','الكمية');
+    set('.ql-row label:last-child span','Ship to','بلد الشحن');
+    set('.ql-wa','Continue to WhatsApp','المتابعة عبر واتساب');
+    set('.ql-email','Open email draft','فتح مسودة بريد إلكتروني');
+    set('.ql-form','Use the website form instead','استخدام نموذج الموقع');
+    one('.ql-close',box).ariaLabel=lang('Close','إغلاق');
+    product.placeholder=lang('e.g. Gorilla 6558 or thermal camera','مثلاً Gorilla 6558 أو كاميرا حرارية');
+    qty.placeholder=lang('e.g. 10','مثلاً 10');
+    country.placeholder=lang('Country or region','البلد أو المنطقة');
+    dock.firstElementChild.textContent=lang('Get a quote','اطلب عرض سعر');
+    dock.lastElementChild.textContent=lang('WhatsApp','واتساب');
+    [...links,dock.lastElementChild].forEach(a=>{
+      const card=a.closest('article.p');
+      const model=card?title(card):current;
+      a.href=target(a.classList.contains('ql-wa')||a.href.startsWith(wa),model);
+      if(card)a.setAttribute('aria-label',lang('WhatsApp about ','استفسر عبر واتساب عن ')+model);
+    });
+    if(search){
+      search.placeholder=lang('Search all tools by model or keyword','ابحث عن أداة بالاسم أو الطراز');
+      search.setAttribute('aria-label',search.placeholder);
+      refresh();
+    }
+  }
+  if(home){
+    one('.hero-text .lead .t-en').textContent='Source QianLi microscopes, thermal cameras and repair tools direct from Shenzhen. Ask for volume pricing, minimum order quantities and shipping to your country.';
+    one('.hero-text .lead .t-ar').textContent='اطلب مجاهر QianLi والكاميرات الحرارية وأدوات الصيانة مباشرة من شنزن. استفسر عن أسعار الكميات والحد الأدنى للطلب وتكلفة الشحن إلى بلدك.';
+  }
+  localize();
+  new MutationObserver(localize).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
