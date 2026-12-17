@@ -113,12 +113,62 @@
 (function () {
   const one = (s, root=document) => root.querySelector(s);
   const all = s => Array.from(document.querySelectorAll(s));
+  // Campaign attribution is limited to a short allowlist. No form values in events.
+  const qlParams = new URLSearchParams(location.search);
+  const knownSource = {facebook:'facebook',fb:'facebook',instagram:'instagram',ig:'instagram',google:'google',whatsapp:'whatsapp'};
+  const src = (qlParams.get('utm_source')||'').toLowerCase();
+  const originSite = /(^|\.)facebook\.com$/.test((document.referrer.split('/')[2]||''))?'facebook':'';
+  let channelCode = Object.hasOwn(knownSource,src)?knownSource[src]:originSite;
+  let marketCode = document.body.dataset.market||'';
+  try{
+    if(channelCode)sessionStorage.setItem('ql-source',channelCode);
+    else channelCode=sessionStorage.getItem('ql-source')||'';
+    if(marketCode)sessionStorage.setItem('ql-market',marketCode);
+    else marketCode=sessionStorage.getItem('ql-market')||'';
+  }catch(e){}
+  if(!['sa','ae','eg'].includes(marketCode))marketCode='general';
+  if(!['facebook','instagram','google','whatsapp'].includes(channelCode))channelCode='other';
+  const attribution={entry_channel:channelCode,market_code:marketCode};
+  function measure(event,props={}){
+    if(typeof window.gtag==='function')window.gtag('event',event,{...attribution,site_language:document.documentElement.lang,...props});
+  }
+  document.querySelectorAll('.ql-markets a,.trade-links a').forEach(a=>a.addEventListener('click',()=>measure('market_select',{destination_page:a.pathname.split('/').pop()})));
+  if(document.querySelector('iframe.tally-frame')) {
+    window.addEventListener('Tally.FormSubmitted',()=>measure('generate_lead',{contact_channel:'website_form'}));
+  }
   const home = one('.hero-cta');
   const detail = one('.pd-cta');
   if (!home && !detail) return;
   const lang = (en,ar) => document.documentElement.lang === 'ar' ? ar : en;
   const title = card => one(card ? 'h3 .t-en' : 'h1 .t-en', card || document)?.textContent.trim() || '';
   const current = detail ? title() : '';
+  const pageKey=location.pathname.split('/').pop().replace(/\.html$/,'');
+  function buyingTip(){
+    switch(pageKey){
+      case 'barlow':case 'gorilla':return lang('Please price the 0.5× and 0.7× Barlow lenses separately from the microscope.','يرجى تسعير عدستي Barlow ‏0.5× و0.7× بشكل منفصل عن المجهر.');
+      case 'fireeye':case 'zfold':case 'supercamx':case 'supercam2':case 'irw9':
+        return lang('Please confirm device compatibility, required software and included mounts or cables.','يرجى تأكيد توافق الجهاز والبرامج المطلوبة والحوامل أو الكابلات المرفقة.');
+      case 'flyfish2d':return lang('Please quote the screwdriver types separately and as a set.','يرجى تسعير أنواع المفكات بشكل منفرد وكمجموعة.');
+      case '007':return lang('Please confirm the blade and handle references and quote spare blades separately.','يرجى تأكيد رقم الشفرة والمقبض وتسعير الشفرات الاحتياطية بشكل منفصل.');
+    }
+    if(/^(reball|beestencil|i18mid|isocket|ipmetal|rd02)/.test(pageKey))return lang('Please confirm supported phone models and which stencils or fixtures are included.','يرجى تأكيد موديلات الهواتف المتوافقة والقوالب أو الحوامل المرفقة.');
+    if(/^(ibridgea3|dndp|typectest|lt2|88fid|apollo|x12b|calibrator|tagb)$/.test(pageKey))return lang('Please confirm supported devices, adapters and any activation requirements.','يرجى تأكيد الأجهزة المتوافقة والمحولات وأي متطلبات للتفعيل.');
+    return lang('Please quote trial and repeat orders separately, including pack size and available variants.','يرجى تسعير الطلب التجريبي وطلبات إعادة التوريد بشكل منفصل مع توضيح عدد القطع في العبوة والخيارات المتوفرة.');
+  }
+  const tip=detail?buyingTip:null;
+  let buyNote;
+  if(detail){
+    const note=document.createElement('div');
+    note.style.cssText='margin:14px 0;padding:14px 16px;border-inline-start:3px solid #0c6b6b;background:#f0f7f7;color:#174647;font-size:14px;line-height:1.55';
+    note.innerHTML='<b class="t-en">Included in your WhatsApp quote request</b><b class="t-ar">ضمن طلب عرض السعر عبر واتساب</b><div></div><a style="text-decoration:underline" class="t-en" href="distributors.html#packing">Ask about carton size and shipping</a><a style="text-decoration:underline" class="t-ar" href="distributors-ar.html#packing">اسأل عن أبعاد الكرتون والشحن</a>';
+    buyNote=note.querySelector('div');
+    note.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+      try{sessionStorage.setItem('ql-pack',JSON.stringify({model:current,time:Date.now()}))}catch(e){}
+      measure('packing_request_open',{item_id:pageKey});
+    }));
+    detail.after(note);
+    measure('view_item',{item_id:pageKey,items:[{item_id:pageKey,item_name:current}]});
+  }
   const wa = 'https://wa.me/85252459362';
   const mail = 'mailto:xielyly99@gmail.com';
   const links = all('a[href="'+wa+'"], a[href="'+mail+'"]');
@@ -180,6 +230,7 @@
   }
   function message(model,amount='',place='') {
     return [lang('Hi Lyly, could you send me wholesale pricing for QianLi repair tools?', 'مرحباً ليلى، أود معرفة أسعار الجملة لأدوات صيانة الهواتف من QianLi.'),
+      model && model===current && tip ? tip() : '',
       model && lang('Product: ','المنتج: ')+model,
       amount && lang('Quantity: ','الكمية: ')+amount,
       place && lang('Ship to: ','بلد الشحن: ')+place,
@@ -193,7 +244,7 @@
   // Only send fixed placement names and public catalogue IDs to GA4.
   function track(event,channel,placement,id){
     if(typeof window.gtag==='function')window.gtag('event',event,{
-      contact_channel:channel,placement,item_id:id,site_language:document.documentElement.lang
+      ...attribution,contact_channel:channel,placement,item_id:id,site_language:document.documentElement.lang
     });
   }
   function context(a){
@@ -269,6 +320,7 @@
     }));
   }
   function localize(){
+    if(buyNote)buyNote.textContent=tip();
     function set(s,en,ar){const el=one(s,box);if(el)el.textContent=lang(en,ar)}
     set('h2','Get a wholesale quote','اطلب عرض سعر بالجملة');
     set('p','Add what you know. All fields are optional. Review and send your request in WhatsApp or your email app.','كل الحقول اختيارية. راجع طلبك وأرسله عبر واتساب أو تطبيق البريد الإلكتروني.');
