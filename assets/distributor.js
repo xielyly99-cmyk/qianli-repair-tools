@@ -27,6 +27,7 @@
   const t = (en, arabic) => ar ? arabic : en;
   const panel = document.querySelector('#request');
   const el = id => document.getElementById(id);
+  if(location.hash==='#sample')el('intent').value='sample';
   if(location.hash==='#partner')el('intent').value='partner';
   if(location.hash==='#packing')el('intent').value='packing';
   const placement=document.body.dataset.page||'distributor';

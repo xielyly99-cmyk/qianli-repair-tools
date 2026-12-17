@@ -166,11 +166,16 @@
       try{sessionStorage.setItem('ql-pack',JSON.stringify({model:current,time:Date.now()}))}catch(e){}
       measure('packing_request_open',{item_id:pageKey});
     }));
-    detail.after(note);
+    const summary=one('.pd-info .pd-sum');
+    if(summary)summary.after(detail);
+    note.className='buying-note';
+    if(detail.parentElement)detail.parentElement.append(note);
     measure('view_item',{item_id:pageKey,items:[{item_id:pageKey,item_name:current}]});
   }
   const wa = 'https://wa.me/85252459362';
   const mail = 'mailto:xielyly99@gmail.com';
+  const topWhatsApp=one('.hdr-actions .btn-wa');
+  if(topWhatsApp)topWhatsApp.setAttribute('aria-label','WhatsApp');
   const links = all('a[href="'+wa+'"], a[href="'+mail+'"]');
   const css = document.createElement('style');
   css.textContent = `
@@ -249,6 +254,8 @@
   }
   function context(a){
     const card=a.closest('article.p');
+    if(a.dataset.plan)return ['stock_list','plan_'+a.dataset.plan];
+    if(a.classList.contains('cert-action'))return ['factory','documentation'];
     return [card?'card':dock.contains(a)?'mobile_bar':a.closest('.hero-cta')?'hero':a.closest('.pd-cta')?'detail':'page',
       card?one('h3 a',card)?.getAttribute('href')?.split('#')[0]:current?location.pathname.split('/').pop():'catalog'];
   }
@@ -257,7 +264,9 @@
     track('contact_click',a.href.startsWith(wa)?'whatsapp':'email',...context(a));
   }));
   function launch(isWA){
-    const url=target(isWA,...[product,qty,country].map(x=>x.value.trim()));
+    const args=[product,qty,country].map(x=>x.value.trim());
+    const url=origin[0]==='factory' ? (isWA?wa+'?text=':mail+'?subject=QianLi%20documentation&body=')+
+      encodeURIComponent([lang('Please send the available CE / FCC documents for my models.','يرجى إرسال وثائق CE / FCC المتاحة للطرازات المطلوبة.'),...args].filter(Boolean).join('\n')):target(isWA,...args);
     if(isWA)window.open(url,'_blank','noopener');
     else location.href=url;
     track('contact_click',isWA?'whatsapp':'email','dialog_'+origin[0],origin[1]);
@@ -274,15 +283,21 @@
     if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||!box.showModal)return;
     e.preventDefault();
     const card=e.currentTarget.closest('article.p');
-    const model=card?title(card):current;
+    const model=e.currentTarget.dataset.models||(card?title(card):current);
     if(product.value!==model)qty.value='';
     product.value=model;
     origin=context(e.currentTarget);
+    if(origin[0]==='factory')product.value='';
+    one('.ql-row label',box).hidden=origin[0]==='factory';
+    one('.ql-row',box).style.gridTemplateColumns=origin[0]==='factory'?'1fr':'';
+    if(origin[0]==='factory')qty.value='';
+    product.placeholder=origin[0]==='factory'?'Gorilla 6558, Fire Eye Ultra':lang('e.g. Gorilla 6558 or thermal camera','مثلاً Gorilla 6558 أو كاميرا حرارية');
+    one('h2',box).textContent=origin[0]==='factory'?lang('Request documents','اطلب الوثائق'):lang('Get a wholesale quote','اطلب عرض سعر بالجملة');
     box.showModal();
     track("quote_open","dialog",...origin);
     one('.ql-close',box).focus();
   }
-  [...all('.p-foot a[href$="#quote"],.hero-cta a[href="#quote"],.pd-cta a[href="#quote"]'),dock.firstElementChild]
+  [...all('[data-models],.p-foot a[href$="#quote"],.hero-cta a[href="#quote"],.pd-cta a[href="#quote"]'),dock.firstElementChild]
     .forEach(a=>a.addEventListener('click',openQuote));
   const filters=one('.filters');
   const cards=all('.cat-block article.p');
@@ -349,8 +364,21 @@
     }
   }
   if(home){
-    one('.hero-text .lead .t-en').textContent='Source QianLi microscopes, thermal cameras and repair tools direct from Shenzhen. Ask for volume pricing, minimum order quantities and shipping to your country.';
-    one('.hero-text .lead .t-ar').textContent='اطلب مجاهر QianLi والكاميرات الحرارية وأدوات الصيانة مباشرة من شنزن. استفسر عن أسعار الكميات والحد الأدنى للطلب وتكلفة الشحن إلى بلدك.';
+    const slides=all('.feature-slide');
+    const controls=one('.stepper');
+    if(controls && slides.length>1){
+      let index=0;
+      controls.hidden=false;
+      controls.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+        slides[index].hidden=true;
+        index=(index+Number(b.dataset.step)+slides.length)%slides.length;
+        const active=slides[index];
+        one('img',active).loading='eager';
+        active.hidden=false;
+        one('span[dir]',controls).textContent=String(index+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
+        measure('featured_select',{item_id:active.getAttribute('href')});
+      }));
+    }
   }
   localize();
   new MutationObserver(localize).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
