@@ -143,7 +143,11 @@
   ]
 }
 </script>
-</head>
+<style>
+.trade-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;margin-top:16px}
+.trade-links a{color:#075956;font-size:15px;font-weight:700;padding:7px 0;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:520px){.trade-links{gap:0 14px}.trade-links a{font-size:14px;min-height:42px}}
+</style></head>
 <body>
 <svg width="0" height="0" style="position:absolute">
   <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></symbol>
@@ -215,7 +219,7 @@
   <a href="#faq"><span class="t-en">FAQ</span><span class="t-ar">الأسئلة الشائعة</span></a><a href="blog.html"><span class="t-en">Blog</span><span class="t-ar">المدونة</span></a>
   <a href="#quote"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a>
   <a href="#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span></a>
-  <div class="drawer-lang">
+  <a class="t-en" href="distributors.html">Distributor inquiries</a><a class="t-ar" href="distributors-ar.html">طلبات التوزيع</a><div class="drawer-lang">
     <button type="button" data-set-lang="en">English</button>
     <button type="button" data-set-lang="ar">العربية</button>
   </div>
@@ -231,6 +235,7 @@
         <a class="btn btn-teal" href="#quote"><span class="t-en">Get Wholesale Quote</span><span class="t-ar">اطلب عرض سعر بالجملة</span> <svg width="18" height="18" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         <a class="btn btn-wa" href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg><span class="t-en">WhatsApp Sales</span><span class="t-ar">مبيعات واتساب</span></a>
       </div>
+      <div class="trade-links"><a class="t-en" href="distributors.html#request">Request a price list</a><a class="t-ar" href="distributors-ar.html#request">اطلب قائمة الأسعار</a><a class="t-en" href="distributors.html#partner">Become a distributor</a><a class="t-ar" href="distributors-ar.html#partner">كن موزعاً</a></div>
       <div class="hero-note"><svg width="16" height="16" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Reply within 24 hours · Lyly, Factory Sales</span><span class="t-ar">رد خلال 24 ساعة · ليلى، مبيعات المصنع</span></div>
     </div>
     <div class="visual">
@@ -1067,7 +1072,7 @@
         <ul>
           <li><a href="index.html#about"><span class="t-en">About / Factory</span><span class="t-ar">عن المصنع</span></a></li>
           <li><a href="index.html#certificates"><span class="t-en">Certificates</span><span class="t-ar">الشهادات</span></a></li>
-          <li><a href="index.html#faq"><span class="t-en">FAQ</span><span class="t-ar">الأسئلة الشائعة</span></a></li><li><a href="blog.html"><span class="t-en">Blog</span><span class="t-ar">المدونة</span></a></li>
+          <li><a class="t-en" href="distributors.html">Distributors</a><a class="t-ar" href="distributors-ar.html">الموزعون</a></li><li><a href="index.html#faq"><span class="t-en">FAQ</span><span class="t-ar">الأسئلة الشائعة</span></a></li><li><a href="blog.html"><span class="t-en">Blog</span><span class="t-ar">المدونة</span></a></li>
           <li><a href="index.html#quote"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a></li>
           <li><a href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span></a></li>
         </ul>
@@ -1090,6 +1095,6 @@
 </footer>
 <div id="lightbox" hidden><button type="button" id="lightbox-close" aria-label="Close">×</button><img alt=""></div>
 <script src="https://tally.so/widgets/embed.js"></script>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=20261217b"></script>
 </body>
 </html>

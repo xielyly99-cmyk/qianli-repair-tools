@@ -260,7 +260,7 @@
       });
       clear.hidden=!search.value;
       clear.textContent=lang('Clear','مسح');
-      one('output',bar).textContent=!terms.length?'':count?lang(count+' matches','عدد النتائج '+count):lang('No matches. Try a shorter model name.','لا توجد نتائج. جرّب اسماً أقصر.');
+      one('output',bar).textContent=!terms.length?'':count?lang(count===1?'1 match':count+' matches','عدد النتائج '+count):lang('No matches. Try a shorter model name.','لا توجد نتائج. جرّب اسماً أقصر.');
     };
     search.oninput=()=>{if(search.value)all('.filters [data-filter]').forEach(b=>b.classList.toggle('on',b.dataset.filter==='all'));refresh()};
     clear.onclick=()=>{search.value='';refresh();search.focus()};
