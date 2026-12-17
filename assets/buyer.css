@@ -1,0 +1,9 @@
+.market-help{margin:24px 0 4px;padding:19px 22px;background:white;border:1px solid #cddfdd;border-inline-start:4px solid #096c65;border-radius:10px}
+.market-help h2{font-size:20px;margin:0 0 8px}
+.market-help p{font-size:15px;line-height:1.6;margin:8px 0}
+.market-help ul{padding-inline-start:19px;color:#294c49;font-size:14px;line-height:1.65}
+.market-help li+li{margin-top:5px}
+.market-help a{display:inline-block;font-weight:700;font-size:14px;text-decoration:underline;color:#075b55;text-underline-offset:3px;padding-block:10px}
+.market-help .market-shortlist{margin:6px 0 0;background:#08615c;font-size:14px;padding:11px 14px;min-height:44px}
+.market-help .market-shortlist:hover{background:#034642}
+@media(max-width:840px){.market-help{padding:16px;margin-block:18px}.market-help h2{font-size:18px}}

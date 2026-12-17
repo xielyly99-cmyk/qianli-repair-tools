@@ -1,26 +1,47 @@
 (() => {
-  // Campaign attribution is limited to a short allowlist. No form values in events.
-  const qlParams = new URLSearchParams(location.search);
-  const knownSource = {facebook:'facebook',fb:'facebook',instagram:'instagram',ig:'instagram',google:'google',whatsapp:'whatsapp'};
-  const src = (qlParams.get('utm_source')||'').toLowerCase();
-  const originSite = /(^|\.)facebook\.com$/.test((document.referrer.split('/')[2]||''))?'facebook':'';
-  let channelCode = Object.hasOwn(knownSource,src)?knownSource[src]:originSite;
-  let marketCode = document.body.dataset.market||'';
-  try{
-    if(channelCode)sessionStorage.setItem('ql-source',channelCode);
-    else channelCode=sessionStorage.getItem('ql-source')||'';
-    if(marketCode)sessionStorage.setItem('ql-market',marketCode);
-    else marketCode=sessionStorage.getItem('ql-market')||'';
-  }catch(e){}
-  if(!['sa','ae','eg'].includes(marketCode))marketCode='general';
-  if(!['facebook','instagram','google','whatsapp'].includes(channelCode))channelCode='other';
-  const attribution={entry_channel:channelCode,market_code:marketCode};
+  // Only keep public campaign labels, never raw referrers, click IDs or form data.
+  const params=new URLSearchParams(location.search);
+  const allowed=(value,list)=>list.includes(value)?value:'';
+  const sourceNames={facebook:'facebook',fb:'facebook',instagram:'instagram',ig:'instagram',google:'google',whatsapp:'whatsapp'};
+  const src=(params.get('utm_source')||'').toLowerCase();
+  const refHost=(()=>{try{return new URL(document.referrer).hostname}catch{return ''}})();
+  const referred=/(^|\.)facebook\.com$/.test(refHost)?'facebook':/(^|\.)instagram\.com$/.test(refHost)?'instagram':/(^|\.)google\.(com|ae|com\.sa|com\.eg)$/.test(refHost)?'google':'';
+  let previous={};
+  try{previous=JSON.parse(sessionStorage.getItem('ql-attribution-v6'))||{}}catch{}
+  if(!previous.at||Date.now()-previous.at>1800000||src||referred)previous={};
+  const source=Object.hasOwn(sourceNames,src)?sourceNames[src]:referred||previous.source;
+  const channelCode=allowed(source,Object.values(sourceNames))||'other';
+  const marketCode=allowed(document.body.dataset.market||previous.market,['sa','ae','eg'])||'general';
+  const campaign=allowed(params.get('utm_campaign')||previous.campaign,['repair_tools','sa_microscopes','ae_thermal','eg_tools'])||'none';
+  const medium=allowed(params.get('utm_medium')||previous.medium,['paid_social','organic_social','social','cpc','email'])||'unknown';
+  const creative=allowed(params.get('utm_content')||previous.creative,['video','catalog','reel','page','demo','post'])||'none';
+  const attribution={entry_channel:channelCode,market_code:marketCode,ql_campaign:campaign,ql_medium:medium,ql_creative:creative};
+  try{sessionStorage.setItem('ql-attribution-v6',JSON.stringify({source:channelCode,market:marketCode,campaign,medium,creative,at:Date.now()}))}catch{}
+  function campaignRef(){
+    if(!['facebook','instagram'].includes(channelCode)||campaign==='none')return '';
+    return ['Ref. QL',channelCode==='facebook'?'FB':'IG',medium==='paid_social'?'AD':medium==='organic_social'?'POST':'SOC',campaign,creative,document.documentElement.lang].join('-');
+  }
   function measure(event,props={}){
     if(typeof window.gtag==='function')window.gtag('event',event,{...attribution,site_language:document.documentElement.lang,...props});
   }
   document.querySelectorAll('.ql-markets a,.trade-links a').forEach(a=>a.addEventListener('click',()=>measure('market_select',{destination_page:a.pathname.split('/').pop()})));
-  if(document.querySelector('iframe.tally-frame')) {
-    window.addEventListener('Tally.FormSubmitted',()=>measure('generate_lead',{contact_channel:'website_form'}));
+  const qlFrame=document.querySelector('iframe.tally-frame');
+  if(qlFrame){
+    let lastSubmit=0;
+    function submitted(){
+      const now=Date.now();
+      if(now-lastSubmit<5000)return;
+      lastSubmit=now;
+      measure('generate_lead',{contact_channel:'website_form'});
+    }
+    window.addEventListener('Tally.FormSubmitted',submitted);
+    window.addEventListener('message',event=>{
+      if(event.origin!=='https://tally.so'||event.source!==qlFrame.contentWindow)return;
+      try{
+        const message=typeof event.data==='string'?JSON.parse(event.data):event.data;
+        if(message?.event==='Tally.FormSubmitted')submitted();
+      }catch{}
+    });
   }
   const lang = document.documentElement.lang;
   const ar = lang === 'ar';
@@ -74,8 +95,29 @@
   }));
   el('models').addEventListener('input',syncButtons);
   syncButtons();
+  const stockButton=document.querySelector('.market-shortlist');
+  if(stockButton){
+    stockButton.addEventListener('click',()=>{
+      const field=el('models');
+      const selected=field.value.split(/[,،]/).map(s=>s.trim()).filter(Boolean);
+      for(const item of stockButton.dataset.list.split('|')){
+        if(!selected.some(s=>s.toLowerCase()===item.toLowerCase()))selected.push(item);
+      }
+      field.value=selected.join(', ');
+      field.dispatchEvent(new Event('input',{bubbles:true}));
+      measure('shortlist_add',{placement,model_count:selected.length});
+      field.focus({preventScroll:true});
+      field.scrollIntoView({block:'center'});
+    });
+  }
   const formLink=panel.querySelector('a[href*="#quote"]');
   if(formLink)formLink.addEventListener('click',()=>track('contact_click','website_form'));
+  if(campaignRef()){
+    document.querySelectorAll('footer a[href^="https://wa.me/"],footer a[href^="mailto:"]').forEach(a=>{
+      const intro=t('Hi Lyly, please send wholesale information.','مرحباً ليلى، أرجو إرسال معلومات البيع بالجملة.');
+      a.href+=(a.protocol==='mailto:'?'?body=':'?text=')+encodeURIComponent(intro+'\n'+campaignRef());
+    });
+  }
   document.querySelectorAll('footer a[href^="mailto:"], footer a[href^="https://wa.me/"]').forEach(a=>a.addEventListener('click',()=>track('contact_click',a.protocol==='mailto:'?'email':'whatsapp')));
   function track(event,channel){
     if(typeof window.gtag==='function')window.gtag('event',event,{
@@ -96,7 +138,8 @@
       value('qty') && t('Quantity: ','الكمية: ')+value('qty'),
       value('country') && t('Destination: ','الوجهة: ')+value('country'),
       t('Please include price breaks, minimum order by model and lead time.','يرجى توضيح أسعار الكميات والحد الأدنى للطلب لكل طراز ومدة التجهيز.'),
-      value('country') && t('Please also estimate shipping.','يرجى تقدير تكلفة الشحن أيضاً.')
+      value('country') && t('Please also estimate shipping.','يرجى تقدير تكلفة الشحن أيضاً.'),
+      campaignRef()
     ].filter(Boolean).join('\n');
   }
   el('wa').onclick=()=>{
