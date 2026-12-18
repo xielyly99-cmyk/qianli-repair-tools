@@ -257,7 +257,14 @@
   document.body.append(dock);
   const form = one('#quote');
   if (form && 'IntersectionObserver' in window) {
-    new IntersectionObserver(([e])=>{dock.hidden=e.isIntersecting}).observe(form);
+    const heroActions=one('.ql-home .hero-cta');
+    const visible=new Set();
+    const observer=new IntersectionObserver(entries=>{
+      entries.forEach(e=>e.isIntersecting?visible.add(e.target):visible.delete(e.target));
+      dock.hidden=visible.size>0;
+    });
+    observer.observe(form);
+    if(heroActions){dock.hidden=true;observer.observe(heroActions)}
   }
   function message(model,amount='',place='') {
     return [lang('Hi Lyly, could you send me wholesale pricing for QianLi repair tools?', 'مرحباً ليلى، أود معرفة أسعار الجملة لأدوات صيانة الهواتف من QianLi.'),
@@ -281,6 +288,7 @@
   }
   function context(a){
     const card=a.closest('article.p');
+    if(a.classList.contains('feature-price'))return ['spotlight',one('.feature-slide:not([hidden])').getAttribute('href')];
     if(a.dataset.plan)return ['stock_list','plan_'+a.dataset.plan];
     if(a.classList.contains('cert-action'))return ['factory','documentation'];
     return [card?'card':dock.contains(a)?'mobile_bar':a.closest('.hero-cta')?'hero':a.closest('.pd-cta')?'detail':'page',
@@ -391,6 +399,9 @@
     }
   }
   if(home){
+    all('.buyer-proof a,.home-paths a').forEach(a=>a.addEventListener('click',()=>{
+      measure('buyer_navigation',{destination_page:a.getAttribute('href'),placement:a.closest('.buyer-proof')?'proof':'hero'});
+    }));
     const slides=all('.feature-slide');
     const controls=one('.stepper');
     if(controls && slides.length>1){
@@ -402,6 +413,8 @@
         const active=slides[index];
         one('img',active).loading='eager';
         active.hidden=false;
+        const price=one('.feature-price');
+        if(price)price.dataset.models=one('strong',active).textContent.trim();
         one('span[dir]',controls).textContent=String(index+1).padStart(2,'0')+' / '+String(slides.length).padStart(2,'0');
         measure('featured_select',{item_id:active.getAttribute('href')});
       }));
