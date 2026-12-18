@@ -78,6 +78,8 @@
     function select(i) {
       var t = thumbs[i];
       if (!t || !main) return;
+      // Always use the original file for zoom, even when the first view is compressed.
+      main.removeAttribute("data-full");
       main.src = t.getAttribute("data-src");
       var ar = document.documentElement.lang === "ar";
       main.alt = t.getAttribute(ar ? "data-alt-ar" : "data-alt-en") || t.getAttribute("data-alt") || "";
@@ -94,7 +96,7 @@
     var lbImg = lb.querySelector("img");
     document.querySelectorAll("[data-zoom]").forEach(function (img) {
       img.addEventListener("click", function () {
-        lbImg.src = img.currentSrc || img.src;
+        lbImg.src = img.getAttribute("data-full") || img.currentSrc || img.src;
         lbImg.alt = img.alt || "";
         lb.hidden = false;
       });
