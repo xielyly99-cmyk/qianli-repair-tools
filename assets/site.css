@@ -1,8 +1,8 @@
 :root{
   --teal:#0c6b6b; --teal-d:#084f4f; --teal-dd:#062f30;
-  --teal-soft:#e8f3f3; --teal-tint:#f2f8f8;
-  --red:#d70a1b; --ink:#132626; --body:#3f5555; --muted:#647a7a;
-  --line:#dfeaea; --bg:#f5f8f8; --wa:#1fa855; --ph-bg:#fdf6e8; --ph:#b7791f;
+  --teal-soft:#e7f3f2; --teal-tint:#f4f8f7;
+  --red:#d70a1b; --ink:#122426; --body:#3d5554; --muted:#5e7574;
+  --line:#e3e9e8; --bg:#f4f7f6; --wa:#1fa855; --ph-bg:#fdf6e8; --ph:#b7791f;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:auto}
@@ -578,7 +578,7 @@ html[dir="rtl"] #factory-photo,html[dir="rtl"] #factory-photo img{transform:none
 }
 
 /* Shared navigation and product detail layouts */
-:root{--teal:#006864;--teal-d:#004e4b;--ink:#102d31;--body:#3c5659;--muted:#516b6e}
+:root{--teal:#0c6b6b;--teal-d:#084f4f;--ink:#122426;--body:#3d5554;--muted:#5e7574}
 :focus-visible{outline:3px solid #098785;outline-offset:4px}
 html{scroll-padding-bottom:82px}
 .header .wrap{height:74px;gap:20px}
