@@ -112,13 +112,6 @@
   }
   const formLink=panel.querySelector('a[href*="#quote"]');
   if(formLink)formLink.addEventListener('click',()=>track('contact_click','website_form'));
-  if(campaignRef()){
-    document.querySelectorAll('footer a[href^="https://wa.me/"],footer a[href^="mailto:"]').forEach(a=>{
-      const intro=t('Hi Lyly, please send wholesale information.','مرحباً ليلى، أرجو إرسال معلومات البيع بالجملة.');
-      a.href+=(a.protocol==='mailto:'?'?body=':'?text=')+encodeURIComponent(intro+'\n'+campaignRef());
-    });
-  }
-  document.querySelectorAll('footer a[href^="mailto:"], footer a[href^="https://wa.me/"]').forEach(a=>a.addEventListener('click',()=>track('contact_click',a.protocol==='mailto:'?'email':'whatsapp')));
   function track(event,channel){
     if(typeof window.gtag==='function')window.gtag('event',event,{
       ...attribution,placement, contact_channel:channel,site_language:lang,
@@ -142,6 +135,44 @@
       campaignRef()
     ].filter(Boolean).join('\n');
   }
+  const review=el('review');
+  if(review){
+    const draft=el('draftText'), status=el('copyStatus');
+    const refresh=()=>{
+      status.textContent='';
+      if(review.open)draft.value=prepare();
+    };
+    review.hidden=false;
+    review.addEventListener('toggle',()=>{
+      refresh();
+      if(review.open)measure('quote_preview',{placement});
+    });
+    panel.addEventListener('input',refresh);
+    panel.addEventListener('change',refresh);
+    document.querySelectorAll('a[href="#packing"]').forEach(a=>a.addEventListener('click',refresh));
+    window.addEventListener('pageshow',refresh);
+    el('copyDraft').onclick=async()=>{
+      refresh();
+      const message=draft.value;
+      try{
+        await navigator.clipboard.writeText(message);
+        measure('quote_copy',{placement});
+        if(draft.value===message)status.textContent=t('Copied. Paste into your chat or email to send.','تم النسخ. الصق الطلب في المحادثة أو البريد لإرساله.');
+      }catch{
+        draft.focus();
+        draft.select();
+        status.textContent=t('Use Copy on the selected text, then paste it into your chat.','انسخ النص المحدد ثم الصقه في المحادثة.');
+      }
+    };
+  }
+  // Keep personal details out of static outbound links and analytics.
+  document.querySelectorAll('footer a[href^="mailto:"],footer a[href^="https://wa.me/"]').forEach(a=>{
+    a.addEventListener('click',event=>{
+      if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
+      event.preventDefault();
+      el(a.protocol==='mailto:'?'email':'wa').click();
+    });
+  });
   el('wa').onclick=()=>{
     window.open('https://wa.me/85252459362?text='+encodeURIComponent(prepare()),'_blank','noopener');
     track('contact_click','whatsapp');
