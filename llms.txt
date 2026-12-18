@@ -1,10 +1,10 @@
 # QianLi Repair Tools
 
-> Shenzhen factory catalog of QianLi B2B wholesale mobile phone repair tools — soldering microscopes, PCB thermal cameras, reballing platforms, and related bench tools. English and Arabic share the same page URLs.
+> Shenzhen factory catalog of QianLi B2B wholesale mobile phone repair tools — soldering microscopes, PCB thermal cameras, reballing platforms, and related bench tools. Product pages keep English and Arabic on one URL. Four blog articles also have standalone Arabic pages.
 
 Catalog: https://xielyly99-cmyk.github.io/qianli-repair-tools/
 
-QianLi supplies mobile phone repair tools from Shenzhen for distributors and repair shops, including soldering microscopes and PCB thermal cameras. English and Arabic share the same page URL.
+QianLi supplies mobile phone repair tools from Shenzhen for distributors and repair shops, including soldering microscopes and PCB thermal cameras. Product pages keep English and Arabic on one URL. Four blog articles also have standalone Arabic pages.
 
 ## How a buyer inquires
 
@@ -113,10 +113,14 @@ QianLi supplies mobile phone repair tools from Shenzhen for distributors and rep
 ## Blog
 
 - [Blog | QianLi Phone Repair Tools](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog.html): Product introductions, buying guides and factory updates from QianLi, a Shenzhen factory-direct wholesale supplier of phone repair tools.
-- [Introducing the Gorilla Trinocular 6558 Microscope](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-gorilla-6558.html): A look at the QianLi Gorilla Trinocular 6558, a 6.5X–58X microscope for board-level repair: eyepieces, lighting, and optional modules.
-- [Microscope or Thermal Camera? How to Choose for Board-Level Repair](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-microscope-or-thermal-camera.html): Compare the QianLi Gorilla Trinocular 6558 microscope and the Fire Eye Ultra thermal camera for board-level repair.
-- [Inside the QianLi Workshop in Shenzhen](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-inside-qianli-workshop.html): A look at the QianLi workshop in Shenzhen, where distributors are supplied factory-direct.
-- [High-Turnover Phone Opening & Glue Removal Tools: Essential Daily Consumables for Repair Shop Distributors](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-opening-glue-removal-tools.html): Stocking guide for mobile repair distributors and workshop buyers. Compare high-turnover QianLi 2D/3D screwdrivers, iHilt glue removal handles, DP blades, and screen pry tools for mixed-SKU wholesale orders.
+- [QianLi Gorilla Trinocular 6558 Microscope | Specs, Sets & Wholesale](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-gorilla-6558.html): Wholesale QianLi Gorilla Trinocular 6558 microscope, 6.5X–58X, for board-level repair: eyepieces, lighting, four sets, optional thermal or UV modules.
+- [مجهر QianLi Gorilla 6558 الثلاثي العينية | المواصفات والأطقم والجملة](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-gorilla-6558-ar.html): Arabic page. Wholesale Gorilla Trinocular 6558 microscope, 6.5X–58X, for board-level repair: eyepieces, lighting, four sets, optional thermal or UV modules.
+- [Microscope vs. Thermal Camera for Phone Repair | QianLi Wholesale Guide](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-microscope-or-thermal-camera.html): Board-level phone repair shops and wholesale distributors: compare the Gorilla Trinocular 6558 microscope (6.5X–58X) and the Fire Eye Ultra thermal camera (256×192, 84 g).
+- [مجهر مقابل كاميرا حرارية لصيانة الجوال | دليل الجملة من QianLi](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-microscope-or-thermal-camera-ar.html): Arabic page. Repair shops and distributors compare the Gorilla Trinocular 6558 microscope (6.5X–58X) and the Fire Eye Ultra thermal camera (256×192, 84 g).
+- [Shenzhen Factory-Direct Phone Repair Tools Supplier | Inside QianLi Workshop](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-inside-qianli-workshop.html): Factory-direct wholesale from the QianLi workshop in Shenzhen for phone repair tool distributors: microscopes, thermal cameras, reballing platforms, diagnostic testers, and rework stations, plus samples and CE/FCC documents for certified models.
+- [مورّد أدوات صيانة الجوال مباشرة من مصنع شنزن | داخل ورشة QianLi](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-inside-qianli-workshop-ar.html): Arabic page. Factory-direct wholesale from the Shenzhen workshop for phone repair tool distributors, including samples and CE/FCC documents for certified models.
+- [Phone Repair Consumables Wholesale | Opening & Glue Removal Tools Guide](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-opening-glue-removal-tools.html): Stocking guide for mobile repair distributors and workshop buyers. Compare high-turnover QianLi 2D/3D screwdrivers, iHilt glue removal handles, DP blades, and screen pry tools for mixed-SKU wholesale orders.
+- [مستهلكات صيانة الجوال بالجملة | دليل أدوات الفتح وإزالة اللاصق](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-opening-glue-removal-tools-ar.html): Arabic page. Stocking guide for distributors and workshop buyers comparing high-turnover 2D/3D screwdrivers, iHilt glue-removal handles, DP blades, and screen pry tools.
 - [New Product: QianLi HAC6 Independent Control Power Expansion Dock](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-hac6-power-expansion-dock.html): New from QianLi: the HAC6 6-in-1 independent control power expansion dock for repair benches, with six switched channels, USB-C and USB-A ports, and rear banana jacks.
 - [How to Use QianLi Strong Tin Absorption Wire (Desoldering Braid)](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-tin-absorption-wire-guide.html): How to use the QianLi Strong Tin Absorption Wire, a low-residue desoldering braid in pure red copper, 2.0 mm wide and 1.5 m long: use with the iron, pack options, and wholesale inquiry.
 - [How to Choose a Phone Repair Tools Wholesale Supplier and Prepare a Quote Request](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-wholesale-supplier-quote-guide.html): A wholesale buyer guide for distributors and repair shops: what to check in a phone repair tools supplier, and what to send so quotations cover the same models and quantities.
