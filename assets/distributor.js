@@ -54,6 +54,7 @@
   const placement=document.body.dataset.page||'distributor';
   measure('wholesale_view',{placement});
   const fields=['intent','models','qty','country'];
+  if(el('outlet'))fields.push('outlet');
   const topics=Array.from(panel.querySelectorAll('input[type=checkbox]'));
   const switcher=document.querySelector('nav a[hreflang]');
   const buttons=Array.from(document.querySelectorAll('.ql-add'));
@@ -75,14 +76,22 @@
     const previous=JSON.parse(sessionStorage.getItem(key)||'null');
     sessionStorage.removeItem(key);
     if(previous && previous.path===location.pathname && Date.now()-previous.time<60000){
-      fields.forEach(k=>el(k).value=previous[k]);
+      fields.forEach(k=>{if(typeof previous[k]==='string')el(k).value=previous[k]});
       topics.forEach((input,i)=>input.checked=previous.checks[i]);
     }
-    switcher.addEventListener('click',()=>{
-      const draft={path:switcher.pathname,time:Date.now(),checks:topics.map(x=>x.checked)};
-      fields.forEach(k=>draft[k]=el(k).value);
-      try{sessionStorage.setItem(key,JSON.stringify(draft))}catch(e){}
-    });
+    function handoff(link,partner){
+      if(!link)return;
+      link.addEventListener('click',e=>{
+        if(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey)return;
+        const draft={path:link.pathname,time:Date.now(),checks:topics.map(x=>x.checked)};
+        fields.forEach(k=>draft[k]=el(k).value);
+        if(partner)draft.intent='partner';
+        try{sessionStorage.setItem(key,JSON.stringify(draft))}catch(e){}
+      });
+    }
+    handoff(switcher,false);
+    handoff(document.querySelector('.resell a[href$="#partner"]'),true);
+    handoff(document.querySelector('.intro a[href^="repair-kits"]'),false);
   }catch(e){}
   buttons.forEach(button=>button.addEventListener('click',()=>{
     const field=el('models');
@@ -95,6 +104,38 @@
   }));
   el('models').addEventListener('input',syncButtons);
   syncButtons();
+  if(el('reseller')){
+    const toggle=()=>el('reseller').hidden=el('intent').value!=='partner';
+    toggle();
+    el('intent').addEventListener('change',toggle);
+    el('join-trade').addEventListener('click',()=>{
+      el('intent').value='partner';
+      toggle();
+      el('intent').dispatchEvent(new Event('input',{bubbles:true}));
+      measure('partner_select',{placement});
+    });
+  }
+  const pairs=[...document.querySelectorAll('.pair[data-kit]')];
+  if(pairs.length){
+    const field=el('models');
+    const list=()=>field.value.split(/[,،]/).map(v=>v.trim()).filter(Boolean);
+    const key=v=>v.toLowerCase();
+    function syncPairs(){
+      const items=list().map(key);
+      pairs.forEach(btn=>btn.setAttribute('aria-pressed',btn.dataset.list.split('|').every(v=>items.includes(key(v)))));
+      el('total').textContent=items.length?'('+items.length+')':'';
+    }
+    field.addEventListener('input',syncPairs);
+    syncPairs();
+    for(const btn of pairs)btn.addEventListener('click',()=>{
+      const items=list(), models=btn.dataset.list.split('|');
+      const remove=models.every(m=>items.map(key).includes(key(m)));
+      const updated=remove?items.filter(v=>!models.map(key).includes(key(v))):items.concat(models.filter(m=>!items.map(key).includes(key(m))));
+      field.value=updated.join(', ');
+      field.dispatchEvent(new Event('input',{bubbles:true}));
+      measure(remove?'kit_remove':'kit_select',{placement,kit_id:btn.dataset.kit,model_count:updated.length});
+    });
+  }
   const stockButton=document.querySelector('.market-shortlist');
   if(stockButton){
     stockButton.addEventListener('click',()=>{
@@ -113,14 +154,15 @@
   const formLink=panel.querySelector('a[href*="#quote"]');
   if(formLink)formLink.addEventListener('click',e=>{
     if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
-      try{sessionStorage.setItem('ql-inquiry',JSON.stringify({time:Date.now(),body:prepare()}))}catch{}
+      try{sessionStorage.setItem('ql-inquiry',JSON.stringify({time:Date.now(),body:prepare(),placement}))}catch{}
     }
     track('contact_click','website_form');
   });
   function track(event,channel){
     if(typeof window.gtag==='function')window.gtag('event',event,{
       ...attribution,placement, contact_channel:channel,site_language:lang,
-      request_type:el('intent').value
+      request_type:el('intent').value,
+      quote_detail:['models','qty','country'].every(k=>el(k).value.trim())?'model_qty_destination':'partial'
     });
   }
   panel.addEventListener('input',()=>track('quote_open','distributor'),{once:true});
@@ -130,6 +172,8 @@
     const request = el('intent').selectedOptions[0].textContent;
     return [t('Hi Lyly, I’m interested in QianLi repair tools.','مرحباً ليلى، أنا مهتم بأدوات صيانة الهواتف من QianLi.'),
       request,
+      el('intent').value==='partner' && t('Please include reseller terms, sample pricing and any requirements for my market.','يرجى توضيح شروط التوزيع وسعر العينات وأي متطلبات خاصة بسوقي.'),
+      el('intent').value==='partner' && el('outlet')?.value && t('Sales channel: ','قناة البيع: ')+el('outlet').selectedOptions[0].textContent,
       el('intent').value==='packing' && t('Please include carton dimensions, gross weight and packing photos if available.','يرجى إرفاق أبعاد الكرتون والوزن الإجمالي وصور التعبئة إن توفرت.'),
       topics.length ? t('Categories: ','الفئات: ')+topics.join(t(', ','، ')) : '',
       value('models') && t('Models: ','الطرازات: ')+value('models'),
@@ -137,7 +181,7 @@
       value('country') && t('Destination: ','الوجهة: ')+value('country'),
       t('Please include price breaks, minimum order by model and lead time.','يرجى توضيح أسعار الكميات والحد الأدنى للطلب لكل طراز ومدة التجهيز.'),
       value('country') && t('Please also estimate shipping.','يرجى تقدير تكلفة الشحن أيضاً.'),
-      campaignRef()
+      [campaignRef(),placement==='repair_kits'?'QL-MIX':placement==='distributor'?'QL-TRADE':''].filter(Boolean).join(' / ')
     ].filter(Boolean).join('\n');
   }
   const review=el('review');

@@ -141,6 +141,7 @@
     if(typeof window.gtag==='function')window.gtag('event',event,{...attribution,site_language:document.documentElement.lang,...props});
   }
   document.querySelectorAll('.ql-markets a,.trade-links a').forEach(a=>a.addEventListener('click',()=>measure('market_select',{destination_page:a.pathname.split('/').pop()})));
+  let formOrigin='onsite';
   const qlFrame=document.querySelector('iframe.tally-frame');
   if(qlFrame){
     let lastSubmit=0;
@@ -148,7 +149,7 @@
       const now=Date.now();
       if(now-lastSubmit<5000)return;
       lastSubmit=now;
-      measure('generate_lead',{contact_channel:'website_form'});
+      measure('generate_lead',{contact_channel:'website_form',placement:formOrigin});
     }
     window.addEventListener('Tally.FormSubmitted',submitted);
     window.addEventListener('message',event=>{
@@ -337,6 +338,7 @@
       sessionStorage.removeItem('ql-inquiry');
       const draft=JSON.parse(raw);
       if(location.hash==='#quote'&&draft&&Date.now()-draft.time<120000&&typeof draft.body==='string'){
+        if(['repair_kits','distributor'].includes(draft.placement))formOrigin=draft.placement;
         summary.value=draft.body;bridge.open=true;
         window.addEventListener('load',()=>requestAnimationFrame(()=>bridge.scrollIntoView()),{once:true});
       }
@@ -344,6 +346,7 @@
   }
   one('.ql-form',box).onclick=()=>{
     if(bridge){
+      formOrigin='onsite';
       const fields=[product,qty,country].map(f=>f.value.trim());
       summary.value=origin[0]==='factory'?[lang('Please send the available CE / FCC documents for my models.','يرجى إرسال وثائق CE / FCC المتاحة للطرازات المطلوبة.'),...fields,campaignRef()].filter(Boolean).join('\n'):message(...fields);
       result.textContent='';bridge.open=true;
