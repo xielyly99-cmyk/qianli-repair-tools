@@ -470,6 +470,13 @@ html[dir=rtl] .compare-links b,html[dir=rtl] .catalog .link-arrow{font-family:"N
   .matrix{background:transparent;border:0;border-radius:0;box-shadow:none}
   .matrix tr{border:1px solid #E2E6E8;border-radius:12px;box-shadow:var(--shadow);background:#fff}
 }
+/* Keep the New Arrivals banner from main intact under the shared section rules. */
+body .sec.new-arrivals{padding-block:28px 32px}
+.na-flag h2{color:#fff;font-family:inherit;letter-spacing:-.2px}
+html[dir=rtl] .na-flag h2{letter-spacing:0}
+@media (max-width:600px){
+  body .sec.new-arrivals{padding-block:18px 22px}
+}
 @media (prefers-reduced-motion:reduce){
   .catalog .p:hover,.cat-grid .cat:hover,.blog-grid .post:hover,.picks article:hover,.trust .adv>div:hover,.btn:hover,.btn:active{transform:none}
 }
