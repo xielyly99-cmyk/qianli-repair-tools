@@ -111,7 +111,12 @@
     });
   }
   const formLink=panel.querySelector('a[href*="#quote"]');
-  if(formLink)formLink.addEventListener('click',()=>track('contact_click','website_form'));
+  if(formLink)formLink.addEventListener('click',e=>{
+    if(!e.ctrlKey&&!e.metaKey&&!e.shiftKey&&!e.altKey){
+      try{sessionStorage.setItem('ql-inquiry',JSON.stringify({time:Date.now(),body:prepare()}))}catch{}
+    }
+    track('contact_click','website_form');
+  });
   function track(event,channel){
     if(typeof window.gtag==='function')window.gtag('event',event,{
       ...attribution,placement, contact_channel:channel,site_language:lang,

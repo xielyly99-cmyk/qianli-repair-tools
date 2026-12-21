@@ -311,10 +311,46 @@
   one('.ql-wa',box).onclick=()=>launch(true);
   one('.ql-email',box).onclick=()=>launch(false);
   one('.ql-close',box).onclick=()=>box.close();
+  // Keep the draft outside the third-party form and out of analytics.
+  let bridge,summary,copy,help,result,guide;
+  if(qlFrame){
+    bridge=document.createElement('details');
+    bridge.className='ql-handoff';
+    bridge.style.cssText='background:#eff9f8;color:#123d3b;padding:16px;margin-bottom:22px;border-radius:14px;scroll-margin-top:110px;text-align:start;font-size:15px;line-height:1.55';
+    bridge.innerHTML='<summary style="cursor:pointer;font-weight:700"></summary><p style="margin:10px 0"></p><textarea dir="auto" rows="5" style="display:block;width:100%;background:white;color:#123d3b;padding:10px;border:1px solid #99beba;border-radius:8px;font:inherit;font-size:16px"></textarea><button type="button" style="background:#075c59;color:white;border:none;border-radius:9px;margin:10px 0;padding:12px 17px;font:inherit;cursor:pointer"></button> <output aria-live="polite"></output><div dir="rtl" style="text-align:right">املأ النموذج الإنجليزي أدناه باسمك واسم المتجر، ثم البريد الإلكتروني أو رقم واتساب. اختر نوع النشاط وفئات المنتجات. سؤال كيف عرفت بنا اختياري. الصق طلبك في خانة الكمية وبلد الشحن، ثم اضغط على Submit لإرساله.</div>';
+    qlFrame.before(bridge);
+    summary=one('textarea',bridge);copy=one('button',bridge);result=one('output',bridge);guide=one('div',bridge);help=one('p',bridge);
+    summary.value=current?message(current):'';
+    summary.oninput=()=>{result.textContent=''};
+    copy.onclick=async()=>{
+      if(!summary.value.trim()){summary.focus();return}
+      try{
+        await navigator.clipboard.writeText(summary.value);
+        result.textContent=lang('Copied. Paste below before submitting.','تم النسخ. الصق النص أدناه قبل الإرسال.');
+      }catch{
+        summary.focus();summary.select();
+        result.textContent=lang('Copy the selected text manually.','انسخ النص المحدد يدوياً.');
+      }
+    };
+    try{
+      const raw=sessionStorage.getItem('ql-inquiry');
+      sessionStorage.removeItem('ql-inquiry');
+      const draft=JSON.parse(raw);
+      if(location.hash==='#quote'&&draft&&Date.now()-draft.time<120000&&typeof draft.body==='string'){
+        summary.value=draft.body;bridge.open=true;
+        window.addEventListener('load',()=>requestAnimationFrame(()=>bridge.scrollIntoView()),{once:true});
+      }
+    }catch{}
+  }
   one('.ql-form',box).onclick=()=>{
+    if(bridge){
+      const fields=[product,qty,country].map(f=>f.value.trim());
+      summary.value=origin[0]==='factory'?[lang('Please send the available CE / FCC documents for my models.','يرجى إرسال وثائق CE / FCC المتاحة للطرازات المطلوبة.'),...fields,campaignRef()].filter(Boolean).join('\n'):message(...fields);
+      result.textContent='';bridge.open=true;
+    }
     box.close();
     track("contact_click","website_form",...origin);
-    if(form) form.scrollIntoView(); else location.href='index.html#quote';
+    if(bridge)bridge.scrollIntoView();else if(form) form.scrollIntoView(); else location.href='index.html#quote';
   };
   function openQuote(e){
     if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey||!box.showModal)return;
@@ -346,7 +382,7 @@
     filters.before(bar);
     search=one('input',bar);
     const clear=one('button',bar);
-    const normalize=s=>s.toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]/g,'');
+    const normalize=s=>s.toLowerCase().replace(/[٠-٩۰-۹]/g,d=>String(d.charCodeAt(0)%16)).replace(/[أإآ]/g,'ا').replace(/[^a-z0-9\u0600-\u06ff]/g,'');
     const index=cards.map(c=>[c,normalize(c.textContent)]);
     refresh=()=>{
       const terms=search.value.trim().split(/\s+/).map(normalize).filter(Boolean);
@@ -372,6 +408,17 @@
     }));
   }
   function localize(){
+    all('a.socket11').forEach(a=>a.href=lang('isocket-18-pro.html','isocket-18-pro-ar.html')+a.hash);
+    if(bridge){
+      bridge.dir=lang('ltr','rtl');
+      guide.hidden=lang(true,false);
+      if(!guide.hidden)bridge.open=true;
+      one('summary',bridge).textContent=lang('Review or copy your request','مراجعة طلبك وشرح النموذج الإنجليزي');
+      help.textContent=lang('Copy your request and paste it into “Estimated Order Quantity & Target Country” below. Submit the form to send it.','انسخ طلبك والصقه في خانة Estimated Order Quantity & Target Country أدناه.');
+      summary.setAttribute('aria-label',lang('Request details','تفاصيل الطلب'));
+      summary.placeholder=lang('Model, quantity and destination','الطراز والكمية وبلد الشحن');
+      copy.textContent=lang('Copy request','نسخ الطلب');
+    }
     if(buyNote)buyNote.textContent=tip();
     function set(s,en,ar){const el=one(s,box);if(el)el.textContent=lang(en,ar)}
     set('h2','Get a wholesale quote','اطلب عرض سعر بالجملة');
@@ -381,7 +428,7 @@
     set('.ql-row label:last-child span','Ship to','بلد الشحن');
     set('.ql-wa','Continue to WhatsApp','المتابعة عبر واتساب');
     set('.ql-email','Open email draft','فتح مسودة بريد إلكتروني');
-    set('.ql-form','Use the website form instead','استخدام نموذج الموقع');
+    set('.ql-form','Use the website form instead','استخدام نموذج الموقع بالإنجليزية');
     one('.ql-close',box).ariaLabel=lang('Close','إغلاق');
     product.placeholder=lang('e.g. Gorilla 6558 or thermal camera','مثلاً Gorilla 6558 أو كاميرا حرارية');
     qty.placeholder=lang('e.g. 10','مثلاً 10');
