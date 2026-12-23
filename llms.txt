@@ -133,6 +133,8 @@ QianLi supplies mobile phone repair tools from Shenzhen for distributors and rep
 - [How the QianLi 88FID Dot Projector Activator Is Used](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-88fid-dot-projector.html): How to activate a dot projector with the QianLi 88FID: PD/QC power, six steps, sockets, and the separate iD Face and Apollo testers.
 - [How the QianLi Apollo One Repair Tester Is Used](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-apollo-one-tester.html): How to use the QianLi Apollo One for True Tone, vibrator, battery data, and logic reads. CE model Q4.0.
 - [How to Fit a QianLi 0.5X or 0.7X Barlow Lens](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-barlow-lens-guide.html): How to fit a QianLi 0.5X or 0.7X Barlow lens on the Gorilla objective: about 18 cm or 13 cm working distance, one lens at a time.
+- [How to Choose a QianLi Bumblebee Reballing Stencil](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-bumblebee-stencils.html): How to choose a QianLi Bumblebee reballing stencil by QS code: T0.12 mm plates, chamfered square holes, and a −50°C to 500°C plate rating.
+- [How to Use the QianLi Dot Projector Precision Calibrator](https://xielyly99-cmyk.github.io/qianli-repair-tools/blog-dot-projector-calibrator.html): How to align a Face ID module with the QianLi Dot Projector Precision Calibrator: magnetic cover, three steps, and the warning not to press by force.
 
 ## Wholesale, Regional & Comparison Guides
 
