@@ -31,7 +31,7 @@ QianLi supplies mobile phone repair tools from Shenzhen for distributors and rep
 - [QianLi Super Cam X Series 3D PCB Thermal Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/supercamx.html): Bench 3D thermal cameras. X256 and X9mm: 260×200. X384: 288×384. VOx, −20°C to 120°C, USB-C 5V. CE EMC and FCC.
 
 - [QianLi Super Cam Y Pro 3D Thermal Imaging Analyzing Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/3d-analyzing-camera.html): Super Cam Y Pro 3D thermal camera. 256×192 VOx, 8–14 μm, 56°×42°, 5V DC, bracket 150×160×161.5 mm, 435 g. CE and FCC images included.
-- [QianLi Fire Eye Pro Infrared Thermal Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/fire-eye-pro.html): Fire Eye Pro thermal camera, not Fire Eye Ultra. Type-C for Android, −20°C to 120°C, focus 2 mm to infinity, package 126.5×120×40 mm. CE and FCC images included. Resolution is not listed on this page.
+- [QianLi Fire Eye Pro Infrared Thermal Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/fire-eye-pro.html): Fire Eye Pro thermal camera, not Fire Eye Ultra. Optional resolution 256×192 or 160×120. Type-C for Android, −20°C to 120°C, focus 2 mm to infinity, package 126.5×120×40 mm. CE and FCC images included.
 - [QianLi IRW6 Wireless Thermal Image Transfer Module](https://xielyly99-cmyk.github.io/qianli-repair-tools/irw6.html): IRW6 wireless thermal transfer module, not IRW9. 66.05×55×20 mm, gross 131.2 g, aluminum alloy and tempered glass.
 - [QianLi HUBEN L256 Dual-spectral Thermal Camera](https://xielyly99-cmyk.github.io/qianli-repair-tools/l256.html): HUBEN L256 dual-spectral camera. 256×192 IR and 4M visible, 61.8×59.5×156.6 mm, 806 g, 5V DC. CE and FCC images included.
 
@@ -68,10 +68,10 @@ QianLi supplies mobile phone repair tools from Shenzhen for distributors and rep
 - [QianLi Dot Projector Tag-on Flex, Version B](https://xielyly99-cmyk.github.io/qianli-repair-tools/tagb.html): Solder-free tag-on flex, Version B, for X-12 Face ID repair. No short and no alignment. One piece per pack, for iPhone X, XR, XS, XS Max, 11, and 12.
 - [QianLi 2D iThor Screwdrivers](https://xielyly99-cmyk.github.io/qianli-repair-tools/ithor2d.html): Aluminum-handle 2D set with CNC bits: J (T5), A (Phillips 1.3), B (tri-point 0.7), C (pentalobe 0.8), D (pinhead Phillips 2.5), and E (T2). Large ID marks.
 
-- [QianLi DZJ1 Dot Projector Universal Fixture](https://xielyly99-cmyk.github.io/qianli-repair-tools/dzj1.html): DZJ1 dot projector fixture, synthetic stone, 55×53×9.5 mm, package 61.5×54×16.5 mm. No weight in the supplied images.
-- [QianLi ID FaceDot Projector Repairer Detector](https://xielyly99-cmyk.github.io/qianli-repair-tools/id-facedot.html): ID FaceDot detector. Detection, read/write, and programme. 75.50×64.50×11.00 mm, package 100×85×21 mm. No weight in the supplied images.
-- [QianLi iBridge Motherboard Measurement Cable](https://xielyly99-cmyk.github.io/qianli-repair-tools/ibridge-cable.html): iBridge motherboard measurement cable, not iBridge A3. Poster lists XS and XS Max sets. SKU images also show Phone 6G cables. No length or weight in the supplied images.
-- [QianLi iDFU GO 3 Fast-recovery Booster](https://xielyly99-cmyk.github.io/qianli-repair-tools/idfu-go-3.html): iDFU GO 3 recovery booster. 43.6×18×7 mm, silver gray. Phone Lightning, pad Lightning, and iPhone 15 Type-C versions. No weight in the supplied images.
+- [QianLi DZJ1 Dot Projector Universal Fixture](https://xielyly99-cmyk.github.io/qianli-repair-tools/dzj1.html): DZJ1 dot projector fixture, synthetic stone, 55×53×9.5 mm, package 61.5×54×16.5 mm.
+- [QianLi ID FaceDot Projector Repairer Detector](https://xielyly99-cmyk.github.io/qianli-repair-tools/id-facedot.html): ID FaceDot detector. Detection, read/write, and programme. 75.50×64.50×11.00 mm, package 100×85×21 mm.
+- [QianLi iBridge Motherboard Measurement Cable](https://xielyly99-cmyk.github.io/qianli-repair-tools/ibridge-cable.html): iBridge motherboard measurement cable, not iBridge A3. Poster lists XS and XS Max sets. SKU images also show Phone 6G cables.
+- [QianLi iDFU GO 3 Fast-recovery Booster](https://xielyly99-cmyk.github.io/qianli-repair-tools/idfu-go-3.html): iDFU GO 3 recovery booster. 43.6×18×7 mm, silver gray. Phone Lightning, pad Lightning, and iPhone 15 Type-C versions.
 
 ### Disassembly Tools
 
@@ -127,23 +127,23 @@ QianLi supplies mobile phone repair tools from Shenzhen for distributors and rep
 
 ### Laser Equipment
 
-- [QianLi iLuz SU8 Cold Light Source UV Laser Machine](https://xielyly99-cmyk.github.io/qianli-repair-tools/su8.html): Cold light source UV laser. 380×300×520 mm, net 30 kg, 500W, Android. Infrared laser 5mW. CE and FCC images included. UV laser power and working voltage are not listed on this page.
-- [QianLi iLuz SU8 Youth Version UV Laser Machine](https://xielyly99-cmyk.github.io/qianli-repair-tools/su8-youth.html): Youth Version UV laser. 3W (4.2W max), net 30 kg, 380×300×520 mm, package 670×460×390 mm, 110V/220V. No certificate image in the supplied pack.
+- [QianLi iLuz SU8 Cold Light Source UV Laser Machine](https://xielyly99-cmyk.github.io/qianli-repair-tools/su8.html): Cold light source UV laser. 380×300×520 mm, net 30 kg, 500W, 110–220V, Android. Infrared laser 5mW. CE and FCC images included.
+- [QianLi iLuz SU8 Youth Version UV Laser Machine](https://xielyly99-cmyk.github.io/qianli-repair-tools/su8-youth.html): Youth Version UV laser. 3W (4.2W max), net 30 kg, 380×300×520 mm, package 670×460×390 mm, 110V/220V.
 
 ### Workshop
 
-- [QianLi Omnistation Multifunctional Repair Workstation](https://xielyly99-cmyk.github.io/qianli-repair-tools/omnistation.html): Repair workstation, CORE and MAX. Desktop 160×80 cm. Features vary by version. No weight or power figure in the supplied images.
-- [QianLi Pushi Repair Workbench](https://xielyly99-cmyk.github.io/qianli-repair-tools/pushi.html): Repair workbench, aluminum frame and sintered stone top. Includes lamp and YCS arm. Bench dimensions are not listed on this page.
-- [QianLi QX9000 Ultrasonic Cleaner](https://xielyly99-cmyk.github.io/qianli-repair-tools/qx9000.html): Ultrasonic cleaner, 35W max, 60/180/360 s, 202×112.5×85 mm, net 1.097 kg, gross 1.21 kg. CE and FCC images included.
-- [QianLi Solidrock Series Repair Desk](https://xielyly99-cmyk.github.io/qianli-repair-tools/solidrock.html): Repair desk with swing arm. PRO 1.5/1.8 m, NORMAL and LITE 1.5/1.2 m. Aluminum frame and phenolic desktop. No weight in the supplied images.
-- [QianLi iSee 2 Dust Detection Lamp](https://xielyly99-cmyk.github.io/qianli-repair-tools/isee2.html): Dust detection lamp, 180×60×37 mm, 5V, 3W, Type-C, cable not included. CE image included. Current is not listed on this page.
+- [QianLi Omnistation Multifunctional Repair Workstation](https://xielyly99-cmyk.github.io/qianli-repair-tools/omnistation.html): Repair workstation, CORE and MAX. Desktop 160×80 cm. Features vary by version.
+- [QianLi Pushi Repair Workbench](https://xielyly99-cmyk.github.io/qianli-repair-tools/pushi.html): Repair workbench, aluminum frame and sintered stone top. Includes lamp and YCS arm.
+- [QianLi QX9000 Ultrasonic Cleaner](https://xielyly99-cmyk.github.io/qianli-repair-tools/qx9000.html): Ultrasonic cleaner, 35W max, 47 kHz, 60/180/360 s, 202×112.5×85 mm, net 1.097 kg, gross 1.21 kg. CE and FCC images included.
+- [QianLi Solidrock Series Repair Desk](https://xielyly99-cmyk.github.io/qianli-repair-tools/solidrock.html): Repair desk with swing arm. PRO 1.5/1.8 m, NORMAL and LITE 1.5/1.2 m. Aluminum frame and phenolic desktop.
+- [QianLi iSee 2 Dust Detection Lamp](https://xielyly99-cmyk.github.io/qianli-repair-tools/isee2.html): Dust detection lamp, 180×60×37 mm, 5V, 1A, 3W, Type-C, cable not included. CE image included.
 - [QianLi AirPods 1-2 Pro Earphone Disassembly Fixture](https://xielyly99-cmyk.github.io/qianli-repair-tools/airpods-fixture.html): Earphone disassembly fixture for AirPods 1/2 and AirPods Pro. Plastic, 0–120°C. Two product sizes listed. The sheet lists weights 75.5 g and 67 g.
 - [QianLi Modular Storage Box](https://xielyly99-cmyk.github.io/qianli-repair-tools/modular-storage-box.html): Modular aluminum storage box. Screwdriver modules hold drivers up to 14 mm. Module sizes are printed on the parameter sheet.
 - [QianLi No-disassembly Phone Camera Cleaner](https://xielyly99-cmyk.github.io/qianli-repair-tools/camera-cleaner.html): No-disassembly camera cleaner. 1000 g bottle Φ90×220 mm, gross 1091 g. 500 g pack 147×74×74 mm, gross 562 g.
 
 ### Display Repair
 
-- [QianLi UVC17 Integrated UV Curing Lamp](https://xielyly99-cmyk.github.io/qianli-repair-tools/uvc17.html): UVC17 UV curing lamp. 22 chips, 365/395, 60W, 98×180×70 mm, gross 1097 g. CE and FCC images included. Net weight is not listed on this page.
+- [QianLi UVC17 Integrated UV Curing Lamp](https://xielyly99-cmyk.github.io/qianli-repair-tools/uvc17.html): UVC17 UV curing lamp. 22 chips, 365/395, 60W, 98×180×70 mm, net 823 g, gross 1097 g. CE and FCC images included.
 - [QianLi TH600 Screen Laminating Machine](https://xielyly99-cmyk.github.io/qianli-repair-tools/th600.html): TH600 screen laminating machine. 292×127×260 mm, net 7.85 kg, gross 8.7 kg, chamber 200×94×30 mm, 110V/220V. Vacuum pump and compressor not included.
 
 ## Blog
