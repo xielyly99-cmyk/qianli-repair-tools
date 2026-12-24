@@ -127,7 +127,7 @@ QianLi supplies mobile phone repair tools from Shenzhen for distributors and rep
 
 ### Laser Equipment
 
-- [QianLi iLuz SU8 Cold Light Source UV Laser Machine](https://xielyly99-cmyk.github.io/qianli-repair-tools/su8.html): Cold light source UV laser. 380×300×520 mm, net 30 kg, 500W, 110–220V, Android. Infrared laser 5mW. CE and FCC images included.
+- [QianLi iLuz SU8 Cold Light Source UV Laser Machine](https://xielyly99-cmyk.github.io/qianli-repair-tools/su8.html): Cold light source UV laser. 380×300×520 mm, net 30 kg, 500W, Android. Infrared laser 5mW. CE and FCC images included.
 - [QianLi iLuz SU8 Youth Version UV Laser Machine](https://xielyly99-cmyk.github.io/qianli-repair-tools/su8-youth.html): Youth Version UV laser. 3W (4.2W max), net 30 kg, 380×300×520 mm, package 670×460×390 mm, 110V/220V.
 
 ### Workshop
