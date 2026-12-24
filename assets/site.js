@@ -472,6 +472,15 @@
       }));
     }
   }
+
+  const bar=document.createElement('div');
+  bar.className='mobile-cta';
+  bar.innerHTML='<a class="mc-quote" href="#quote"><span class="t-en">Get a quote</span><span class="t-ar">اطلب عرض سعر</span></a><a class="mc-wa" href="https://wa.me/85252459362" target="_blank" rel="noopener">WhatsApp</a>';
+  document.body.appendChild(bar);
+  const quote=document.getElementById('quote');
+  if(quote && 'IntersectionObserver' in window){
+    new IntersectionObserver(es=>es.forEach(e=>bar.classList.toggle('hide',e.isIntersecting)),{threshold:.12}).observe(quote);
+  }
   localize();
   new MutationObserver(localize).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
