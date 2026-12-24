@@ -72,3 +72,16 @@ html[dir=rtl] .ql-home .stepper{right:auto;left:18px}
 .ql-home .feature-slide:first-child .instrument img{transform:scale(1.09)}
 .ql-home .hero-text h1{margin-bottom:16px}
 @media(max-width:740px){.ql-home .hero-text h1{margin-bottom:10px}}
+
+/* 2026-12-24 conversion pass: trust first, two CTAs, readable type */
+.ql-home .lead{font-size:17px}
+.trust-strip{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 28px;margin:26px 0 0;padding:20px 0 0;border-top:1px solid #bfd8d5}
+.trust-strip li{display:flex;flex-direction:column;gap:2px;font-size:14px;color:#41615f;line-height:1.45}
+.trust-strip strong{font-size:19px;color:#062f30;letter-spacing:-.2px}
+.ql-home .instrument img{width:104%;height:104%}
+.ql-home .feature-slide:first-child .instrument img{transform:scale(1.22)}
+.specs li{font-size:14.5px;line-height:1.5}
+.p-foot .btn-outline{background:var(--teal);color:#fff;border-color:var(--teal)}
+.p-foot .btn-outline:hover{background:var(--teal-d)}
+.p-badge{font-size:12px;background:rgba(255,255,255,.92)}
+@media(max-width:740px){.ql-home .lead{font-size:15.5px}.trust-strip{gap:12px 18px;margin-top:18px;padding-top:16px}.trust-strip strong{font-size:16px}}
