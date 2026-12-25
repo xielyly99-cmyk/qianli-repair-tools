@@ -95,3 +95,10 @@ html[dir=rtl] .ql-home .stepper{right:auto;left:18px}
 .ql-home .feature-slide:nth-child(2) .instrument img{object-fit:cover;object-position:center 38%}
 .ql-home .feature-slide:nth-child(3) .instrument img{object-fit:cover;object-position:center 30%}
 @media(max-width:740px){.ql-home .instrument{height:clamp(240px,68vw,330px)}.ql-home .feature-kicker,.ql-home .feature-label{padding-inline:14px}}
+/* cut-out product, no card frame */
+.ql-home .showcase{background:transparent;border:0;box-shadow:none;border-radius:0;padding:0;overflow:visible}
+.ql-home .feature-kicker{display:none}
+.ql-home .instrument{height:clamp(440px,40vw,620px);background:radial-gradient(ellipse 70% 55% at 50% 55%,#d9efec 0%,transparent 70%)}
+.ql-home .instrument img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 28px 28px rgba(10,60,60,.22))}
+.ql-home .feature-label{padding:6px 4px 0}
+@media(max-width:740px){.ql-home .instrument{height:clamp(300px,86vw,430px)}}
