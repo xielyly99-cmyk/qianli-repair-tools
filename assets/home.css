@@ -85,3 +85,13 @@ html[dir=rtl] .ql-home .stepper{right:auto;left:18px}
 .p-foot .btn-outline:hover{background:var(--teal-d)}
 .p-badge{font-size:12px;background:rgba(255,255,255,.92)}
 @media(max-width:740px){.ql-home .lead{font-size:15.5px}.trust-strip{gap:12px 18px;margin-top:18px;padding-top:16px}.trust-strip strong{font-size:16px}}
+
+/* 2026-12-25 hero carousel: product-dominant large images */
+.ql-home .showcase{padding:0;overflow:hidden}
+.ql-home .feature-kicker,.ql-home .feature-label{padding-inline:22px}
+.ql-home .instrument{height:clamp(340px,30vw,440px);background:#eef4f4}
+.ql-home .instrument img{width:100%;height:100%;object-fit:cover;object-position:center}
+.ql-home .feature-slide:first-child .instrument img{transform:none}
+.ql-home .feature-slide:nth-child(2) .instrument img{object-fit:cover;object-position:center 38%}
+.ql-home .feature-slide:nth-child(3) .instrument img{object-fit:cover;object-position:center 30%}
+@media(max-width:740px){.ql-home .instrument{height:clamp(240px,68vw,330px)}.ql-home .feature-kicker,.ql-home .feature-label{padding-inline:14px}}
