@@ -1478,5 +1478,30 @@ fetch('https://formsubmit.co/ajax/xielyly99@gmail.com',{method:'POST',headers:{'
 </footer>
 <div id="lightbox" hidden><button type="button" id="lightbox-close" aria-label="Close">×</button><img loading="lazy" decoding="async" alt=""></div>
 <script src="assets/site.js?v=12"></script>
+
+<script>
+(function(){
+ var blocks=[].slice.call(document.querySelectorAll('.cat-block'));
+ if(!blocks.length)return;
+ var btn=document.createElement('button');btn.type='button';btn.className='btn btn-catalog';
+ btn.style.cssText='display:block;margin:26px auto;padding:13px 34px;font-weight:700;cursor:pointer';
+ btn.innerHTML='<span class="t-en">Load more products</span><span class="t-ar">تحميل المزيد</span>';
+ var last=blocks[blocks.length-1];last.parentNode.insertBefore(btn,last.nextSibling);
+ var shown=3;
+ function apply(){
+   blocks.forEach(function(b,i){b.style.display=i<shown?'':'none';});
+   btn.style.display=shown>=blocks.length?'none':'block';
+ }
+ btn.onclick=function(){shown=Math.min(blocks.length,shown+3);apply();};
+ document.querySelectorAll('[data-filter]').forEach(function(el){
+   el.addEventListener('click',function(){
+     var f=el.getAttribute('data-filter');
+     if(f==='all'){shown=3;apply();}
+     else{shown=blocks.length;blocks.forEach(function(b){b.style.display='';});btn.style.display='none';}
+   });
+ });
+ apply();
+})();
+</script>
 </body>
 </html>
