@@ -123,3 +123,7 @@ html[dir=rtl] .ql-home .stepper{right:auto;left:18px}
 .ql-home .feature-price{bottom:34px;inset-inline-end:20px;background:#fff;color:#075a58;border-radius:999px;padding:0 18px;box-shadow:0 8px 20px rgba(0,0,0,.18)}
 .ql-home .feature-price:hover{background:#0b7a6e;color:#fff}
 @media(max-width:740px){.ql-home .feature-label{padding:14px 16px;padding-inline-end:104px;border-radius:13px}.ql-home .feature-label strong{font-size:16px}.ql-home .feature-price{bottom:26px;inset-inline-end:12px}}
+
+/* fit hero in viewport */
+.ql-home .instrument{height:clamp(360px,34vw,500px)}
+@media(max-width:740px){.ql-home .instrument{height:clamp(260px,72vw,360px)}}
