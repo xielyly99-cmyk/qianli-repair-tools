@@ -36,9 +36,37 @@
 <div class="row"><label>Quantity<input id="qty" maxlength="80" dir="auto" placeholder="e.g. 10 each"></label>
 <label>Destination<input id="country" maxlength="64" dir="auto" placeholder="City, country"></label></div>
 <details hidden class="ql-review" id="review"><summary>Preview or copy your inquiry</summary><textarea readonly rows="6" id="draftText" aria-label="Inquiry message" dir="auto"></textarea><button type="button" id="copyDraft">Copy inquiry</button><output aria-live="polite" id="copyStatus"></output></details>
+
+<div class="row"><label>Your name &amp; company<input id="d-name" maxlength="120" placeholder="Name, company"></label>
+<label>Email or WhatsApp<input id="d-contact" maxlength="120" placeholder="you@company.com / +971..."></label></div>
+<button id="d-submit" type="button">Submit inquiry — get my quote within 24h</button>
+<p class="note" id="d-status" aria-live="polite"></p>
+<script>
+document.getElementById('d-submit').addEventListener('click',function(){
+var st=document.getElementById('d-status'),btn=this;
+var name=document.getElementById('d-name').value.trim(),contact=document.getElementById('d-contact').value.trim();
+if(!name||!contact){st.textContent='Please add your name/company and email or WhatsApp so we can reply.';return;}
+var cats=[].map.call(document.querySelectorAll('#request input[type=checkbox]:checked'),function(c){return c.value;}).join(', ');
+var fd=new FormData();
+fd.append('name_company',name);fd.append('contact',contact);
+fd.append('intent',document.getElementById('intent').value);
+fd.append('categories',cats);
+fd.append('models',document.getElementById('models').value);
+fd.append('quantity',document.getElementById('qty').value);
+fd.append('destination',document.getElementById('country').value);
+fd.append('_subject','QianLi distributor inquiry: '+(document.getElementById('models').value||cats||'wholesale pricing'));
+fd.append('source_page',location.href);
+btn.disabled=true;st.textContent='Sending…';
+fetch('https://formsubmit.co/ajax/xielyly99@gmail.com',{method:'POST',headers:{'Accept':'application/json'},body:fd})
+.then(function(r){return r.json();})
+.then(function(){st.textContent='Thank you! Your inquiry has been sent. We reply within 24 hours.';})
+.catch(function(){st.innerHTML='Sending failed. Please WhatsApp us: <a href="https://wa.me/85252459362">+852 5245 9362</a>';})
+.finally(function(){btn.disabled=false;});
+});
+</script>
 <button id="wa">Continue to WhatsApp</button>
 <button id="email">Open email draft</button>
-<p class="note">Review and send in your app, or use the <a href="index.html#quote">website form</a>.</p>
+<p class="note">Submit directly above, or review and send in your app.</p>
 <noscript><style>#wa,#email{display:none}</style><a href="https://wa.me/85252459362">WhatsApp</a></noscript></section>
 <section class="examples"><h2>Reselling in the Middle East?</h2><p style="margin:10px 0 24px">Tell us your market and sales channel. Ask for reseller terms, sample pricing and minimum quantities per model. <a style="text-decoration:underline;color:#07625b" href="#partner" id="join-trade">Discuss distribution</a></p><h2>Explore the tools</h2><a class="sample" href="gorilla.html"><img src="images/thumbs/gorilla.jpg" width="78" height="74" alt=""><div><bdi dir="ltr"><b>Gorilla 6558</b></bdi><span>Trinocular microscope for board repair</span></div><strong aria-hidden="true">→</strong></a><a class="sample" href="fireeye.html"><img src="images/thumbs/fireeye.jpg" width="78" height="74" alt=""><div><bdi dir="ltr"><b>Fire Eye Ultra</b></bdi><span>Thermal camera for locating hot spots on PCBs</span></div><strong aria-hidden="true">→</strong></a><a class="sample" href="reball11.html"><img src="images/thumbs/reball11.jpg" width="78" height="74" alt=""><div><bdi dir="ltr"><b>3-in-1</b></bdi><span>Middle frame reballing platform</span></div><strong aria-hidden="true">→</strong></a></section>
 </main>
