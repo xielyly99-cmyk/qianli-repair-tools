@@ -474,7 +474,7 @@ html[dir="rtl"] .steps,html[dir="rtl"] .notes{padding:4px 38px 18px 20px}
 .steps li,.notes li{font-size:14.5px;line-height:1.55;color:var(--ink)}
 .note-p{padding:0 20px 16px;font-size:14.5px;line-height:1.6;color:var(--body)}
 
-#about,#certificates,#faq,#quote,#products,#categories{scroll-margin-top:96px}
+#about,#certificates,#faq,#quote,#products,#categories{scroll-margin-top:120px}
 .sec#faq{background:#fff}
 .faq-list{display:flex;flex-direction:column;gap:10px}
 .faq-list details{background:#fff;border:1px solid var(--line);border-radius:14px}
