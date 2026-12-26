@@ -286,7 +286,71 @@
       </div>
       <div class="inq-r">
         <p class="inq-about"><span class="t-en">Inquiring about: 012 iHilt Plus</span><span class="t-ar">الاستفسار عن: 012 iHilt Plus</span></p>
-        <iframe class="tally-frame" data-tally-src="https://tally.so/embed/BEkADN?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1" loading="lazy" width="100%" height="520" frameborder="0" title="QianLi Wholesale Inquiry"></iframe>
+        <form id="inquiry-form" novalidate>
+<style>
+#inquiry-form{display:grid;gap:14px}
+#inquiry-form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+#inquiry-form input,#inquiry-form select,#inquiry-form textarea{padding:12px 14px;border:1px solid #cfd8d3;border-radius:10px;font:inherit;font-weight:400;background:#fff;width:100%;box-sizing:border-box}
+#inquiry-form .row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){#inquiry-form .row{grid-template-columns:1fr}}
+#inquiry-form fieldset{border:1px solid #cfd8d3;border-radius:10px;padding:12px 14px}
+#inquiry-form .cats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#inquiry-form .cats label{display:flex;gap:8px;align-items:center;font-weight:400}
+#inquiry-form .cats input{width:auto}
+#inquiry-form button{background:#07625b;color:#fff;border:0;border-radius:12px;padding:16px;font:inherit;font-weight:700;cursor:pointer}
+#inquiry-form button:disabled{opacity:.6}
+#inquiry-status{font-weight:600}
+</style>
+<label><span class="t-en">Your name &amp; company / shop name *</span><span class="t-ar">الاسم واسم الشركة / المتجر *</span><input name="name_company" required autocomplete="organization"></label>
+<label><span class="t-en">Business email or WhatsApp *</span><span class="t-ar">البريد التجاري أو واتساب *</span><input name="contact" required autocomplete="email"></label>
+<div class="row">
+<label><span class="t-en">Business type</span><span class="t-ar">نوع النشاط</span><select name="business_type">
+<option>Distributor / Wholesaler</option><option>Phone Repair Shop / Service Center</option><option>Training Institute</option><option>Importer / Trading Company</option><option>Online Seller</option><option>Other</option></select></label>
+<label><span class="t-en">Destination country / city</span><span class="t-ar">بلد / مدينة الوجهة</span><input name="destination"></label>
+</div>
+<div class="row">
+<label><span class="t-en">Model(s) you need</span><span class="t-ar">الطرازات المطلوبة</span><input name="models" id="inq-models" value="012 iHilt Plus" placeholder="Gorilla 6558, Fire Eye Ultra"></label>
+<label><span class="t-en">Estimated quantity</span><span class="t-ar">الكمية التقديرية</span><input name="quantity" placeholder="e.g. 10 each"></label>
+</div>
+<fieldset><legend><span class="t-en">Product categories of interest</span><span class="t-ar">فئات المنتجات</span></legend><div class="cats">
+<label><input type="checkbox" name="categories" value="Optical Camera / Microscopes">Optical / Microscopes</label>
+<label><input type="checkbox" name="categories" value="Thermal Imaging">Thermal Imaging</label>
+<label><input type="checkbox" name="categories" value="Board Layering & Reballing">Board Layering &amp; Reballing</label>
+<label><input type="checkbox" name="categories" value="Diagnostic Tools">Diagnostic Tools</label>
+<label><input type="checkbox" name="categories" value="Test & Programming">Test &amp; Programming</label>
+<label><input type="checkbox" name="categories" value="Disassembly Tools">Disassembly Tools</label>
+<label><input type="checkbox" name="categories" value="Rework Tools & Consumables">Rework &amp; Consumables</label>
+<label><input type="checkbox" name="categories" value="Laser Equipment">Laser Equipment</label>
+<label><input type="checkbox" name="categories" value="Workshop">Workshop</label>
+<label><input type="checkbox" name="categories" value="Display Repair">Display Repair</label>
+</div></fieldset>
+<label><span class="t-en">Message</span><span class="t-ar">رسالة</span><textarea name="message" rows="3"></textarea></label>
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<button type="submit" id="inquiry-submit"><span class="t-en">Get my quote within 24h</span><span class="t-ar">احصل على عرض السعر خلال 24 ساعة</span></button>
+<p id="inquiry-status" aria-live="polite"></p>
+</form>
+<script>
+(function(){
+var f=document.getElementById('inquiry-form');if(!f)return;
+var q=new URLSearchParams(location.search);var model=q.get('model')||q.get('product');
+if(model){var mi=document.getElementById('inq-models');if(mi)mi.value=model;}
+f.addEventListener('submit',function(e){
+e.preventDefault();
+var st=document.getElementById('inquiry-status'),btn=document.getElementById('inquiry-submit');
+var fd=new FormData(f);
+if(!fd.get('name_company')||!fd.get('contact')){st.textContent='Please fill in your name/company and email or WhatsApp.';return;}
+var cats=fd.getAll('categories').join(', ');fd.delete('categories');fd.append('categories',cats);
+fd.append('_subject','QianLi website inquiry: '+(fd.get('models')||cats||'wholesale quote'));
+fd.append('source_page',location.href);
+btn.disabled=true;st.textContent='Sending…';
+fetch('https://formsubmit.co/ajax/xielyly99@gmail.com',{method:'POST',headers:{'Accept':'application/json'},body:fd})
+.then(function(r){return r.json();})
+.then(function(d){st.textContent='Thank you! Your inquiry has been sent. We reply within 24 hours.';f.reset();})
+.catch(function(){st.innerHTML='Sending failed. Please WhatsApp us: <a href="https://wa.me/85252459362">+852 5245 9362</a>';})
+.finally(function(){btn.disabled=false;});
+});
+})();
+</script>
         <p class="form-note"><span class="t-en">We reply within 24 hours. Your details are used only to answer your inquiry.</span><span class="t-ar">نرد خلال 24 ساعة. تُستخدم بياناتك للرد على استفسارك فقط.</span></p>
       </div>
     </div>
@@ -336,7 +400,6 @@
   </div>
 </footer>
 <div id="lightbox" hidden><button type="button" id="lightbox-close" aria-label="Close">×</button><img alt=""></div>
-<script async src="https://tally.so/widgets/embed.js"></script>
 <script src="assets/site.js?v=10"></script>
 </body>
 </html>
