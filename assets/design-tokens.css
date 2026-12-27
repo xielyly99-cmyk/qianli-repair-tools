@@ -1,0 +1,139 @@
+/* QianLi design tokens — 2026-12-27 preview
+   Apple HIG (hierarchy, 44px targets) + Material 3 (8pt grid, card/button emphasis)
+   + Fluent 2 (one primary per region, form controls) + Ant (breakpoints)
+   Loaded last; unifies spacing/type/radius/buttons/cards without touching copy. */
+:root{
+  --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-6:24px; --sp-8:32px; --sp-12:48px; --sp-16:64px; --sp-24:96px;
+  --r-card:20px; --r-ctl:12px; --r-chip:999px;
+  --shadow-card:0 1px 2px rgba(6,47,48,.05),0 12px 32px -16px rgba(6,47,48,.18);
+  --shadow-lift:0 2px 4px rgba(6,47,48,.06),0 24px 44px -18px rgba(6,47,48,.28);
+  --muted:#4d6666; --body:#33504f; --line:#dce9e9;
+  --focus:0 0 0 3px rgba(0,104,100,.28);
+}
+body{font-size:16px;line-height:1.6}
+:focus-visible{outline:none;box-shadow:var(--focus);border-radius:var(--r-ctl)}
+
+/* header: frosted, one rhythm */
+.header{background:rgba(255,255,255,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line),0 12px 32px -24px rgba(6,47,48,.35)}
+.header .nav a{min-height:44px;border-radius:var(--r-ctl)}
+.hdr-actions .btn{height:48px;border-radius:var(--r-ctl);padding-inline:20px}
+.lang button{min-height:36px;padding:6px 14px}
+.burger{width:44px;height:44px;border-radius:var(--r-ctl)}
+
+/* buttons: one primary per region, >=48 tall */
+.btn{height:48px;padding:0 24px;border-radius:var(--r-ctl);font-size:15px;transition:transform .16s ease,box-shadow .16s ease,background .16s ease}
+.btn-teal{box-shadow:0 10px 24px -12px rgba(0,104,100,.65)}
+.btn-teal:hover{transform:translateY(-1px);box-shadow:0 16px 30px -12px rgba(0,104,100,.7)}
+.btn-outline{border-width:1px;background:#fff}
+.btn-outline:hover{background:#eef6f5}
+.hero-cta .btn{height:56px;padding:0 32px;font-size:16px;border-radius:14px}
+
+/* hero: cleaner gradient, product + info same screen */
+.hero,.ql-home{background:linear-gradient(120deg,#fbfdfd 0%,#e9f4f3 58%,#dceeed 100%)}
+.ql-home .wrap{padding-block:clamp(40px,4.5vw,72px);gap:48px}
+.ql-home h1{font-size:clamp(38px,4.6vw,60px);line-height:1.1;letter-spacing:-.02em}
+.ql-home .lead{font-size:17px;line-height:1.65}
+.tag{padding:10px 16px;font-size:14px;border-radius:var(--r-chip);box-shadow:var(--shadow-card)}
+.trust-strip{margin-top:32px;padding-top:24px;gap:16px 32px}
+.aud-card{border-radius:var(--r-card);padding:28px;box-shadow:var(--shadow-card);transition:transform .18s ease,box-shadow .18s ease}
+.aud-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift)}
+.audience-grid{gap:24px}
+
+/* sections: 8pt rhythm */
+.sec{padding:var(--sp-24) 0}
+.sec-head{margin-bottom:48px}
+.sec-head h2{font-size:40px;line-height:1.12}
+.sec-head p{font-size:16px;line-height:1.65}
+
+/* category + product cards: white image area, product larger */
+.cat-grid,.p-grid{gap:24px}
+.cat,.p{border-radius:var(--r-card);box-shadow:var(--shadow-card);transition:transform .18s ease,box-shadow .18s ease}
+.cat:hover,.p:hover{transform:translateY(-4px);box-shadow:var(--shadow-lift)}
+.cat-img,.p-img{background:#fff}
+.p-img{height:264px}
+.p-img img{width:94%;height:94%;max-width:94%;max-height:94%}
+.cat-img img{max-width:88%;max-height:88%}
+.cat-body,.p-body{padding:20px 24px 24px}
+.p-body h3{font-size:17px;line-height:1.4}
+.specs{gap:8px;margin:12px 0 20px}
+.specs li{font-size:14px;line-height:1.5}
+.p-foot{gap:12px}
+.p-foot .btn{height:48px;border-radius:var(--r-ctl)}
+.p-foot .ico{width:48px;height:48px;border-radius:var(--r-ctl)}
+.p-badge,.p-new{padding:6px 12px;font-size:12px}
+
+/* filters: 44px chips */
+.filters{gap:8px}
+.filters button{min-height:44px;padding:10px 20px;border-radius:var(--r-chip);font-size:14px}
+.filters button.on{box-shadow:0 8px 20px -10px rgba(0,104,100,.7)}
+.filters button span{padding:0;border:0;background:transparent;border-radius:0;color:inherit}
+
+/* trust / advantage / inquiry */
+.adv{gap:24px;margin-top:32px}
+.adv div{border-radius:var(--r-card);padding:28px;box-shadow:var(--shadow-card)}
+.certs,.factory{border-radius:24px}
+.inq{border-radius:24px}
+.inq-r{padding:48px}
+.form{gap:20px}
+.fld{gap:8px}
+.fld label{font-size:14px}
+.fld .inp,input:not([type=checkbox]),select{min-height:48px;border-radius:var(--r-ctl);font-size:16px}
+.fld textarea.inp{min-height:112px}
+.form .btn{height:56px;border-radius:14px}
+.faq-list details{border-radius:16px}
+.faq-list summary{padding:20px 24px;min-height:56px}
+.faq-list details p{padding:0 24px 20px}
+
+/* distributor page alignment */
+.limit{width:min(1240px,92%)}
+#request{border-radius:24px;padding:32px;box-shadow:var(--shadow-card)}
+.choices{gap:8px}
+.choices label{min-height:44px;padding:10px 14px;border-radius:var(--r-ctl);font-size:14px}
+button,.go{min-height:52px;border-radius:14px}
+.sample{padding:16px 0;gap:16px}
+nav a{min-height:44px;display:inline-flex;align-items:center}
+nav a:last-child{border-radius:var(--r-chip);padding:8px 18px}
+
+/* footer targets */
+.f-soc a{width:44px;height:44px;border-radius:var(--r-ctl)}
+.footer ul{gap:4px}
+.footer ul li a{display:inline-flex;align-items:center;min-height:36px}
+
+/* mobile: check first */
+@media(max-width:900px){
+  .cat-grid,.p-grid{gap:16px}
+  .sec{padding:64px 0}
+}
+@media(max-width:600px){
+  .wrap{padding:0 16px}
+  .ql-home .wrap{padding:24px 16px 32px;gap:16px}
+  .ql-home h1{font-size:34px;line-height:1.14}
+  .ql-home .lead{font-size:15px;line-height:1.6}
+  .hero-cta{gap:12px}
+  .hero-cta .btn{height:52px;font-size:15px;padding:0 12px}
+  .tag{padding:8px 12px;font-size:13px}
+  .sec{padding:56px 0}
+  .sec-head{margin-bottom:32px}
+  .sec-head h2{font-size:28px}
+  .cat-grid,.p-grid{gap:12px}
+  .cat,.p{border-radius:16px}
+  .p-img{height:168px}
+  .p-body{padding:16px}
+  .p-body h3{font-size:15px}
+  .specs li{font-size:13px}
+  .p-foot .btn{height:48px;font-size:14px}
+  .p-foot .ico{width:48px;height:48px}
+  .aud-card{padding:24px;border-radius:16px}
+  .inq-r{padding:28px 20px}
+  #request{padding:24px 20px;border-radius:20px}
+  .hdr-actions .btn-wa{width:44px;height:44px}
+  .mobile-cta a{min-height:52px;border-radius:14px}
+  /* product + info in first screen */
+  .trust-strip{margin-top:20px;padding-top:16px;gap:12px 20px}
+  .trust-strip strong{font-size:16px}
+  .trust-strip li{font-size:13px}
+  .ql-home .instrument{height:248px}
+  .ql-home .feature-label{min-height:0;padding:8px 4px 0}
+  .stepper button{width:44px;height:44px}
+}
+@media(prefers-reduced-motion:reduce){.btn,.cat,.p,.aud-card{transition:none}}
