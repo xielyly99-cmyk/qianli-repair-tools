@@ -12,32 +12,35 @@ header a{color:#fff;text-decoration:none;font-weight:700}
 button,input{font:inherit;border-radius:8px;border:0;padding:9px 14px}
 button{background:#0b7a6e;color:#fff;cursor:pointer;font-weight:700}
 input{width:70px;text-align:center}
-main{display:flex;justify-content:center;align-items:center;padding:4px 12px}
+main{overflow:auto;display:flex;justify-content:center;align-items:center;padding:4px 12px}
 #page{max-width:96vw;max-height:calc(100vh - 150px);width:auto;height:auto;object-fit:contain;border-radius:6px;box-shadow:0 12px 40px rgba(0,0,0,.5);background:#fff}
 footer{text-align:center;padding:0 16px 28px;color:#cfe3df}
 footer a{color:#7fe3d2}
 </style></head><body>
 <header><a href="index.html">QianLi Product Catalog</a>
-<div class="bar"><button id="prev">← Prev</button><span><input id="num" type="number" min="1" max="211" value="1"> / 211</span><button id="next">Next →</button></div></header>
+<div class="bar"><button id="prev">← Prev</button><span><input id="num" type="number" min="1" max="210" value="1"> / 210</span><button id="next">Next →</button><button id="zoom">＋ Zoom</button></div></header>
 <main><img id="page" alt="QianLi catalog page"></main>
 <footer>Interested in a model? <a href="index.html#quote">Request a wholesale quote</a> · WhatsApp <a href="https://wa.me/85252459362">+852 5245 9362</a></footer>
 <script>
-var pages=211;
+var pages=210;
 var i=0,img=document.getElementById('page'),num=document.getElementById('num');
 
 var loaded={};
 function load(i){
- var c=Math.floor(i/10);
- function render(){img.src=window.CAT[i+1];}
+ var a=i+1;if(a>=20)a++;var c=Math.floor((a-1)/10);
+ function render(){var a=i+1;if(a>=20)a++;img.src=window.CAT[a];}
  if(loaded[c]){render();return;}
  var sc=document.createElement('script');sc.src='assets/catalog-data/c'+String(c).padStart(2,'0')+'.js';
  sc.onload=function(){loaded[c]=1;render();};document.head.appendChild(sc);
 }
-function show(n){i=Math.max(0,Math.min(210,n));load(i);num.value=i+1;location.hash='page/'+(i+1);
+function show(n){i=Math.max(0,Math.min(209,n));load(i);num.value=i+1;location.hash='page/'+(i+1);
 }
 document.getElementById('prev').onclick=function(){show(i-1)};
 document.getElementById('next').onclick=function(){show(i+1)};
 num.onchange=function(){show(parseInt(num.value,10)-1)};
 document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1);});
 var m=location.hash.match(/page\/(\d+)/);show(m?parseInt(m[1],10)-1:0);
+var z=1;document.getElementById('zoom').onclick=function(){z=z>=2.5?1:z+0.5;img.style.maxWidth=(96*z)+'vw';img.style.maxHeight='none';this.textContent=z>1?'－ '+z+'×':'＋ Zoom';};
+img.onclick=function(){document.getElementById('zoom').click()};
+img.onerror=function(){img.alt='Page failed to load, tap Next';};
 </script></body></html>
