@@ -227,7 +227,7 @@
     track('contact_click','whatsapp');
   };
   el('email').onclick=()=>{
-    location.href='mailto:xielyly99@gmail.com?subject='+encodeURIComponent('QianLi | '+el('intent').selectedOptions[0].textContent)+'&body='+encodeURIComponent(prepare());
+    location.href='mailto:sales@qianlirepairtools.com?subject='+encodeURIComponent('QianLi | '+el('intent').selectedOptions[0].textContent)+'&body='+encodeURIComponent(prepare());
     track('contact_click','email');
   };
   document.querySelectorAll('a[href$=".html"],a[href*=".html#"]').forEach(a=>{

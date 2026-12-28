@@ -202,7 +202,7 @@
     measure('view_item',{item_id:pageKey,items:[{item_id:pageKey,item_name:current}]});
   }
   const wa = 'https://wa.me/85252459362';
-  const mail = 'mailto:xielyly99@gmail.com';
+  const mail = 'mailto:sales@qianlirepairtools.com';
   const topWhatsApp=one('.hdr-actions .btn-wa');
   if(topWhatsApp)topWhatsApp.setAttribute('aria-label','WhatsApp');
   const links = all('a[href="'+wa+'"], a[href="'+mail+'"]');
