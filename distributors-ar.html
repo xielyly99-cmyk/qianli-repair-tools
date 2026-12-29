@@ -36,13 +36,53 @@
 <div class="row"><label>الكمية<input id="qty" maxlength="80" dir="auto" placeholder="مثلاً 10 من كل طراز"></label>
 <label>وجهة الشحن<input id="country" maxlength="64" dir="auto" placeholder="المدينة والدولة"></label></div>
 <details hidden class="ql-review" id="review"><summary>معاينة طلب التسعير أو نسخه</summary><textarea readonly rows="6" id="draftText" aria-label="نص الطلب" dir="auto"></textarea><button type="button" id="copyDraft">نسخ الطلب</button><output aria-live="polite" id="copyStatus"></output></details>
+<div class="row"><label>الاسم واسم الشركة<input id="d-name" maxlength="120" placeholder="الاسم، الشركة"></label>
+<label>البريد الإلكتروني أو واتساب<input id="d-contact" maxlength="120" placeholder="you@company.com / +971..."></label></div>
+<button id="d-submit" type="button">إرسال الطلب — احصل على عرض السعر خلال 24 ساعة</button>
+<p class="note" id="d-status" aria-live="polite"></p>
+<script>
+document.getElementById('d-submit').addEventListener('click',function(){
+var st=document.getElementById('d-status'),btn=this;
+var name=document.getElementById('d-name').value.trim(),contact=document.getElementById('d-contact').value.trim();
+if(!name||!contact){st.textContent='يرجى إضافة الاسم/الشركة والبريد الإلكتروني أو رقم واتساب حتى نتمكن من الرد عليك.';return;}
+var cats=[].map.call(document.querySelectorAll('#request input[type=checkbox]:checked'),function(c){return c.value;}).join(', ');
+var fd=new FormData();
+fd.append('name_company',name);fd.append('contact',contact);
+fd.append('intent',document.getElementById('intent').value);
+fd.append('categories',cats);
+fd.append('models',document.getElementById('models').value);
+fd.append('quantity',document.getElementById('qty').value);
+fd.append('destination',document.getElementById('country').value);
+fd.append('_subject','QianLi distributor inquiry (AR): '+(document.getElementById('models').value||cats||'wholesale pricing'));
+fd.append('source_page',location.href);
+btn.disabled=true;st.textContent='جارٍ الإرسال…';
+var obj={};fd.forEach(function(v,k){obj[k]=v;});obj.access_key='266d7c1c-a62c-4b79-b8ad-08879a88b5ad';obj.subject=obj._subject||'QianLi website inquiry';obj.from_name='QianLi website';if(obj.contact&&/@/.test(obj.contact)){obj.email=obj.contact;obj.replyto=obj.contact;}delete obj._captcha;delete obj._honey;
+var lines=Object.keys(obj).filter(function(k){return k[0]!=='_'&&obj[k]&&['access_key','subject','from_name','email','replyto'].indexOf(k)<0;}).map(function(k){return k+': '+obj[k];});
+var summary='مرحباً ليلى، أرغب في عرض سعر بالجملة.\n'+lines.join('\n');
+function fallback(){
+  var mail='mailto:sales@qianlirepairtools.com?subject='+encodeURIComponent(obj._subject||'QianLi website inquiry')+'&body='+encodeURIComponent(summary);
+  var wa='https://wa.me/85252459362?text='+encodeURIComponent(summary);
+  st.innerHTML='الإرسال المباشر غير متاح مؤقتاً — بياناتك جاهزة، اضغط للإرسال: <a href="'+mail+'">البريد الإلكتروني sales@qianlirepairtools.com</a> أو <a href="'+wa+'" target="_blank" rel="noopener">واتساب <span dir="ltr">+852 5245 9362</span></a>. سنرد خلال 24 ساعة.';
+}
+function attempt(n){
+  var ctrl=('AbortController' in window)?new AbortController():null;
+  var timer=ctrl?setTimeout(function(){ctrl.abort();},12000):null;
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(obj),signal:ctrl?ctrl.signal:undefined})
+  .then(function(r){if(timer)clearTimeout(timer);if(!r.ok)throw new Error(r.status);return r.json();})
+  .then(function(d){if(d&&(d.success===true||d.success==='true')){st.textContent='شكراً لك! تم إرسال طلبك. سنرد خلال 24 ساعة.';}else if(n<1){attempt(n+1);}else{fallback();}})
+  .catch(function(){if(timer)clearTimeout(timer);if(n<1){setTimeout(function(){attempt(n+1);},1500);}else{fallback();}})
+  .finally(function(){if(n>=1)btn.disabled=false;});
+}
+attempt(0);
+});
+</script>
 <button id="wa">المتابعة عبر واتساب</button>
 <button id="email">فتح مسودة بريد إلكتروني</button>
-<p class="note">راجع الرسالة وأرسلها في التطبيق أو استخدم <a href="index.html#quote">نموذج الموقع</a>.</p>
+<p class="note">أرسل مباشرة أعلاه، أو راجع الرسالة وأرسلها في التطبيق.</p>
 <noscript><style>#wa,#email{display:none}</style><a href="https://wa.me/85252459362">WhatsApp</a></noscript></section>
 <section class="examples"><h2>هل تبيع في الشرق الأوسط؟</h2><p style="margin:10px 0 24px">حدّد السوق وقناة البيع واطلب شروط التوزيع وأسعار العينات والحد الأدنى للطلب لكل طراز. <a style="text-decoration:underline;color:#07625b" href="#partner" id="join-trade">استفسر عن التوزيع</a></p><h2>تعرّف على الأدوات</h2><a class="sample" href="gorilla.html"><img src="images/thumbs/gorilla.jpg" width="78" height="74" alt=""><div><bdi dir="ltr"><b>Gorilla 6558</b></bdi><span>مجهر ثلاثي العينية لإصلاح اللوحات</span></div><strong aria-hidden="true">←</strong></a><a class="sample" href="fireeye.html"><img src="images/thumbs/fireeye.jpg" width="78" height="74" alt=""><div><bdi dir="ltr"><b>Fire Eye Ultra</b></bdi><span>كاميرا حرارية لتحديد مواضع السخونة على اللوحات</span></div><strong aria-hidden="true">←</strong></a><a class="sample" href="reball11.html"><img src="images/thumbs/reball11.jpg" width="78" height="74" alt=""><div><bdi dir="ltr"><b>3-in-1</b></bdi><span>منصة إعادة تكوير الإطار الأوسط</span></div><strong aria-hidden="true">←</strong></a></section>
 </main>
 <aside><div class="limit"><h2>قبل طلبك الأول</h2><details><summary>هل يمكنني طلب أسعار لعدة طرازات معاً؟</summary><p>نعم، اختر عدة فئات أو اكتب الطرازات والكميات في طلب واحد. اطلب سعر الوحدة والحد الأدنى لكل طراز لتتمكن من مقارنة التكلفة حسب الكمية.</p></details><details><summary>ما المعلومات اللازمة لتقدير الشحن إلى السعودية أو الإمارات؟</summary><p>اذكر المدينة والدولة والكميات التقريبية. مثلاً، اطلب تكلفة شحن 10 مجاهر Gorilla 6558 إلى الرياض أو 5 كاميرات Fire Eye Ultra إلى دبي. اسأل عن التكاليف المشمولة في تقدير الشحن.</p></details><details><summary>كيف أستفسر عن التوزيع في بلدي؟</summary><p>اختر طلب التوزيع وحدد السوق المستهدف. اذكر في الرسالة إن كنت تورّد لمحلات الصيانة أو تبيع عبر الإنترنت أو تدير متجر أدوات. اسأل عن توفر العينات وشروط إعادة البيع والدعم المتاح للطرازات التي تهمك.</p></details></div><div class="limit"><section class="ql-buy"><h3>كيف أقارن تكلفة العينات بطلب الجملة؟</h3><p>اطلب عرضين لقائمة الطرازات نفسها. استفسر عن توفر العينات وشحنها، ولطلب الجملة اطلب الحد الأدنى لكل طراز وأسعار الكميات وأوزان الكراتين. استخدم عنوان التسليم نفسه للمقارنة.</p><a href="pcb-thermal-camera-comparison-ar.html">قارن كاميرات فحص اللوحات لإعادة البيع</a></section>
 <section class="ql-buy"><h3>كيف أختار أول تشكيلة لمتجري؟</h3><p>لمتاجر قطع الغيار، ابدأ بمراجعة أنواع المفكات التي يطلبها الفنيون باستمرار. لتوريد مراكز التدريب، حدّد عدد الطاولات والأجهزة المشتركة قبل طلب السعر.</p><a href="precision-screwdrivers-wholesale-ar.html">مقارنة Flyfish وiThor</a> · <a href="phone-repair-training-tools-ar.html">تجهيز معمل التدريب</a></section><div class="ql-proof"><h3>داخل مصنع شنتشن</h3><p class="ql-source">وفقاً لشركة QianLi، تبلغ مساحة مصنعها في فويونغ بشنتشن نحو 4,000 م² وتشمل عملياته التصنيع والتجميع وفحص الجودة والتخزين. <a href="https://www.qianli.cn/cn/about" target="_blank" rel="noopener">نبذة عن الشركة بالصينية ↗</a></p><a href="blog-inside-qianli-workshop.html"><img class="ql-factory-img" loading="lazy" src="assets/factory-workshop.webp" alt="شاهد ورشة QianLi"></a><p class="ql-source"><a href="#packing" onclick="document.getElementById('intent').value='packing'">اطلب بيانات التعبئة</a></p></div></div></aside>
 <div class="limit"><div class="ql-markets"><b>الجملة حسب السوق</b><a href="saudi-arabia-ar.html">السعودية</a><a href="uae-ar.html">الإمارات</a><a href="egypt-ar.html">مصر</a></div></div><footer><div class="limit"><a href="index.html#about">عن المصنع</a><a href="index.html#certificates">الشهادات</a><a dir="ltr" href="mailto:sales@qianlirepairtools.com">sales@qianlirepairtools.com</a><a dir="ltr" href="https://wa.me/85252459362">+852 5245 9362</a></div></footer>
-<script src="assets/distributor.js?v=20261229b"></script></body></html>
+<script src="assets/distributor.js?v=20261229c"></script></body></html>
