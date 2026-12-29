@@ -80,6 +80,10 @@ QianLi supplies mobile phone repair tools from Shenzhen for distributors and rep
 - [QianLi iBridge Motherboard Measurement Cable](https://qianlirepairtools.com/ibridge-cable.html): iBridge motherboard measurement cable, not iBridge A3. Poster lists XS and XS Max sets. SKU images also show Phone 6G cables.
 - [QianLi iDFU GO 3 Fast-recovery Booster](https://qianlirepairtools.com/idfu-go-3.html): iDFU GO 3 recovery booster. 43.6×18×7 mm, silver gray. Phone Lightning, pad Lightning, and iPhone 15 Type-C versions.
 
+### Battery Repair
+
+- [Baizao Battery External Boards, FPC & Cables Series](https://qianlirepairtools.com/baizao-battery-series.html): Baizao is a sister brand of QianLi, from the same company. 21 models: battery external boards for iPhone 11-14 Pro Max, external cables for iPhone 15 series, external FPC for iPhone 11-15 Pro Max, plus BRC-C1 battery box. Wholesale for repair shops and distributors; request price list via inquiry form.
+
 ### Disassembly Tools
 
 - [QianLi 2D Flyfish Screwdrivers (Models A to J)](https://qianlirepairtools.com/flyfish2d.html): Flat 2D screwdriver set, models A to J, for phone screws during disassembly.
