@@ -1440,7 +1440,7 @@ var cats=fd.getAll('categories').join(', ');fd.delete('categories');fd.append('c
 fd.append('_subject','QianLi website inquiry: '+(fd.get('models')||cats||'wholesale quote'));
 fd.append('source_page',location.href);
 btn.disabled=true;st.textContent='Sending…';
-var obj={};fd.forEach(function(v,k){obj[k]=v;});obj._captcha='false';
+var obj={};fd.forEach(function(v,k){obj[k]=v;});obj.access_key='266d7c1c-a62c-4b79-b8ad-08879a88b5ad';obj.subject=obj._subject||'QianLi website inquiry';obj.from_name='QianLi website';delete obj._captcha;delete obj._honey;
 var lines=Object.keys(obj).filter(function(k){return k[0]!=='_'&&obj[k];}).map(function(k){return k+': '+obj[k];});
 var summary='Hi Lyly, I would like a wholesale quote.\n'+lines.join('\n');
 function fallback(){
@@ -1451,7 +1451,7 @@ function fallback(){
 function attempt(n){
   var ctrl=('AbortController' in window)?new AbortController():null;
   var timer=ctrl?setTimeout(function(){ctrl.abort();},12000):null;
-  fetch('https://formsubmit.co/ajax/sales@qianlirepairtools.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(obj),signal:ctrl?ctrl.signal:undefined})
+  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(obj),signal:ctrl?ctrl.signal:undefined})
   .then(function(r){if(timer)clearTimeout(timer);if(!r.ok)throw new Error(r.status);return r.json();})
   .then(function(d){if(d&&(d.success===true||d.success==='true')){st.textContent='Thank you! Your inquiry has been sent. We reply within 24 hours.';(typeof f!=='undefined'&&f.reset)&&f.reset();}else if(n<1){attempt(n+1);}else{fallback();}})
   .catch(function(){if(timer)clearTimeout(timer);if(n<1){setTimeout(function(){attempt(n+1);},1500);}else{fallback();}})
