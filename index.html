@@ -1440,8 +1440,8 @@ var cats=fd.getAll('categories').join(', ');fd.delete('categories');fd.append('c
 fd.append('_subject','QianLi website inquiry: '+(fd.get('models')||cats||'wholesale quote'));
 fd.append('source_page',location.href);
 btn.disabled=true;st.textContent='Sending…';
-var obj={};fd.forEach(function(v,k){obj[k]=v;});obj.access_key='266d7c1c-a62c-4b79-b8ad-08879a88b5ad';obj.subject=obj._subject||'QianLi website inquiry';obj.from_name='QianLi website';delete obj._captcha;delete obj._honey;
-var lines=Object.keys(obj).filter(function(k){return k[0]!=='_'&&obj[k];}).map(function(k){return k+': '+obj[k];});
+var obj={};fd.forEach(function(v,k){obj[k]=v;});obj.access_key='266d7c1c-a62c-4b79-b8ad-08879a88b5ad';obj.subject=obj._subject||'QianLi website inquiry';obj.from_name='QianLi website';if(obj.contact&&/@/.test(obj.contact))obj.email=obj.contact;delete obj._captcha;delete obj._honey;
+var lines=Object.keys(obj).filter(function(k){return k[0]!=='_'&&obj[k]&&['access_key','subject','from_name'].indexOf(k)<0;}).map(function(k){return k+': '+obj[k];});
 var summary='Hi Lyly, I would like a wholesale quote.\n'+lines.join('\n');
 function fallback(){
   var mail='mailto:sales@qianlirepairtools.com?subject='+encodeURIComponent(obj._subject||'QianLi website inquiry')+'&body='+encodeURIComponent(summary);
@@ -1512,7 +1512,7 @@ attempt(0);
   </div>
 </footer>
 <div id="lightbox" hidden><button type="button" id="lightbox-close" aria-label="Close">×</button><img loading="lazy" decoding="async" alt=""></div>
-<script src="assets/site.js?v=13"></script>
+<script src="assets/site.js?v=20261229b"></script>
 
 <script>
 (function(){
