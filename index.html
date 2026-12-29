@@ -1372,7 +1372,7 @@
       <div class="inq-l">
         <div class="eyebrow"><i></i><span class="t-en">Wholesale Inquiry</span><span class="t-ar">استفسار الجملة</span></div>
         <h2><span class="t-en">Request a Wholesale Quote</span><span class="t-ar">اطلب عرض سعر سريع</span></h2>
-        <p><span class="t-en">Tell us the models and quantities you need. Get pricing for Gorilla 6558 microscopes, Fire Eye Ultra thermal cameras or other models.</span><span class="t-ar">أخبرنا بالطرازات والكميات. للأسعار على مجهر Gorilla 6558 وكاميرا Fire Eye Ultra الحرارية أو غيرها.</span></p>
+        <p><span class="t-en">Tell us the models and quantities you need. Ask about samples, the wholesale price list, packing list and shipping options for Gorilla 6558 microscopes, Fire Eye Ultra thermal cameras or other models.</span><span class="t-ar">أخبرنا بالطرازات والكميات، واسأل عن العينات وقائمة أسعار الجملة وقائمة التعبئة وخيارات الشحن لمجهر Gorilla 6558 وكاميرا Fire Eye Ultra الحرارية أو غيرها.</span></p>
         <ul class="inq-points"><li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Low MOQ for trial orders</span><span class="t-ar">حد أدنى منخفض للطلبات التجريبية</span></li><li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Sample kit available</span><span class="t-ar">عينات متاحة</span></li><li><svg width="18" height="18" aria-hidden="true"><use href="#i-check"/></svg><span class="t-en">Reply within 24 hours</span><span class="t-ar">رد خلال 24 ساعة</span></li></ul>
         <div class="contact-list">
           <a href="https://wa.me/85252459362" target="_blank" rel="noopener"><span class="cic"><svg width="19" height="19" aria-hidden="true"><use href="#i-wa"/></svg></span><span><small>WhatsApp</small>+852 5245 9362</span></a>
@@ -1442,7 +1442,7 @@ fd.append('source_page',location.href);
 btn.disabled=true;st.textContent='Sending…';
 fetch('https://formsubmit.co/ajax/sales@qianlirepairtools.com',{method:'POST',headers:{'Accept':'application/json'},body:fd})
 .then(function(r){return r.json();})
-.then(function(d){st.textContent='Thank you! Your inquiry has been sent. We reply within 24 hours.';f.reset();})
+.then(function(d){if(d&&(d.success===true||d.success==='true')){st.textContent='Thank you! Your inquiry has been sent. We reply within 24 hours.';f.reset();}else{st.innerHTML='Sending failed. Please WhatsApp us: <a href="https://wa.me/85252459362?text='+encodeURIComponent('Hi Lyly, I would like wholesale prices, samples, packing list and shipping options.')+'">+852 5245 9362</a>';}})
 .catch(function(){st.innerHTML='Sending failed. Please WhatsApp us: <a href="https://wa.me/85252459362">+852 5245 9362</a>';})
 .finally(function(){btn.disabled=false;});
 });
@@ -1499,7 +1499,7 @@ fetch('https://formsubmit.co/ajax/sales@qianlirepairtools.com',{method:'POST',he
   </div>
 </footer>
 <div id="lightbox" hidden><button type="button" id="lightbox-close" aria-label="Close">×</button><img loading="lazy" decoding="async" alt=""></div>
-<script src="assets/site.js?v=12"></script>
+<script src="assets/site.js?v=13"></script>
 
 <script>
 (function(){

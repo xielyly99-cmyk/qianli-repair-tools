@@ -163,7 +163,13 @@
   const home = one('.hero-cta');
   const detail = one('.pd-cta');
   if (!home && !detail){
+    const arPage=document.documentElement.lang==='ar';
+    const h1=document.querySelector('h1 .t-en,h1')?.textContent.trim()||'QianLi repair tools';
     document.querySelectorAll('a[href^="https://wa.me/"],a[href^="mailto:"]').forEach(a=>{
+      if(a.href.startsWith('https://wa.me/')&&!a.href.includes('?text=')){
+        const msg=arPage?'مرحباً ليلى، قرأت مقالكم وأود طلب أسعار الجملة والعينات وقائمة التعبئة وخيارات الشحن. الموضوع: '+h1:'Hi Lyly, I read your article and would like wholesale prices, samples, packing list and shipping options. Topic: '+h1;
+        a.href='https://wa.me/85252459362?text='+encodeURIComponent(msg);
+      }
       a.addEventListener('click',()=>measure('contact_click',{placement:'article',contact_channel:a.protocol==='mailto:'?'email':'whatsapp'}));
     });
     return;
@@ -275,7 +281,7 @@
       model && lang('Product: ','المنتج: ')+model,
       amount && lang('Quantity: ','الكمية: ')+amount,
       place && lang('Ship to: ','بلد الشحن: ')+place,
-      lang('Please include the minimum order, lead time and '+(place?'shipping cost.':'available quantity discounts.'), 'يرجى توضيح الحد الأدنى للطلب ومدة التجهيز و'+(place?'تكلفة الشحن.':'خصومات الكميات.')),
+      lang('Please include samples, the wholesale price list, minimum order, packing list, lead time and shipping options.', 'يرجى توضيح العينات وقائمة أسعار الجملة والحد الأدنى للطلب وقائمة التعبئة ومدة التجهيز وخيارات الشحن.'),
       campaignRef()
     ].filter(Boolean).join('\n');
   }
@@ -425,7 +431,7 @@
     if(buyNote)buyNote.textContent=tip();
     function set(s,en,ar){const el=one(s,box);if(el)el.textContent=lang(en,ar)}
     set('h2','Get a wholesale quote','اطلب عرض سعر بالجملة');
-    set('p','Add what you know. All fields are optional. Review and send your request in WhatsApp or your email app.','كل الحقول اختيارية. راجع طلبك وأرسله عبر واتساب أو تطبيق البريد الإلكتروني.');
+    set('p','Add what you know — all fields are optional. Ask about samples, the wholesale price list, packing list and shipping options, then send via WhatsApp or email.','كل الحقول اختيارية. اسأل عن العينات وقائمة أسعار الجملة وقائمة التعبئة وخيارات الشحن، ثم أرسل عبر واتساب أو البريد.');
     set('label span','Model or tool','الطراز أو الأداة');
     set('.ql-row label span','Quantity','الكمية');
     set('.ql-row label:last-child span','Ship to','بلد الشحن');
@@ -443,6 +449,9 @@
       const model=card?title(card):current;
       a.href=target(a.classList.contains('ql-wa')||a.href.startsWith(wa),model);
       if(card)a.setAttribute('aria-label',lang('WhatsApp about ','استفسر عبر واتساب عن ')+model);
+    });
+    document.querySelectorAll('a[href="https://wa.me/85252459362"]').forEach(a=>{
+      a.href=target(true,current);
     });
     if(search){
       search.placeholder=lang('Search all tools by model or keyword','ابحث عن أداة بالاسم أو الطراز');

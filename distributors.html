@@ -59,7 +59,7 @@ fd.append('source_page',location.href);
 btn.disabled=true;st.textContent='Sending…';
 fetch('https://formsubmit.co/ajax/sales@qianlirepairtools.com',{method:'POST',headers:{'Accept':'application/json'},body:fd})
 .then(function(r){return r.json();})
-.then(function(){st.textContent='Thank you! Your inquiry has been sent. We reply within 24 hours.';})
+.then(function(d){st.textContent=(d&&(d.success===true||d.success==='true'))?'Thank you! Your inquiry has been sent. We reply within 24 hours.':'Sending failed. Please WhatsApp us: +852 5245 9362';})
 .catch(function(){st.innerHTML='Sending failed. Please WhatsApp us: <a href="https://wa.me/85252459362">+852 5245 9362</a>';})
 .finally(function(){btn.disabled=false;});
 });
