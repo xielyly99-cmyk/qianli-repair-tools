@@ -743,3 +743,14 @@ html[dir="rtl"] .na-chev{transform:scaleX(-1);display:inline-block}
 .p-img img{width:88%;height:88%;max-width:88%;max-height:88%;object-fit:contain}
 @media(max-width:740px){.filters{top:64px;flex-wrap:nowrap;overflow-x:auto;padding-bottom:12px;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}.filters button{flex:none}.p-img{height:210px}}
 .filters button{white-space:nowrap;padding-inline:18px;min-height:44px}
+
+/* Four-language switch EN/AR/ES/ZH (2026-12-31): untranslated blocks fall back to English */
+html[lang="en"] .t-es,html[lang="en"] .t-zh,html[lang="en"] .only-es,html[lang="en"] .only-zh{display:none !important}
+html[lang="ar"] .t-es,html[lang="ar"] .t-zh,html[lang="ar"] .only-es,html[lang="ar"] .only-zh{display:none !important}
+html[lang="es"] .t-ar,html[lang="es"] .t-zh,html[lang="es"] .pass-ar,html[lang="es"] .only-ar,html[lang="es"] .only-zh{display:none !important}
+html[lang="zh"] .t-ar,html[lang="zh"] .t-es,html[lang="zh"] .pass-ar,html[lang="zh"] .only-ar,html[lang="zh"] .only-es{display:none !important}
+html[lang="es"] :has(> .t-es) > .t-en{display:none !important}
+html[lang="zh"] :has(> .t-zh) > .t-en{display:none !important}
+html[lang="es"] .lang button[data-set-lang="es"],html[lang="zh"] .lang button[data-set-lang="zh"]{background:var(--teal);color:#fff}
+html[lang="es"] .f-lang button[data-set-lang="es"],html[lang="zh"] .f-lang button[data-set-lang="zh"]{color:#fff;font-weight:800}
+html[lang="zh"] body{font-family:"Plus Jakarta Sans","PingFang SC","Microsoft YaHei",Inter,system-ui,sans-serif}

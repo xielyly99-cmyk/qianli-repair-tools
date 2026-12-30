@@ -10,7 +10,9 @@
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
     try { localStorage.setItem("qianli-lang", lang); } catch (e) {}
-    applyAlts();
+    var ql = new URLSearchParams(location.search).get("lang");
+  if (["en","ar","es","zh"].includes(ql)) setLang(ql);
+  applyAlts();
   }
 
   applyAlts();
@@ -18,6 +20,19 @@
   document.querySelectorAll("[data-set-lang]").forEach(function (btn) {
     btn.addEventListener("click", function () {
       setLang(btn.getAttribute("data-set-lang"));
+    });
+  });
+
+
+  // Four-language: add ES/ZH buttons next to existing EN/AR switchers
+  document.querySelectorAll(".lang,.drawer-lang,.f-lang").forEach(function (box) {
+    if (box.querySelector('[data-set-lang="es"]')) return;
+    var short = box.classList.contains("lang");
+    [["es", short ? "ES" : "Español"], ["zh", "中文"]].forEach(function (p) {
+      var b = document.createElement("button");
+      b.type = "button"; b.setAttribute("data-set-lang", p[0]); b.textContent = p[1];
+      b.addEventListener("click", function () { setLang(p[0]); });
+      box.appendChild(b);
     });
   });
 
