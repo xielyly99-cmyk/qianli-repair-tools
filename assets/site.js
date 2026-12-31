@@ -518,7 +518,7 @@
 (function () {
   var form = document.getElementById('inquiry-form');
   if (!form || form.querySelector('[name="trade_term"]')) return;
-  if (!/gorilla\.html$/.test(location.pathname)) return; // pilot: Gorilla first
+  // Pilot verified on Gorilla 2026-12-31; now site-wide.
   var L = {
     trade: { en: 'Trade term (optional)', ar: 'شرط التجارة (اختياري)', es: 'Incoterm (opcional)', zh: '贸易条款（选填）' },
     delivery: { en: 'Expected delivery (optional)', ar: 'موعد التسليم المتوقع (اختياري)', es: 'Entrega esperada (opcional)', zh: '期望交期（选填）' },
@@ -582,4 +582,81 @@
     hidden.value = fullName;
     form.appendChild(hidden);
   }
+})();
+
+
+// Measurement (card 17): UTM/source capture on the inquiry form,
+// source codes on WhatsApp/email links, warranty line + catalog link.
+(function () {
+  var pageKey = (location.pathname.split('/').pop() || 'index').replace(/\.html$/, '') || 'index';
+  function lang() { return document.documentElement.lang || 'en'; }
+  function clean(v) { return String(v || '').slice(0, 80).replace(/[^\w\-./ ]/g, ''); }
+  var params = new URLSearchParams(location.search);
+  var utm = {};
+  try { utm = JSON.parse(sessionStorage.getItem('ql-utm') || '{}'); } catch (e) {}
+  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'].forEach(function (k) {
+    if (params.get(k)) utm[k] = clean(params.get(k));
+  });
+  try { sessionStorage.setItem('ql-utm', JSON.stringify(utm)); } catch (e) {}
+  var refHost = '';
+  try { refHost = new URL(document.referrer).hostname; } catch (e) {}
+  function sourceCode(channel) {
+    return 'QL-' + channel + '-' + pageKey + '-' + lang() + (utm.utm_source ? '-' + utm.utm_source : '');
+  }
+  var form = document.getElementById('inquiry-form');
+  if (form && !form.querySelector('[name="source_code"]')) {
+    var hidden = {
+      source_code: sourceCode('WEB'),
+      utm_source: utm.utm_source || '', utm_medium: utm.utm_medium || '',
+      utm_campaign: utm.utm_campaign || '', utm_content: utm.utm_content || '',
+      utm_term: utm.utm_term || '', referrer_host: refHost,
+      landing_page: location.pathname
+    };
+    Object.keys(hidden).forEach(function (k) {
+      if (!hidden[k]) return;
+      var i = document.createElement('input');
+      i.type = 'hidden'; i.name = k; i.value = hidden[k];
+      form.appendChild(i);
+    });
+    // Warranty sentence + catalog link under the submit button.
+    var note = document.createElement('p');
+    note.className = 'rfq-note';
+    note.style.cssText = 'font-size:13.5px;color:#466363;line-height:1.55;margin:0';
+    note.innerHTML =
+      '<span class="t-en">Warranty: 1 year on electrical tools — terms confirmed with your quote.</span>' +
+      '<span class="t-ar">الضمان: سنة واحدة على الأدوات الكهربائية — تُؤكَّد الشروط مع عرض السعر.</span>' +
+      '<span class="t-es">Garantía: 1 año en herramientas eléctricas; condiciones confirmadas con su cotización.</span>' +
+      '<span class="t-zh">质保：电器类工具 1 年质保，条款随报价确认。</span> ' +
+      '<a href="catalog.html" style="text-decoration:underline;font-weight:700">' +
+      '<span class="t-en">View / download the full catalog</span>' +
+      '<span class="t-ar">عرض / تنزيل الكتالوج الكامل</span>' +
+      '<span class="t-es">Ver / descargar el catálogo completo</span>' +
+      '<span class="t-zh">查看 / 下载完整目录册</span></a>';
+    var status = document.getElementById('inquiry-status');
+    if (status) status.after(note); else form.appendChild(note);
+    note.querySelector('a').addEventListener('click', function () {
+      if (typeof gtag === 'function') gtag('event', 'catalog_click', { placement: pageKey, contact_channel: 'catalog' });
+    });
+  }
+  // Append a source code to WhatsApp / email links at click time.
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="https://wa.me/"],a[href^="mailto:"]');
+    if (!a) return;
+    try {
+      var url = new URL(a.href);
+      if (a.href.indexOf('https://wa.me/') === 0) {
+        var text = url.searchParams.get('text') || '';
+        if (text.indexOf('Ref: QL-WA-') === -1) {
+          url.searchParams.set('text', (text ? text + '\n' : '') + 'Ref: ' + sourceCode('WA'));
+          a.href = url.toString();
+        }
+      } else {
+        var body = url.searchParams.get('body') || '';
+        if (body.indexOf('Ref: QL-EM-') === -1) {
+          url.searchParams.set('body', (body ? body + '\n' : '') + 'Ref: ' + sourceCode('EM'));
+          a.href = url.toString();
+        }
+      }
+    } catch (err) {}
+  }, true);
 })();
