@@ -1,10 +1,11 @@
 # QianLi Repair Tools
 
-> Shenzhen factory catalog of QianLi B2B wholesale mobile phone repair tools — soldering microscopes, PCB thermal cameras, reballing platforms, and related bench tools. Product pages keep English and Arabic on one URL. Seven blog articles also have standalone Arabic pages.
+> Shenzhen QianLi Innovation Technology Co., Ltd. designs and manufactures QianLi mobile phone repair tools in Fuyong, Bao'an District, Shenzhen. The factory is about 4,000 m² and handles machining, assembly, quality checks and warehousing in-house. The catalog covers soldering microscopes, PCB thermal cameras, reballing platforms, and related bench tools for distributors and repair shops. Product pages keep English and Arabic on one URL. Seven blog articles also have standalone Arabic pages.
 
 Catalog: https://qianlirepairtools.com/
+Company: https://qianlirepairtools.com/company.html
 
-QianLi supplies mobile phone repair tools from Shenzhen for distributors and repair shops, including soldering microscopes and PCB thermal cameras. Product pages keep English and Arabic on one URL. Seven blog articles also have standalone Arabic pages.
+QianLi supplies mobile phone repair tools factory-direct from Shenzhen for distributors and repair shops, including soldering microscopes and PCB thermal cameras. Quotations are EXW Shenzhen unless otherwise agreed. Electronic devices carry a 12-month warranty. Product pages keep English and Arabic on one URL. Seven blog articles also have standalone Arabic pages.
 
 ## How a buyer inquires
 
@@ -26,7 +27,7 @@ QianLi supplies mobile phone repair tools from Shenzhen for distributors and rep
 ### Optical Camera
 
 - [QianLi 0.5X / 0.7X Microscope Barlow Lens](https://qianlirepairtools.com/barlow.html): 0.5X and 0.7X front lenses for the Gorilla objective. About 18 cm or 13 cm working distance, each ordered separately.
-- [QianLi Gorilla Trinocular 6558 Soldering Microscope](https://qianlirepairtools.com/gorilla.html): 6.5X–58X trinocular stereo head for PCB inspection and micro-soldering. 0.5X and 0.7X Barlow lenses are ordered separately.
+- [QianLi Gorilla 6558 Trinocular Microscope | Wholesale](https://qianlirepairtools.com/gorilla.html): Factory-direct wholesale product page for the QianLi Gorilla 6558 trinocular microscope, 6.5X–58X, for PCB inspection and micro-soldering. 0.5X and 0.7X Barlow lenses are ordered separately.
 - [QianLi Super Cam · AI Gorilla](https://qianlirepairtools.com/supercam.html): Sony 1/1.8 in 8MP camera, HDMI 4K60 and Type-C 3.1 4K30, DC 12V/2A. Silver Ocean, Starry Night, or vertical body. CE EMC.
 
 ### Thermal Imaging
@@ -35,10 +36,10 @@ QianLi supplies mobile phone repair tools from Shenzhen for distributors and rep
 - [QianLi IR EYE Ultra Z-Fold Wholesale Quote | 256×192 PCB Thermal Camera](https://qianlirepairtools.com/zfold.html): Factory-direct wholesale quote for the QianLi IR EYE Ultra Z-Fold foldable PCB thermal camera: 256×192, −20°C to 120°C, 2 mm to infinity manual focus, 111 g, Type-C 5V 1A, CE/FCC. Repair shops and distributors can inquire.
 - [QianLi IRW9 Wireless Thermal Image Transfer Device](https://qianlirepairtools.com/irw9.html): Back-clip Wi-Fi transmitter for a thermal head. 137×40×29 mm, 149.6 g. Clamp 135–176 mm. Fireye P2 optional.
 - [QianLi Super Cam Infrared Thermal Imaging Camera](https://qianlirepairtools.com/supercam2.html): Stand-mounted PCB thermal camera. IR 19200, visible 1920×1080, RJ45, 12 V DC, 0–400°C at 12.5 cm, 1.1 kg.
-- [QianLi Super Cam X Series 3D PCB Thermal Camera](https://qianlirepairtools.com/supercamx.html): Bench 3D thermal cameras. X256 and X9mm: 260×200. X384: 288×384. VOx, −20°C to 120°C, USB-C 5V. CE EMC and FCC.
+- [QianLi Super Cam X 3D Thermal Camera | Wholesale](https://qianlirepairtools.com/supercamx.html): Wholesale Super Cam X 3D PCB thermal cameras for motherboard repair. X256 and X9mm: 260×200. X384: 288×384. VOx, −20°C to 120°C, USB-C 5V. CE EMC and FCC.
 
 - [QianLi Super Cam Y Pro 3D Thermal Imaging Analyzing Camera](https://qianlirepairtools.com/3d-analyzing-camera.html): Super Cam Y Pro 3D thermal camera. 256×192 VOx, 8–14 μm, 56°×42°, 5V DC, bracket 150×160×161.5 mm, 435 g. CE and FCC images included.
-- [QianLi Fire Eye Pro Infrared Thermal Camera](https://qianlirepairtools.com/fire-eye-pro.html): Fire Eye Pro thermal camera, not Fire Eye Ultra. Optional resolution 256×192 or 160×120. Type-C for Android, −20°C to 120°C, focus 2 mm to infinity, package 126.5×120×40 mm. CE and FCC images included.
+- [QianLi Fire Eye Pro PCB Thermal Camera | Wholesale](https://qianlirepairtools.com/fire-eye-pro.html): Fire Eye Pro thermal camera for motherboard repair, not Fire Eye Ultra. Optional resolution 256×192 or 160×120. Type-C for Android, −20°C to 120°C, focus 2 mm to infinity. Sample and factory quotes available. CE and FCC images included.
 - [QianLi IRW6 Wireless Thermal Image Transfer Module](https://qianlirepairtools.com/irw6.html): IRW6 wireless thermal transfer module, not IRW9. 66.05×55×20 mm, gross 131.2 g, aluminum alloy and tempered glass.
 - [QianLi HUBEN L256 Dual-spectral Thermal Camera](https://qianlirepairtools.com/l256.html): HUBEN L256 dual-spectral camera. 256×192 IR and 4M visible, 61.8×59.5×156.6 mm, 806 g, 5V DC. CE and FCC images included.
 
@@ -161,8 +162,8 @@ QianLi supplies mobile phone repair tools from Shenzhen for distributors and rep
 ## Blog
 
 - [Blog | QianLi Phone Repair Tools](https://qianlirepairtools.com/blog.html): Product introductions, buying guides and factory updates from QianLi, a Shenzhen factory-direct wholesale supplier of phone repair tools.
-- [QianLi Gorilla 6558 Trinocular Microscope | Specs, 4 Sets & Wholesale Quote](https://qianlirepairtools.com/blog-gorilla-6558.html): QianLi Gorilla 6558 trinocular microscope, 6.5X–58X, with 4 sets and optional thermal or UV modules. Request a factory-direct wholesale quote for repair shops and distributors.
-- [مجهر QianLi Gorilla 6558 الثلاثي العينية | المواصفات والأطقم الأربعة وعرض الجملة](https://qianlirepairtools.com/blog-gorilla-6558-ar.html): Arabic page. QianLi Gorilla 6558 trinocular microscope, 6.5X–58X, with 4 sets and optional thermal or UV modules. Factory-direct wholesale quote for repair shops and distributors.
+- [Gorilla 6558 Guide: Microscope Specs & 4 Kits | QianLi](https://qianlirepairtools.com/blog-gorilla-6558.html): Buying guide for the Gorilla 6558: 6.5X–58X microscope specs, four kits, and optional thermal or UV modules for phone repair benches.
+- [دليل Gorilla 6558: مواصفات المجهر والأطقم الأربعة | QianLi](https://qianlirepairtools.com/blog-gorilla-6558-ar.html): Arabic page. Buying guide for Gorilla 6558: 6.5X–58X microscope specs, the four kits, and optional thermal or UV modules.
 - [Microscope vs. Thermal Camera for Phone Repair | QianLi Wholesale Guide](https://qianlirepairtools.com/blog-microscope-or-thermal-camera.html): Board-level phone repair shops and wholesale distributors: compare the Gorilla Trinocular 6558 microscope (6.5X–58X) and the Fire Eye Ultra thermal camera (256×192, 84 g).
 - [مجهر مقابل كاميرا حرارية لصيانة الجوال | دليل الجملة من QianLi](https://qianlirepairtools.com/blog-microscope-or-thermal-camera-ar.html): Arabic page. Repair shops and distributors compare the Gorilla Trinocular 6558 microscope (6.5X–58X) and the Fire Eye Ultra thermal camera (256×192, 84 g).
 - [Shenzhen Factory-Direct Phone Repair Tools Supplier | Inside QianLi Workshop](https://qianlirepairtools.com/blog-inside-qianli-workshop.html): Factory-direct wholesale from the QianLi workshop in Shenzhen for phone repair tool distributors: microscopes, thermal cameras, reballing platforms, diagnostic testers, and rework stations, plus samples and CE/FCC documents for certified models.
@@ -181,6 +182,8 @@ QianLi supplies mobile phone repair tools from Shenzhen for distributors and rep
 - [How to Fit a QianLi 0.5X or 0.7X Barlow Lens](https://qianlirepairtools.com/blog-barlow-lens-guide.html): How to fit a QianLi 0.5X or 0.7X Barlow lens on the Gorilla objective: about 18 cm or 13 cm working distance, one lens at a time.
 - [How to Choose a QianLi Bumblebee Reballing Stencil](https://qianlirepairtools.com/blog-bumblebee-stencils.html): How to choose a QianLi Bumblebee reballing stencil by QS code: T0.12 mm plates, chamfered square holes, and a −50°C to 500°C plate rating.
 - [How to Use the QianLi Dot Projector Precision Calibrator](https://qianlirepairtools.com/blog-dot-projector-calibrator.html): How to align a Face ID module with the QianLi Dot Projector Precision Calibrator: magnetic cover, three steps, and the warning not to press by force.
+- [How to Clean a Water-Damaged Phone Board with the QianLi QX9000 Ultrasonic Cleaner | QianLi Blog](https://qianlirepairtools.com/blog-qx9000-ultrasonic-cleaning.html): Step-by-step board cleaning with the QianLi QX9000 ultrasonic cleaner: 47 kHz, 35W max, 60s/180s/360s timers, regular and deep modes, and what not to immerse.
+- [C210 vs C245 Soldering Handle Buying Guide | QianLi](https://qianlirepairtools.com/blog-c210-vs-c245-handle.html): C210 vs C245 handle comparison for phone board repair: fine work vs heat-hungry joints, tip choice, and how the QianLi H400 station runs both.
 
 ## Wholesale, Regional & Comparison Guides
 
@@ -204,3 +207,22 @@ QianLi supplies mobile phone repair tools from Shenzhen for distributors and rep
 - [مفكات صيانة الهواتف بالجملة | مقارنة QianLi Flyfish وiThor](https://qianlirepairtools.com/precision-screwdrivers-wholesale-ar.html): قارن مفكات QianLi من سلاسل 2D Flyfish و2D iThor و3D iThor. راجع رموز الرؤوس ومحتويات الطقم وعدد القطع قبل طلب أسعار الجملة.
 - [Phone Repair Training Tools for 10 Students | QianLi](https://qianlirepairtools.com/phone-repair-training-tools.html): Plan a repair training lab with QianLi microscopes, PCB thermal cameras and port testers. Compare paired and individual workstations and request an itemized quote.
 - [أدوات تدريب صيانة الهواتف لعشرة متدربين | QianLi](https://qianlirepairtools.com/phone-repair-training-tools-ar.html): خطط لتجهيز معمل تدريب صيانة الهواتف بالمجاهر والكاميرات الحرارية وأجهزة فحص المنافذ. قارن العمل الفردي والثنائي واطلب عرض سعر مفصلاً.
+- [Phone Repair Tools in Bulk | QianLi Wholesale Kits](https://qianlirepairtools.com/repair-kits.html): Choose QianLi tools for board inspection, diagnostics or phone opening. Ask for itemized prices, order minimums and shipping to Saudi Arabia, the UAE or Egypt.
+- [أدوات صيانة الجوال بالجملة | مجموعات QianLi](https://qianlirepairtools.com/repair-kits-ar.html): Arabic page. Choose QianLi tools for board inspection, diagnostics or phone opening, then ask for itemized prices, order minimums and shipping.
+- [Herramientas QianLi de reparación de móviles al por mayor para distribuidores globales](https://qianlirepairtools.com/distributors-es.html): Spanish page. Factory-direct wholesale from Shenzhen for global phone repair tool distributors, including samples, minimum quantities and worldwide shipping.
+- [QianLi 手机维修工具批发 | 全球经销商](https://qianlirepairtools.com/distributors-zh.html): Chinese page. Factory-direct wholesale from Shenzhen for global phone repair tool distributors, including samples, minimum quantities and worldwide shipping.
+- [Herramientas de reparación MEGA-IDEA al por mayor | QianLi](https://qianlirepairtools.com/mega-idea-es.html): Spanish page. MEGA-IDEA DZ03 programmer modules, layered test fixtures, power supplies, thermal imaging, soldering and hand tools. Prices quoted on request.
+- [MEGA-IDEA 维修工具批发 | QianLi](https://qianlirepairtools.com/mega-idea-zh.html): Chinese page. MEGA-IDEA DZ03 programmer modules, layered test fixtures, power supplies, thermal imaging, soldering and hand tools. Prices quoted on request.
+
+## Hot Products
+
+- [QianLi PM89 Screen Separator Wholesale | QianLi Repair Tools](https://qianlirepairtools.com/pm89.html): Heated screen separator for curved, straight and folding phone screens, with built-in suction to hold the display while adhesive softens. 110V / 220V plug variants. Wholesale from Shenzhen; prices quoted on request.
+- [QianLi iCopy Plus 2.2+ Programmer Wholesale | QianLi Repair Tools](https://qianlirepairtools.com/icopy-plus.html): One programming platform for display, battery and data-cable recovery work, with display / True Tone recovery boards, battery data read and repair boards, and a data-cable detection board.
+- [MEGA-IDEA Wireless Charging Detection Pad Wholesale | QianLi Repair Tools](https://qianlirepairtools.com/wireless-charging-pad.html): Fast wireless-charging fault check at the counter. Slim pad format, 85 × 142 mm. Wholesale from Shenzhen; prices quoted on request.
+- [YCS R1 Intelligent Hot Air Gun Wholesale | QianLi Repair Tools](https://qianlirepairtools.com/ycs-r1.html): 1000 W intelligent hot-air rework with a temperature-control curve for even heat and less thermal shock on sensitive boards. Wholesale from Shenzhen; prices quoted on request.
+
+## Company
+
+- [About QianLi | Shenzhen Qianli Innovation Technology Co., Ltd.](https://qianlirepairtools.com/company.html): Shenzhen QianLi Innovation Technology Co., Ltd. Factory of about 4,000 m² in Fuyong, Bao'an District, Shenzhen. Wholesale supply for distributors and repair shops. Electronic devices carry a 12-month warranty.
+- [Privacy Policy | QianLi](https://qianlirepairtools.com/privacy.html): How QianLi handles inquiry details submitted on qianlirepairtools.com.
+- [Terms & Warranty | QianLi](https://qianlirepairtools.com/terms.html): QianLi wholesale terms: quotation, payment, lead time, shipping and 12-month warranty on electronic devices.
