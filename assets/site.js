@@ -660,3 +660,12 @@
     } catch (err) {}
   }, true);
 })();
+
+// Power Supply category nav entry (fix power-supply.html 404 orphan)
+(function(){try{
+  if(document.querySelector('a[href="power-supply.html"]'))return;
+  var dd=document.querySelector('.nav .dd'); 
+  if(dd){var a=document.createElement('a');a.className='dd-item';a.href='power-supply.html';a.innerHTML='<div><b><span class="t-en">Power Supply</span><span class="t-ar">مصدر الطاقة</span><span class="t-es">Alimentación</span><span class="t-zh">电源诊断</span></b><span><span class="t-en">DC diagnosis & charging</span><span class="t-zh">直流诊断与充电检测</span></span></div>';var cta=dd.querySelector('.dd-cta');cta?dd.insertBefore(a,cta):dd.appendChild(a);}
+  var dr=document.getElementById('drawer');
+  if(dr){var d=document.createElement('a');d.className='sub';d.href='power-supply.html';d.innerHTML='<span class="t-en">Power Supply</span><span class="t-ar">مصدر الطاقة</span><span class="t-es">Alimentación</span><span class="t-zh">电源诊断</span>';dr.appendChild(d);}
+}catch(e){}})();
