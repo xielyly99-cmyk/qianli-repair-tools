@@ -70,7 +70,7 @@ function attempt(n){
   var timer=ctrl?setTimeout(function(){ctrl.abort();},12000):null;
   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(obj),signal:ctrl?ctrl.signal:undefined})
   .then(function(r){if(timer)clearTimeout(timer);if(!r.ok)throw new Error(r.status);return r.json();})
-  .then(function(d){if(d&&(d.success===true||d.success==='true')){st.textContent='谢谢！您的询盘已发送，我们将在 24 小时内回复。';(typeof f!=='undefined'&&f.reset)&&f.reset();}else if(n<1){attempt(n+1);}else{fallback();}})
+  .then(function(d){if(d&&(d.success===true||d.success==='true')){if(typeof gtag==='function')gtag('event','generate_lead',{contact_channel:'website_form',placement:location.pathname});st.textContent='谢谢！您的询盘已发送，我们将在 24 小时内回复。';(typeof f!=='undefined'&&f.reset)&&f.reset();}else if(n<1){attempt(n+1);}else{fallback();}})
   .catch(function(){if(timer)clearTimeout(timer);if(n<1){setTimeout(function(){attempt(n+1);},1500);}else{fallback();}})
   .finally(function(){if(n>=1)btn.disabled=false;});
 }
