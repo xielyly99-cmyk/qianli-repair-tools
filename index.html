@@ -336,7 +336,7 @@
      <li dir="ltr">BRC-C1</li>
     </ul>
     <div class="mega-cta">
-     <a class="mega-btn mega-btn-red" href="mega-idea.html"><span class="t-en">View MEGA-IDEA series</span><span class="t-es">Ver la serie MEGA-IDEA</span><span class="t-zh">查看 MEGA-IDEA 系列</span><span class="t-ar">عرض سلسلة MEGA-IDEA</span></a>
+     <a class="mega-btn mega-btn-red" href="mega-idea.html"><span class="t-en">View MEGA-IDEA series</span><span class="t-es">Ver la serie MEGA-IDEA</span><span class="t-zh">查看 MEGA-IDEA 系列</span><span class="t-ar">عرض سلسلة MEGA-IDEA</span></a> <a class="mega-btn" href="mega-idea-es.html" hreflang="es">MEGA-IDEA en español</a> <a class="mega-btn" href="mega-idea-zh.html" hreflang="zh">MEGA-IDEA 中文专栏</a>
      <a class="mega-btn mega-btn-line" href="mega-idea.html#inquiry"><span class="t-en">Request price list</span><span class="t-es">Solicitar lista de precios</span><span class="t-zh">索取价格表</span><span class="t-ar">اطلب قائمة الأسعار</span></a>
     </div>
    </div>
@@ -1639,7 +1639,7 @@ function attempt(n){
   var timer=ctrl?setTimeout(function(){ctrl.abort();},12000):null;
   fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(obj),signal:ctrl?ctrl.signal:undefined})
   .then(function(r){if(timer)clearTimeout(timer);if(!r.ok)throw new Error(r.status);return r.json();})
-  .then(function(d){if(d&&(d.success===true||d.success==='true')){st.textContent='Thank you! Your inquiry has been sent. We reply within 24 hours.';(typeof f!=='undefined'&&f.reset)&&f.reset();}else if(n<1){attempt(n+1);}else{fallback();}})
+  .then(function(d){if(d&&(d.success===true||d.success==='true')){if(typeof gtag==='function')gtag('event','generate_lead',{contact_channel:'website_form',placement:location.pathname});st.textContent='Thank you! Your inquiry has been sent. We reply within 24 hours.';(typeof f!=='undefined'&&f.reset)&&f.reset();}else if(n<1){attempt(n+1);}else{fallback();}})
   .catch(function(){if(timer)clearTimeout(timer);if(n<1){setTimeout(function(){attempt(n+1);},1500);}else{fallback();}})
   .finally(function(){if(n>=1)btn.disabled=false;});
 }
@@ -1662,7 +1662,8 @@ attempt(0);
       </div>
       <div>
         <h5><span class="t-en">Products</span><span class="t-es">Productos</span><span class="t-zh">产品</span><span class="t-ar">المنتجات</span></h5>
-        <ul><li><a href="index.html#optical-camera"><span class="t-en">Optical Camera</span><span class="t-es">Cámara óptica</span><span class="t-zh">光学相机</span><span class="t-ar">كاميرا بصرية</span></a></li>
+        <ul><li><a href="ycs-r1.html"><span class="t-en">YCS R1 Hot Air Gun</span><span class="t-es">Pistola de aire caliente YCS R1</span><span class="t-zh">YCS R1 热风枪</span><span class="t-ar">مسدس الهواء الساخن YCS R1</span></a></li>
+<li><a href="index.html#optical-camera"><span class="t-en">Optical Camera</span><span class="t-es">Cámara óptica</span><span class="t-zh">光学相机</span><span class="t-ar">كاميرا بصرية</span></a></li>
 <li><a href="index.html#thermal-imaging"><span class="t-en">Thermal Imaging</span><span class="t-es">Imagen térmica</span><span class="t-zh">热成像</span><span class="t-ar">التصوير الحراري</span></a></li>
 <li><a href="index.html#reballing"><span class="t-en">Board Layering &amp; Reballing</span><span class="t-es">Separación de placas &amp; reballing</span><span class="t-zh">主板分层与植锡</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></a></li>
 <li><a href="index.html#diagnostic"><span class="t-en">Diagnostic Tools</span><span class="t-es">Herramientas de diagnóstico</span><span class="t-zh">诊断工具</span><span class="t-ar">أدوات التشخيص</span></a></li>
