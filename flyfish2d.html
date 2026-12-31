@@ -345,11 +345,17 @@ var cats=fd.getAll('categories').join(', ');fd.delete('categories');fd.append('c
 fd.append('_subject','QianLi website inquiry: '+(fd.get('models')||cats||'wholesale quote'));
 fd.append('source_page',location.href);
 btn.disabled=true;st.textContent='Sending…';
-fetch('https://formsubmit.co/ajax/sales@qianlirepairtools.com',{method:'POST',headers:{'Accept':'application/json'},body:fd})
-.then(function(r){return r.json();})
-.then(function(d){st.textContent='Thank you! Your inquiry has been sent. We reply within 24 hours.';f.reset();})
-.catch(function(){st.innerHTML='Sending failed. Please WhatsApp us: <a href="https://wa.me/85252459362">+852 5245 9362</a>';})
-.finally(function(){btn.disabled=false;});
+var obj={};fd.forEach(function(v,k){obj[k]=v;});obj.access_key='266d7c1c-a62c-4b79-b8ad-08879a88b5ad';obj.subject=obj._subject||'QianLi website inquiry';obj.from_name='QianLi website';if(obj.contact&&/@/.test(obj.contact))obj.email=obj.contact;delete obj._captcha;delete obj._honey;
+var lines=Object.keys(obj).filter(function(k){return k[0]!=='_'&&obj[k]&&['access_key','subject','from_name'].indexOf(k)<0;}).map(function(k){return k+': '+obj[k];});
+var summary='Hi Lyly, I would like a wholesale quote.\n'+lines.join('\n');
+function fallback(){var mail='mailto:sales@qianlirepairtools.com?subject='+encodeURIComponent(obj._subject||'QianLi website inquiry')+'&body='+encodeURIComponent(summary);var wa='https://wa.me/85252459362?text='+encodeURIComponent(summary);st.innerHTML='Direct sending is temporarily unavailable — your details are ready, tap to send: <a href="'+mail+'">Email sales@qianlirepairtools.com</a> or <a href="'+wa+'" target="_blank" rel="noopener">WhatsApp +852 5245 9362</a>. We reply within 24 hours.';}
+function attempt(n){var ctrl=('AbortController' in window)?new AbortController():null;var timer=ctrl?setTimeout(function(){ctrl.abort();},12000):null;
+fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(obj),signal:ctrl?ctrl.signal:undefined})
+.then(function(r){if(timer)clearTimeout(timer);if(!r.ok)throw new Error(r.status);return r.json();})
+.then(function(d){if(d&&(d.success===true||d.success==='true')){if(typeof gtag==='function')gtag('event','generate_lead',{contact_channel:'website_form',placement:location.pathname});st.textContent='Thank you! Your inquiry has been sent. We reply within 24 hours.';f.reset();}else if(n<1){attempt(n+1);}else{fallback();}})
+.catch(function(){if(timer)clearTimeout(timer);if(n<1){setTimeout(function(){attempt(n+1);},1500);}else{fallback();}})
+.finally(function(){if(n>=1)btn.disabled=false;});}
+attempt(0);
 });
 })();
 </script>
