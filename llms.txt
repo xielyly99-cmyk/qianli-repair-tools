@@ -161,6 +161,9 @@ QianLi supplies mobile phone repair tools factory-direct from Shenzhen for distr
 
 ## Blog
 
+- [Thermal Camera Diagnosis: Finding a Motherboard Short Circuit Step by Step](https://qianlirepairtools.com/blog-thermal-camera-short-circuit-diagnosis.html): Step-by-step thermal camera short-circuit diagnosis for phone motherboards with the QianLi Fire Eye Ultra: 256×192 thermal resolution, −20°C to 120°C range, current-limited power-up and electrical confirmation.
+- [Trinocular Microscope Magnification vs Working Distance: How to Choose](https://qianlirepairtools.com/blog-trinocular-microscope-magnification-working-distance.html): How to choose trinocular microscope magnification and working distance for phone repair: QianLi Gorilla 6558 6.5X–58X zoom, 0.7X lens about 13 cm for soldering, 0.5X about 18 cm for hot air, CTV camera adapters.
+
 - [Blog | QianLi Phone Repair Tools](https://qianlirepairtools.com/blog.html): Product introductions, buying guides and factory updates from QianLi, a Shenzhen factory-direct wholesale supplier of phone repair tools.
 - [Gorilla 6558 Guide: Microscope Specs & 4 Kits | QianLi](https://qianlirepairtools.com/blog-gorilla-6558.html): Buying guide for the Gorilla 6558: 6.5X–58X microscope specs, four kits, and optional thermal or UV modules for phone repair benches.
 - [دليل Gorilla 6558: مواصفات المجهر والأطقم الأربعة | QianLi](https://qianlirepairtools.com/blog-gorilla-6558-ar.html): Arabic page. Buying guide for Gorilla 6558: 6.5X–58X microscope specs, the four kits, and optional thermal or UV modules.
