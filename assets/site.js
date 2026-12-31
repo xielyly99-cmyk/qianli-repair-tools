@@ -508,3 +508,78 @@
   localize();
   new MutationObserver(localize).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
+
+
+// RFQ optional fields: trade term / expected delivery / configuration.
+// Injected into the website inquiry form so every product page shares one
+// implementation. All three fields are optional; values are submitted with
+// the form (Web3Forms) and included in the email subject via the full
+// product name in the models field.
+(function () {
+  var form = document.getElementById('inquiry-form');
+  if (!form || form.querySelector('[name="trade_term"]')) return;
+  if (!/gorilla\.html$/.test(location.pathname)) return; // pilot: Gorilla first
+  var L = {
+    trade: { en: 'Trade term (optional)', ar: 'شرط التجارة (اختياري)', es: 'Incoterm (opcional)', zh: '贸易条款（选填）' },
+    delivery: { en: 'Expected delivery (optional)', ar: 'موعد التسليم المتوقع (اختياري)', es: 'Entrega esperada (opcional)', zh: '期望交期（选填）' },
+    config: { en: 'Configuration / set needed (optional)', ar: 'التجهيز / الطقم المطلوب (اختياري)', es: 'Configuración / kit necesario (opcional)', zh: '规格 / 配置需求（选填）' },
+    select: { en: 'Select…', ar: 'اختر…', es: 'Seleccionar…', zh: '请选择…' },
+    notSure: { en: 'Not sure yet', ar: 'غير متأكد بعد', es: 'Aún no estoy seguro', zh: '还不确定' },
+    d15: { en: 'Within 15 working days', ar: 'خلال 15 يوم عمل', es: 'En 15 días laborables', zh: '15 个工作日内' },
+    d2025: { en: '20–25 working days', ar: '20–25 يوم عمل', es: '20–25 días laborables', zh: '20–25 个工作日' },
+    d30: { en: '30+ working days', ar: 'أكثر من 30 يوم عمل', es: 'Más de 30 días laborables', zh: '30 个工作日以上' },
+    flexible: { en: 'Flexible', ar: 'مرن', es: 'Flexible', zh: '时间灵活' },
+    configPh: { en: 'e.g. Set 2, with 0.5X CTV', ar: 'مثال: الطقم 2 مع CTV ‏0.5X', es: 'p. ej. Kit 2, con CTV 0.5X', zh: '例如：套装 2，配 0.5X CTV' }
+  };
+  function spans(key) {
+    return ['en', 'ar', 'es', 'zh'].map(function (l) {
+      return '<span class="t-' + l + '">' + L[key][l] + '</span>';
+    }).join('');
+  }
+  function options(list) {
+    return list.map(function (o) {
+      return '<option value="' + o[0] + '" data-i18n="' + o[1] + '"></option>';
+    }).join('');
+  }
+  var wrap = document.createElement('div');
+  wrap.innerHTML =
+    '<div class="row">' +
+    '<label>' + spans('trade') + '<select name="trade_term">' +
+    options([['', 'select'], ['EXW', ''], ['FOB Shenzhen', ''], ['CIF', ''], ['DDP', ''], ['Not sure yet', 'notSure']]) +
+    '</select></label>' +
+    '<label>' + spans('delivery') + '<select name="expected_delivery">' +
+    options([['', 'select'], ['Within 15 working days', 'd15'], ['20-25 working days', 'd2025'], ['30+ working days', 'd30'], ['Flexible', 'flexible']]) +
+    '</select></label></div>' +
+    '<label>' + spans('config') + '<input name="configuration" maxlength="180"></label>';
+  var fieldset = form.querySelector('fieldset');
+  var message = form.querySelector('textarea[name="message"]');
+  var anchor = fieldset || (message && message.closest('label'));
+  while (wrap.firstChild) {
+    if (anchor) form.insertBefore(wrap.firstChild, anchor);
+    else form.appendChild(wrap.firstChild);
+  }
+  var configInput = form.querySelector('[name="configuration"]');
+  function localize() {
+    var lang = document.documentElement.lang || 'en';
+    if (!L.select[lang]) lang = 'en';
+    form.querySelectorAll('option[data-i18n]').forEach(function (o) {
+      var key = o.getAttribute('data-i18n');
+      o.textContent = key && L[key] ? L[key][lang] : o.value;
+    });
+    if (configInput) configInput.placeholder = L.configPh[lang];
+  }
+  localize();
+  new MutationObserver(localize).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  // Carry the full product name into the submission (subject + body).
+  var h1 = document.querySelector('h1 .t-en') || document.querySelector('h1');
+  var fullName = h1 ? h1.textContent.replace(/\s+/g, ' ').trim() : '';
+  var models = form.querySelector('#inq-models, [name="models"]');
+  if (fullName && models && models.value && fullName.toLowerCase().indexOf(models.value.trim().toLowerCase()) !== -1) {
+    models.value = fullName;
+    var hidden = document.createElement('input');
+    hidden.type = 'hidden';
+    hidden.name = 'product_full_name';
+    hidden.value = fullName;
+    form.appendChild(hidden);
+  }
+})();
