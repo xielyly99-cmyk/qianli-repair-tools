@@ -754,3 +754,17 @@ html[lang="zh"] :has(> .t-zh) > .t-en{display:none !important}
 html[lang="es"] .lang button[data-set-lang="es"],html[lang="zh"] .lang button[data-set-lang="zh"]{background:var(--teal);color:#fff}
 html[lang="es"] .f-lang button[data-set-lang="es"],html[lang="zh"] .f-lang button[data-set-lang="zh"]{color:#fff;font-weight:800}
 html[lang="zh"] body{font-family:"Plus Jakarta Sans","PingFang SC","Microsoft YaHei",Inter,system-ui,sans-serif}
+
+
+/* 2027-01-01 narrow-screen recheck (393px): homepage, catalog, form */
+@media(max-width:740px){
+  .inq-l{padding:28px 20px}
+  .inq-l h2{font-size:26px}
+  .inq-r{padding:24px 18px 28px}
+  .inq-r #inquiry-form input,.inq-r #inquiry-form select,.inq-r #inquiry-form textarea{font-size:16px}
+  .ql-bench .ql-bench-card{min-width:0}
+  .hero.ql-home .trust-strip{margin:8px 0 2px}
+  .hero.ql-home .trust-strip li{padding:4px 2px}
+  .hero.ql-home .showcase .instrument{height:clamp(190px,52vw,220px)!important}
+  .hero.ql-home .showcase .feature-label{padding:10px 14px;padding-inline-end:96px}
+}

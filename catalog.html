@@ -16,6 +16,16 @@ main{overflow:auto;display:flex;justify-content:center;align-items:center;paddin
 #page{max-width:96vw;max-height:calc(100vh - 150px);width:auto;height:auto;object-fit:contain;border-radius:6px;box-shadow:0 12px 40px rgba(0,0,0,.5);background:#fff}
 footer{text-align:center;padding:0 16px 28px;color:#cfe3df}
 footer a{color:#7fe3d2}
+@media(max-width:520px){
+header{padding:10px 12px;gap:8px}
+header>a{font-size:15px}
+.bar{flex-wrap:nowrap;gap:6px;width:100%}
+.bar button{padding:8px 10px;font-size:14px;white-space:nowrap}
+.bar input{width:52px;padding:8px 4px;font-size:16px}
+main{padding:4px 8px}
+#page{max-width:98vw;max-height:calc(100dvh - 132px)}
+footer{padding:0 12px 18px;font-size:14px}
+}
 </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-0T9XEFSZ1D"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0T9XEFSZ1D');</script></head><body>
 <header><a href="index.html">QianLi Product Catalog</a>
 <div class="bar"><button id="prev">← Prev</button><span><input id="num" type="number" min="1" max="210" value="1"> / 210</span><button id="next">Next →</button><button id="zoom">＋ Zoom</button></div></header>
@@ -40,7 +50,7 @@ document.getElementById('next').onclick=function(){show(i+1)};
 num.onchange=function(){show(parseInt(num.value,10)-1)};
 document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')show(i+1);if(e.key==='ArrowLeft')show(i-1);});
 var m=location.hash.match(/page\/(\d+)/);show(m?parseInt(m[1],10)-1:0);
-var z=1;document.getElementById('zoom').onclick=function(){z=z>=2.5?1:z+0.5;img.style.maxWidth=(96*z)+'vw';img.style.maxHeight='none';this.textContent=z>1?'－ '+z+'×':'＋ Zoom';};
+var z=1;document.getElementById('zoom').onclick=function(){z=z>=2.5?1:z+0.5;img.style.maxWidth=(96*z)+'vw';img.style.maxHeight=z>1?'none':'';var m=document.querySelector('main');m.style.justifyContent=z>1?'flex-start':'center';m.style.alignItems=z>1?'flex-start':'center';this.textContent=z>1?'－ '+z+'×':'＋ Zoom';};
 img.onclick=function(){document.getElementById('zoom').click()};
 img.onerror=function(){img.alt='Page failed to load, tap Next';};
 </script></body></html>
