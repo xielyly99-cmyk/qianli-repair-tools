@@ -161,6 +161,8 @@ QianLi supplies mobile phone repair tools factory-direct from Shenzhen for distr
 
 ## Blog
 
+- [Face ID Dot Projector Calibration Workflow: Alignment Checks Before and After the Jig](https://qianlirepairtools.com/blog-face-id-dot-projector-calibration-workflow.html): Face ID dot projector calibration workflow: QianLi jig cover marks for X/XS/XS Max vs XR, reading the cover gap, and when to switch to activation or testing.
+- [Is 256×192 Enough for PCB Repair? Thermal Camera Resolution Compared](https://qianlirepairtools.com/blog-thermal-camera-resolution-256x192.html): Is 256x192 enough for PCB repair? Compare Fire Eye Ultra with Super Cam X 260x200 and X384 288x384: field of view, magnification and bench vs handheld format.
 - [Thermal Camera Diagnosis: Finding a Motherboard Short Circuit Step by Step](https://qianlirepairtools.com/blog-thermal-camera-short-circuit-diagnosis.html): Step-by-step thermal camera short-circuit diagnosis for phone motherboards with the QianLi Fire Eye Ultra: 256×192 thermal resolution, −20°C to 120°C range, current-limited power-up and electrical confirmation.
 - [Trinocular Microscope Magnification vs Working Distance: How to Choose](https://qianlirepairtools.com/blog-trinocular-microscope-magnification-working-distance.html): How to choose trinocular microscope magnification and working distance for phone repair: QianLi Gorilla 6558 6.5X–58X zoom, 0.7X lens about 13 cm for soldering, 0.5X about 18 cm for hot air, CTV camera adapters.
 

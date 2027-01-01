@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<script>try{var l=localStorage.getItem('qianli-lang')||'en';document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/blog.css">
+
+<title>Face ID Dot Projector Calibration Workflow: Alignment Checks Before and After the Jig | QianLi Blog</title>
+<meta name="description" content="Face ID dot projector calibration workflow: QianLi jig cover marks for X/XS/XS Max vs XR, reading the cover gap, and when to switch to activation or testing." />
+<meta name="keywords" content="dot projector calibration Face ID repair, Face ID alignment jig, QianLi calibrator, dot projector flex alignment" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://qianlirepairtools.com/blog-face-id-dot-projector-calibration-workflow.html" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Face ID Dot Projector Calibration Workflow: Alignment Checks Before and After the Jig | QianLi Blog" />
+<meta property="og:description" content="Face ID dot projector calibration workflow: QianLi jig cover marks for X/XS/XS Max vs XR, reading the cover gap, and when to switch to activation or testing." />
+<meta property="og:url" content="https://qianlirepairtools.com/blog-face-id-dot-projector-calibration-workflow.html" />
+<meta property="og:image" content="https://qianlirepairtools.com/images/calibrator/banner.jpg" />
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-0T9XEFSZ1D"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-0T9XEFSZ1D');</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Face ID Dot Projector Calibration Workflow: Alignment Checks Before and After the Jig",
+  "description": "Face ID dot projector calibration workflow: QianLi jig cover marks for X/XS/XS Max vs XR, reading the cover gap, and when to switch to activation or testing.",
+  "url": "https://qianlirepairtools.com/blog-face-id-dot-projector-calibration-workflow.html",
+  "mainEntityOfPage": "https://qianlirepairtools.com/blog-face-id-dot-projector-calibration-workflow.html",
+  "image": "https://qianlirepairtools.com/images/calibrator/banner.jpg",
+  "inLanguage": [
+    "en",
+    "ar"
+  ],
+  "datePublished": "2027-01-01T08:00:00+00:00",
+  "dateModified": "2027-01-01T08:00:00+00:00",
+  "publisher": {
+    "@type": "Organization",
+    "name": "QianLi (Shenzhen QianLi Innovation Technology)",
+    "@id": "https://qianlirepairtools.com/#organization"
+  }
+}
+</script>
+
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M3 6h18v12H3z"/><path fill="none" stroke="currentColor" stroke-width="1.8" d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M3 21V10l6 3.5V10l6 3.5V6l6 3v12H3Z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="M7 17h2m3 0h2m3 0h2"/></symbol>
+  <symbol id="i-cert" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="m8.5 13.5-1.5 7 5-2.5 5 2.5-1.5-7"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path fill="none" stroke="currentColor" stroke-width="1.7" d="m4 7.5 8 4.5 8-4.5M12 12v9"/></symbol>
+  <symbol id="i-support" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M4 13a8 8 0 0 1 16 0v5a2 2 0 0 1-2 2h-3v-6h5M4 13v3a2 2 0 0 0 2 2h3v-6H4"/></symbol>
+  <symbol id="i-scope" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m16 16 4.5 4.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
+<div class="topbar">
+  <div class="wrap">
+    <div class="l"><span><i class="dot"></i><span class="t-en">Factory-Direct Wholesale · Shenzhen, China</span><span class="t-ar">جملة مباشرة من المصنع · شنزن، الصين</span></span><span><span class="t-en">Serving distributors in the Middle East &amp; worldwide</span><span class="t-ar">نخدم الموزعين في الشرق الأوسط والعالم</span></span></div>
+    <div class="r">
+      <a href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="14" height="14" aria-hidden="true"><use href="#i-wa"/></svg><span class="t-en">WhatsApp <bdi dir="ltr">+852 5245 9362</bdi></span><span class="t-ar">واتساب <bdi dir="ltr">+852 5245 9362</bdi></span></a>
+      <a href="mailto:sales@qianlirepairtools.com"><svg width="14" height="14" aria-hidden="true"><use href="#i-mail"/></svg>sales@qianlirepairtools.com</a>
+    </div>
+  </div>
+</div>
+<header class="header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.png" alt="QianLi" width="58" height="58">
+      <span class="bt"><b>QianLi</b><span><span class="t-en">Phone Repair Tools</span><span class="t-ar">أدوات إصلاح الهواتف</span></span></span>
+    </a>
+    
+    <nav class="nav">
+      <div class="nav-dd">
+        <a href="index.html#products"><span class="t-en">Products</span><span class="t-ar">المنتجات</span> <svg width="14" height="14" aria-hidden="true"><use href="#i-chev"/></svg></a>
+        
+  <div class="dd">
+    <a class="dd-item hl" href="index.html#optical-camera"><div class="dd-thumb"><img src="assets/gorilla_head.jpg" alt="" class="blend"></div><div><b><span class="t-en">Optical Camera</span><span class="t-ar">كاميرا بصرية</span></b><span><span class="t-en">3 models</span><span class="t-ar">3 طرازات</span></span></div></a><a class="dd-item" href="index.html#thermal-imaging"><div class="dd-thumb"><img src="assets/cat_thermal.jpg" alt="" class="blend"></div><div><b><span class="t-en">Thermal Imaging</span><span class="t-ar">التصوير الحراري</span></b><span><span class="t-en">9 models</span><span class="t-ar">9 طرازات</span></span></div></a><a class="dd-item" href="index.html#reballing"><div class="dd-thumb"><img src="assets/cat_reball.jpg" alt="" class="blend"></div><div><b><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></b><span><span class="t-en">12 models</span><span class="t-ar">12 طرازات</span></span></div></a><a class="dd-item" href="index.html#diagnostic"><div class="dd-thumb"><img src="assets/cat_diag.jpg" alt="" class="blend"></div><div><b><span class="t-en">Diagnostic Tools</span><span class="t-ar">أدوات التشخيص</span></b><span><span class="t-en">4 models</span><span class="t-ar">4 طرازات</span></span></div></a><a class="dd-item" href="index.html#test-programming"><div class="dd-thumb"><img src="assets/cat_test.jpg" alt="" class="blend"></div><div><b><span class="t-en">Test &amp; Programming</span><span class="t-ar">الفحص والبرمجة</span></b><span><span class="t-en">9 models</span><span class="t-ar">9 طرازات</span></span></div></a><a class="dd-item" href="index.html#disassembly"><div class="dd-thumb"><img src="assets/cat_disasm.jpg" alt="" class="blend"></div><div><b><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></b><span><span class="t-en">30 models</span><span class="t-ar">30 طرازات</span></span></div></a><a class="dd-item" href="index.html#rework-tools"><div class="dd-thumb"><img src="assets/cat_rework.jpg" alt="" class="blend"></div><div><b><span class="t-en">Rework Tools &amp; Consumables</span><span class="t-ar">أدوات إعادة العمل والمستهلكات</span></b><span><span class="t-en">16 models</span><span class="t-ar">16 طرازات</span></span></div></a>
+    <a class="dd-item" href="index.html#laser-equipment"><div class="dd-thumb"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/fast/laser.webp" alt="" class="blend"></div><div><b><span class="t-en">Laser Equipment</span><span class="t-ar">معدات الليزر</span></b><span><span class="t-en">2 models</span><span class="t-ar">2 طرازات</span></span></div></a><a class="dd-item" href="index.html#workshop"><div class="dd-thumb"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/fast/workshop.webp" alt="" class="blend"></div><div><b><span class="t-en">Workshop</span><span class="t-ar">الورشة</span></b><span><span class="t-en">8 models</span><span class="t-ar">8 طرازات</span></span></div></a><a class="dd-item" href="index.html#display-repair"><div class="dd-thumb"><img fetchpriority="low" decoding="async" loading="lazy" src="assets/fast/display.webp" alt="" class="blend"></div><div><b><span class="t-en">Display Repair</span><span class="t-ar">إصلاح الشاشات</span></b><span><span class="t-en">2 models</span><span class="t-ar">2 طرازات</span></span></div></a><div class="dd-cta">
+      <div><small><span class="t-en">Wholesale</span><span class="t-ar">الجملة</span></small>
+        <h4><span class="t-en">Need pricing for several models?</span><span class="t-ar">تحتاج أسعاراً لعدة طرازات؟</span></h4>
+        <p><span class="t-en">Send your model list and target quantity. Our factory sales team replies with a quotation.</span><span class="t-ar">أرسل قائمة الطرازات والكمية. فريق مبيعات المصنع يرد بعرض السعر.</span></p>
+      </div>
+      <a class="btn btn-white" href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span> <svg width="14" height="14" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+      </div>
+      <a href="index.html#about"><span class="t-en">About / Factory</span><span class="t-ar">عن المصنع</span></a>
+      <a href="index.html#certificates"><span class="t-en">Certificates</span><span class="t-ar">الشهادات</span></a>
+      <a href="index.html#faq"><span class="t-en">FAQ</span><span class="t-ar">الأسئلة الشائعة</span></a>
+      <a class="blog-link active" href="blog.html"><span class="t-en">Blog</span><span class="t-ar">المدونة</span></a>
+      <a href="index.html#quote"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a>
+    </nav>
+    <div class="hdr-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-set-lang="en">EN</button>
+        <button type="button" data-set-lang="ar">العربية</button>
+      </div>
+      <a class="btn btn-teal" href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span></a>
+      <a class="btn btn-wa" href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span><span class="t-en">WhatsApp</span><span class="t-ar">واتساب</span></span></a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer">
+  <a href="index.html#products"><span class="t-en">Products</span><span class="t-ar">المنتجات</span></a>
+  <a class="sub" href="index.html#optical-camera" data-filter="optical-camera" data-jump="#optical-camera"><span class="t-en">Optical Camera</span><span class="t-ar">كاميرا بصرية</span></a><a class="sub" href="index.html#thermal-imaging" data-filter="thermal-imaging" data-jump="#thermal-imaging"><span class="t-en">Thermal Imaging</span><span class="t-ar">التصوير الحراري</span></a><a class="sub" href="index.html#reballing" data-filter="reballing" data-jump="#reballing"><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></a><a class="sub" href="index.html#diagnostic" data-filter="diagnostic" data-jump="#diagnostic"><span class="t-en">Diagnostic Tools</span><span class="t-ar">أدوات التشخيص</span></a><a class="sub" href="index.html#test-programming" data-filter="test-programming" data-jump="#test-programming"><span class="t-en">Test &amp; Programming</span><span class="t-ar">الفحص والبرمجة</span></a><a class="sub" href="index.html#disassembly" data-filter="disassembly" data-jump="#disassembly"><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></a><a class="sub" href="index.html#rework-tools" data-filter="rework-tools" data-jump="#rework-tools"><span class="t-en">Rework Tools &amp; Consumables</span><span class="t-ar">أدوات إعادة العمل والمستهلكات</span></a><a class="sub" href="index.html#laser-equipment" data-filter="laser-equipment" data-jump="#laser-equipment"><span class="t-en">Laser Equipment</span><span class="t-ar">معدات الليزر</span></a><a class="sub" href="index.html#workshop" data-filter="workshop" data-jump="#workshop"><span class="t-en">Workshop</span><span class="t-ar">الورشة</span></a><a class="sub" href="index.html#display-repair" data-filter="display-repair" data-jump="#display-repair"><span class="t-en">Display Repair</span><span class="t-ar">إصلاح الشاشات</span></a>
+  <a href="index.html#about"><span class="t-en">About / Factory</span><span class="t-ar">عن المصنع</span></a>
+  <a href="index.html#certificates"><span class="t-en">Certificates</span><span class="t-ar">الشهادات</span></a>
+  <a href="index.html#faq"><span class="t-en">FAQ</span><span class="t-ar">الأسئلة الشائعة</span></a>
+      <a class="blog-link active" href="blog.html"><span class="t-en">Blog</span><span class="t-ar">المدونة</span></a>
+  <a href="index.html#quote"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a>
+  <a href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span></a>
+  <div class="drawer-lang">
+    <button type="button" data-set-lang="en">English</button>
+    <button type="button" data-set-lang="ar">العربية</button>
+  </div>
+</div>
+<main>
+<section class="art-top">
+  <div class="wrap">
+    <nav class="crumb" aria-label="Breadcrumb">
+      <a href="index.html"><span class="t-en">Home</span><span class="t-ar">الرئيسية</span></a><svg width="14" height="14" class="crumb-chev" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <a href="blog.html"><span class="t-en">Blog</span><span class="t-ar">المدونة</span></a><svg width="14" height="14" class="crumb-chev" aria-hidden="true"><use href="#i-arrow"/></svg>
+      <b><span class="t-en">Repair Tutorial</span><span class="t-ar">درس إصلاح</span></b>
+    </nav>
+    <div class="art-head">
+      <div class="art-kicker">
+        <span class="cat"><i></i><span class="t-en">Repair Tutorial</span><span class="t-ar">درس إصلاح</span></span>
+        <span>·</span>
+        <span><span class="t-en">January 2027</span><span class="t-ar">يناير 2027</span></span>
+      </div>
+      <h1><span class="t-en">Face ID Dot Projector Calibration Workflow: Alignment Checks Before and After the Jig</span><span class="t-ar">سير عمل معايرة جهاز إسقاط نقاط Face ID: فحوصات المحاذاة قبل القالب وبعده</span></h1>
+      <p class="art-dek"><span class="t-en">The cover gap is the gauge: match the cover mark, seat every part, nudge the flex until no gap — and know when the fault is not alignment at all.</span><span class="t-ar">فجوة الغطاء هي المقياس: طابق علامة الغطاء، وثبّت كل جزء، وحرّك الكابل حتى تختفي الفجوة — واعرف متى لا يكون العطل محاذاة أصلاً.</span></p>
+      <div class="art-by"><img src="assets/logo.png" alt="QianLi"><span><span class="t-en">QianLi Factory Sales · Shenzhen, China</span><span class="t-ar">مبيعات مصنع QianLi · شنزن، الصين</span></span></div>
+    </div>
+    <div class="art-cover photo product-shot">
+      <figure>
+        <img src="images/calibrator/banner.jpg" alt="QianLi Dot Projector Precision Calibrator alignment jig" data-alt-en="QianLi Dot Projector Precision Calibrator alignment jig" data-alt-ar="قالب QianLi لمعايرة جهاز إسقاط النقاط">
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="art-body-sec">
+  <div class="wrap">
+    <div class="art-layout">
+      <article class="prose">
+<p><span class="t-en">Short answer: the <a href="calibrator.html">QianLi Dot Projector Precision Calibrator</a> is an alignment jig, not an activator and not a tester. It seats the Face ID module and aligns the dot projector and optical prism so the flex lands where the fixed positioning pins expect it. If the fault is a shifted flex or a module that will not sit square, the jig is the right step. If the fault is electrical, alignment alone will not clear it — and forcing the cover only adds damage. This workflow covers the checks before, during and after alignment; the basic seating sequence is in our earlier <a href="blog-dot-projector-calibrator.html">calibrator how-to</a>.</span><span class="t-ar">الإجابة المختصرة: <a href="calibrator.html">قالب QianLi لمعايرة جهاز إسقاط النقاط</a> قالب محاذاة، وليس منشّطاً ولا فاحصاً. إنه يثبّت وحدة Face ID ويحاذي جهاز الإسقاط والمنشور البصري حتى يقع الكابل حيث تتوقعه دبابيس التموضع الثابتة. إذا كان العطل كابلاً منزاحاً أو وحدة لا تجلس باستقامة، فالقالب هو الخطوة الصحيحة. أما إذا كان العطل كهربائياً، فلن تزيله المحاذاة وحدها — وإجبار الغطاء لا يضيف إلا ضرراً. يغطي سير العمل هذا الفحوصات قبل المحاذاة وأثناءها وبعدها؛ وتسلسل التثبيت الأساسي موجود في <a href="blog-dot-projector-calibrator.html">دليل استخدام القالب</a> السابق.</span></p><h2 id="branch"><span class="t-en">First decide which Face ID job you actually have</span><span class="t-ar">قرّر أولاً أي عمل Face ID لديك فعلاً</span></h2><p><span class="t-en">Three different tools get mixed up on this bench job, and the product page names the boundary plainly: this jig is not the X-12 chip B, not Apollo One and not 88FID. Use the branch below before you open the jig.</span><span class="t-ar">تختلط ثلاث أدوات مختلفة في عمل المنضدة هذا، وصفحة المنتج تسمّي الحد بوضوح: هذا القالب ليس شريحة X-12 الإصدار B، وليس Apollo One، وليس 88FID. استخدم التفرع أدناه قبل فتح القالب.</span></p><div class="table-wrap"><table><thead><tr><th><span class="t-en">What you observe</span><span class="t-ar">ما تلاحظه</span></th><th><span class="t-en">Likely step</span><span class="t-ar">الخطوة المحتملة</span></th></tr></thead><tbody><tr><td><span class="t-en">Module or flex was disturbed, replaced or will not sit square; covers show a gap</span><span class="t-ar">اضطربت الوحدة أو الكابل أو استُبدلا أو لا يجلسان باستقامة؛ ويظهر الغطاءان فجوة</span></td><td><span class="t-en">Alignment in this jig: seat, close the magnetic cover, nudge the flex until no gap</span><span class="t-ar">المحاذاة في هذا القالب: ثبّت، وأغلق الغطاء المغناطيسي، وحرّك الكابل حتى تختفي الفجوة</span></td></tr><tr><td><span class="t-en">Dot projector needs activation after chip-level work</span><span class="t-ar">يحتاج جهاز الإسقاط إلى تنشيط بعد عمل على مستوى الشريحة</span></td><td><span class="t-en">That is the 88FID activator job, covered in <a href="blog-88fid-dot-projector.html">the 88FID guide</a> — not this jig</span><span class="t-ar">ذلك عمل منشّط 88FID، ويغطيه <a href="blog-88fid-dot-projector.html">دليل 88FID</a> — وليس هذا القالب</span></td></tr><tr><td><span class="t-en">You need logic reads or function tests before deciding</span><span class="t-ar">تحتاج قراءات منطقية أو اختبارات وظائف قبل القرار</span></td><td><span class="t-en">That is a tester job such as Apollo One — test first, then align only if the module is mechanically disturbed</span><span class="t-ar">ذلك عمل فاحص مثل Apollo One — افحص أولاً، ثم حاذِ فقط إذا اضطربت الوحدة ميكانيكياً</span></td></tr></tbody></table></div><h2 id="before"><span class="t-en">Before alignment: cover mark, parts and flex</span><span class="t-ar">قبل المحاذاة: علامة الغطاء والأجزاء والكابل</span></h2><ol><li><span class="t-en"><b>Match the cover to the phone.</b> Covers are marked by phone: one jig is marked for iPhone X, XS and XS Max, and a separate jig is marked for iPhone XR. Read the mark before seating anything — the wrong cover makes every later check meaningless.</span><span class="t-ar"><b>طابق الغطاء مع الهاتف.</b> الأغطية معلّمة حسب الهاتف: قالب واحد معلّم لآيفون X وXS وXS Max، وقالب منفصل معلّم لآيفون XR. اقرأ العلامة قبل تثبيت أي شيء — الغطاء الخاطئ يجعل كل فحص لاحق بلا معنى.</span></li><li><span class="t-en"><b>Account for every named part.</b> The pin layout names fixed positioning pins, the front camera, the infrared camera, the dot projector and the magnet. Seat each part in the place that matches it; a part riding on a pin instead of between pins is the most common reason the cover will not close.</span><span class="t-ar"><b>تأكد من كل جزء مسمّى.</b> تخطيط الدبابيس يسمّي دبابيس التموضع الثابتة والكاميرا الأمامية وكاميرا الأشعة تحت الحمراء وجهاز الإسقاط والمغناطيس. ضع كل جزء في الموضع الذي يطابقه؛ فالجزء الراكب على دبوس بدلاً من بين الدبابيس هو السبب الأشيع لعدم إغلاق الغطاء.</span></li><li><span class="t-en"><b>Inspect the flex before it goes in.</b> A torn, creased or contaminated flex will not align its way back to health. If the flex itself is damaged, stop here — alignment cannot repair a conductor.</span><span class="t-ar"><b>افحص الكابل قبل إدخاله.</b> الكابل الممزق أو المثني أو الملوث لن تعيده المحاذاة إلى السلامة. إذا كان الكابل نفسه تالفاً، توقف هنا — فالمحاذاة لا تصلح موصّلاً.</span></li><li><span class="t-en"><b>Expect the flex to start unaligned.</b> The documented sequence says so explicitly: buckle the Face ID module and seat each part, and at that point the flex is not aligned yet. That is the starting state, not a failure.</span><span class="t-ar"><b>توقّع أن يبدأ الكابل غير محاذٍ.</b> التسلسل الموثّق يقول ذلك صراحة: ثبّت وحدة Face ID وضع كل جزء في مكانه، وعند تلك النقطة الكابل غير محاذٍ بعد. تلك حالة البدء، وليست فشلاً.</span></li></ol><h2 id="gap"><span class="t-en">Read the gap: the cover is the gauge</span><span class="t-ar">اقرأ الفجوة: الغطاء هو المقياس</span></h2><p><span class="t-en">Close the magnetic cover and read what it tells you. The product page gives one rule with no exceptions: a gap between the covers means the flex still needs to move, and you nudge the flex until the covers sit with no gap. Do not press by force — that warning is printed on the cover itself.</span><span class="t-ar">أغلق الغطاء المغناطيسي واقرأ ما يخبرك به. صفحة المنتج تعطي قاعدة واحدة بلا استثناء: الفجوة بين الغطاءين تعني أن الكابل ما زال يحتاج إلى تحريك، وتحرّك الكابل قليلاً حتى يجلس الغطاءان بلا فجوة. لا تضغط بقوة — هذا التحذير مطبوع على الغطاء نفسه.</span></p><div class="table-wrap"><table><thead><tr><th><span class="t-en">Cover behaviour</span><span class="t-ar">سلوك الغطاء</span></th><th><span class="t-en">What to do</span><span class="t-ar">ما الذي تفعله</span></th></tr></thead><tbody><tr><td><span class="t-en">Small, even gap all round</span><span class="t-ar">فجوة صغيرة متساوية حول المحيط</span></td><td><span class="t-en">Nudge the flex in small moves and re-close after each move; stop the moment the covers sit with no gap</span><span class="t-ar">حرّك الكابل بحركات صغيرة وأعد الإغلاق بعد كل حركة؛ وتوقف لحظة يجلس الغطاءان بلا فجوة</span></td></tr><tr><td><span class="t-en">Gap on one side only, cover rocks</span><span class="t-ar">فجوة في جانب واحد فقط، والغطاء يتأرجح</span></td><td><span class="t-en">Open it and re-seat: something is riding high — a part on a pin, or the wrong cover for the phone. Do not level it by pressing the high side</span><span class="t-ar">افتحه وأعد التثبيت: شيء ما مرتفع — جزء على دبوس، أو الغطاء الخاطئ للهاتف. لا تسوِّه بالضغط على الجانب المرتفع</span></td></tr><tr><td><span class="t-en">Cover will not close at all</span><span class="t-ar">الغطاء لا يغلق إطلاقاً</span></td><td><span class="t-en">Stop. Re-check the cover mark against the phone model and that every part is in its named place before trying again</span><span class="t-ar">توقف. أعد التحقق من علامة الغطاء مقابل طراز الهاتف ومن أن كل جزء في مكانه المسمّى قبل المحاولة مجدداً</span></td></tr><tr><td><span class="t-en">No gap, but Face ID still fails in the phone</span><span class="t-ar">لا فجوة، لكن Face ID ما زال يفشل في الهاتف</span></td><td><span class="t-en">Alignment has done its job; the remaining fault is not mechanical seating. Move to the activator/tester branch instead of re-nudging a seated flex</span><span class="t-ar">أدت المحاذاة عملها؛ والعطل المتبقي ليس تثبيتاً ميكانيكياً. انتقل إلى فرع المنشّط/الفاحص بدلاً من إعادة تحريك كابل مثبّت</span></td></tr></tbody></table></div><h2 id="after"><span class="t-en">After alignment: prove it before you close the phone</span><span class="t-ar">بعد المحاذاة: أثبتها قبل إغلاق الهاتف</span></h2><ol><li><span class="t-en"><b>Re-open and inspect the seating.</b> The module should stay buckled and each part should still sit in its named place after the cover comes off. If removing the cover disturbs the flex, the alignment was held by the cover, not by the seating.</span><span class="t-ar"><b>أعد الفتح وافحص التثبيت.</b> يجب أن تبقى الوحدة مثبّتة وكل جزء في مكانه المسمّى بعد نزع الغطاء. إذا أزعج نزع الغطاء الكابل، فقد كانت المحاذاة ممسوكة بالغطاء لا بالتثبيت.</span></li><li><span class="t-en"><b>Test Face ID in the phone before final assembly.</b> Alignment is proven by the phone accepting the module, not by the covers closing. Test while re-opening is still cheap.</span><span class="t-ar"><b>اختبر Face ID في الهاتف قبل التجميع النهائي.</b> تُثبت المحاذاة بقبول الهاتف للوحدة، لا بإغلاق الغطاءين. اختبر بينما إعادة الفتح ما تزال رخيصة.</span></li><li><span class="t-en"><b>If it still fails, change branch, not force.</b> A no-gap seating that still fails points away from alignment — toward activation or electrical testing. Repeating the nudge harder is how prisms and flexes get damaged.</span><span class="t-ar"><b>إذا ما زال يفشل، غيّر الفرع لا القوة.</b> التثبيت بلا فجوة الذي ما زال يفشل يشير بعيداً عن المحاذاة — نحو التنشيط أو الفحص الكهربائي. تكرار التحريك بقوة أكبر هو كيفية تلف المناشير والكابلات.</span></li></ol><h2 id="mistakes"><span class="t-en">Mistakes that turn alignment into damage</span><span class="t-ar">أخطاء تحوّل المحاذاة إلى ضرر</span></h2><ul class="ck-list"><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span><span class="t-en"><b>Pressing by force to close a gap.</b> The gap is information: the flex still needs to move. Force converts that information into a bent flex or a stressed prism.</span><span class="t-ar"><b>الضغط بقوة لإغلاق فجوة.</b> الفجوة معلومة: الكابل ما زال يحتاج إلى تحريك. القوة تحوّل تلك المعلومة إلى كابل مثني أو منشور مضغوط.</span></span></li><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span><span class="t-en"><b>Using the XR jig on an X-series module, or the reverse.</b> Covers are marked by phone for a reason; the two jigs are separate products, not adjustments of one jig.</span><span class="t-ar"><b>استخدام قالب XR على وحدة سلسلة X أو العكس.</b> الأغطية معلّمة حسب الهاتف لسبب؛ فالقالبان منتجان منفصلان، لا تعديلان لقالب واحد.</span></span></li><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span><span class="t-en"><b>Treating the jig as an activator.</b> It has no electronics: high-hardness aluminium alloy, fully CNC machined, 50.00 × 16.00 × 8.15 mm and 19.0 g. Anything that needs power or data needs a different tool.</span><span class="t-ar"><b>معاملة القالب كمنشّط.</b> ليس فيه إلكترونيات: سبيكة ألومنيوم عالية الصلابة، مشغولة بالكامل بـ CNC، بمقاس 50.00 × 16.00 × 8.15 مم ووزن 19.0 غ. أي شيء يحتاج طاقة أو بيانات يحتاج أداة مختلفة.</span></span></li><li><span class="ck"><svg width="12" height="12" aria-hidden="true"><use href="#i-check"/></svg></span><span><span class="t-en"><b>Skipping the in-phone test.</b> Closing the phone on an unproven alignment turns a two-minute re-check into a full re-open.</span><span class="t-ar"><b>تخطي الاختبار داخل الهاتف.</b> إغلاق الهاتف على محاذاة غير مثبتة يحوّل إعادة فحص من دقيقتين إلى إعادة فتح كاملة.</span></span></li></ul><h2 id="faq"><span class="t-en">Face ID calibration questions</span><span class="t-ar">أسئلة معايرة Face ID</span></h2><h3><span class="t-en">Does this jig calibrate Face ID by itself?</span><span class="t-ar">هل يعاير هذا القالب Face ID بنفسه؟</span></h3><p><span class="t-en">No. It aligns the dot projector and optical prism and seats the Face ID module mechanically, with fast fixation, fixed positioning pins and a magnetic cover. Activation and electronic testing are separate tools (88FID and Apollo One are named on the product page as not this jig).</span><span class="t-ar">لا. إنه يحاذي جهاز الإسقاط والمنشور البصري ويثبّت وحدة Face ID ميكانيكياً، بتثبيت سريع ودبابيس تموضع ثابتة وغطاء مغناطيسي. التنشيط والفحص الإلكتروني أداتان منفصلتان (88FID وApollo One مسمّيان في صفحة المنتج على أنهما ليسا هذا القالب).</span></p><h3><span class="t-en">Which phones does it cover?</span><span class="t-ar">أي هواتف يغطي؟</span></h3><p><span class="t-en">The covers are marked by phone: one jig for iPhone X, XS and XS Max, and a separate jig for iPhone XR. Order by the cover mark your bench needs, and confirm the model list with us if you stock both.</span><span class="t-ar">الأغطية معلّمة حسب الهاتف: قالب لآيفون X وXS وXS Max، وقالب منفصل لآيفون XR. اطلب حسب علامة الغطاء التي تحتاجها منضدتك، وأكّد قائمة الطرازات معنا إذا كنت تخزّن كليهما.</span></p><h3><span class="t-en">Why aluminium alloy and CNC machining?</span><span class="t-ar">لماذا سبيكة الألومنيوم وتشغيل CNC؟</span></h3><p><span class="t-en">The product page states high-hardness aluminium alloy, fully CNC machined, and notes that machining limits a 0.01 mm error from oxidation. For a jig whose whole job is repeatable seating, that dimensional stability is the point.</span><span class="t-ar">صفحة المنتج تذكر سبيكة ألومنيوم عالية الصلابة، مشغولة بالكامل بـ CNC، وتشير إلى أن التشغيل يحدّ من خطأ 0.01 مم بسبب الأكسدة. لقالب عمله كله التثبيت القابل للتكرار، هذا الثبات البعدي هو المقصود.</span></p><h2 id="order"><span class="t-en">What to send for a quote</span><span class="t-ar">ما الذي يُرسل لعرض السعر</span></h2><p><span class="t-en">Send which cover mark you need (X/XS/XS Max or XR), your target quantity, and whether the same order should include the activator or tester your bench uses next, so the quotation covers one shipment. Prices are quoted per order, not listed on this page. See the <a href="calibrator.html">QianLi Dot Projector Precision Calibrator</a> product page, or our <a href="distributors.html">wholesale phone repair tools for distributors</a>.</span><span class="t-ar">أرسل علامة الغطاء التي تحتاجها (X/XS/XS Max أو XR) والكمية المستهدفة، وما إذا كان يجب أن يشمل الطلب نفسه المنشّط أو الفاحص الذي تستخدمه منضدتك تالياً، ليغطي عرض السعر شحنة واحدة. الأسعار تُعرض لكل طلب ولا تُدرج في هذه الصفحة. راجع صفحة منتج <a href="calibrator.html">قالب QianLi لمعايرة جهاز إسقاط النقاط</a>، أو <a href="distributors-ar.html">أدوات إصلاح الهواتف بالجملة للموزعين</a>.</span></p>
+      </article>
+      <aside class="art-side">
+        <nav class="toc" aria-label="In this article">
+<h4><span class="t-en">In this article</span><span class="t-ar">في هذا المقال</span></h4>
+<ol><li><a href="#branch"><span class="t-en">Which job is it?</span><span class="t-ar">أي عمل هو؟</span></a></li><li><a href="#before"><span class="t-en">Before alignment</span><span class="t-ar">قبل المحاذاة</span></a></li><li><a href="#gap"><span class="t-en">Read the gap</span><span class="t-ar">اقرأ الفجوة</span></a></li><li><a href="#after"><span class="t-en">After alignment</span><span class="t-ar">بعد المحاذاة</span></a></li><li><a href="#mistakes"><span class="t-en">Mistakes</span><span class="t-ar">أخطاء</span></a></li><li><a href="#faq"><span class="t-en">Questions</span><span class="t-ar">أسئلة</span></a></li><li><a href="#order"><span class="t-en">Quote</span><span class="t-ar">عرض السعر</span></a></li></ol>
+</nav>
+        <div class="side-cta">
+          <h3><span class="t-en">Wholesale quote</span><span class="t-ar">عرض سعر بالجملة</span></h3>
+          <p><span class="t-en">Send your model list and target quantity. Reply within 24 hours.</span><span class="t-ar">أرسل قائمة الطرازات والكمية. رد خلال 24 ساعة.</span></p>
+          <a class="btn btn-white" href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span></a>
+          <a class="btn btn-wa" href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-wa"/></svg><span class="t-en">WhatsApp</span><span class="t-ar">واتساب</span></a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+<section class="related-posts">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow"><i></i><span class="t-en">Blog</span><span class="t-ar">المدونة</span></div><h2><span class="t-en">More Articles</span><span class="t-ar">مقالات أخرى</span></h2></div>
+      <a class="link-arrow" href="blog.html"><span class="t-en">All articles</span><span class="t-ar">كل المقالات</span> <svg width="16" height="16" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="rp-grid"><article class="post" data-cat="tutorial">
+  <a class="post-img" href="blog-dot-projector-calibrator.html"><img src="images/calibrator/banner.jpg" alt="QianLi Dot Projector Precision Calibrator" data-alt-en="QianLi Dot Projector Precision Calibrator" data-alt-ar="قالب QianLi لمعايرة جهاز إسقاط النقاط" style="object-position:center" loading="lazy" decoding="async"></a>
+  <div class="post-body">
+    <div class="post-meta"><span><span class="t-en">Repair Tutorial</span><span class="t-ar">درس إصلاح</span></span><i class="sep"></i><span><span class="t-en">December 2026</span><span class="t-ar">ديسمبر 2026</span></span></div>
+    <h3><a href="blog-dot-projector-calibrator.html"><span class="t-en">How to Use the QianLi Dot Projector Precision Calibrator</span><span class="t-ar">كيفية استخدام قالب QianLi لمعايرة جهاز إسقاط النقاط</span></a></h3>
+    <p class="post-ex"><span class="t-en">Seat the Face ID module, close the magnetic cover, and nudge the flex until the covers sit with no gap. Do not press by force.</span><span class="t-ar">ثبّت وحدة Face ID، وأغلق الغطاء المغناطيسي، وحرّك الكابل حتى يجلس الغطاءان بلا فجوة. لا تضغط بقوة.</span></p>
+    <a class="link-arrow post-more" href="blog-dot-projector-calibrator.html"><span class="t-en">Read Article</span><span class="t-ar">اقرأ المقال</span> <svg width="16" height="16" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+</article><article class="post" data-cat="tutorial">
+  <a class="post-img" href="blog-88fid-dot-projector.html"><img src="images/88fid/hero.jpg" alt="QianLi 88FID dot projector activation device" data-alt-en="QianLi 88FID dot projector activation device" data-alt-ar="جهاز QianLi 88FID لتنشيط جهاز إسقاط النقاط" style="object-position:center" loading="lazy" decoding="async"></a>
+  <div class="post-body">
+    <div class="post-meta"><span><span class="t-en">Repair Tutorial</span><span class="t-ar">درس إصلاح</span></span><i class="sep"></i><span><span class="t-en">December 2026</span><span class="t-ar">ديسمبر 2026</span></span></div>
+    <h3><a href="blog-88fid-dot-projector.html"><span class="t-en">How the QianLi 88FID Dot Projector Activator Is Used</span><span class="t-ar">كيف يُستخدم منشّط جهاز إسقاط النقاط QianLi 88FID</span></a></h3>
+    <p class="post-ex"><span class="t-en">Six steps move the face assembly between the repair tester, the 88FID, and a separate flex. Sockets, V7.0.7 buttons, and fault lines are included.</span><span class="t-ar">ست خطوات تنقل مجموعة الوجه بين فاحص الإصلاح و88FID وكابل منفصل. المقابس وأزرار V7.0.7 وأسطر الأعطال مضمّنة.</span></p>
+    <a class="link-arrow post-more" href="blog-88fid-dot-projector.html"><span class="t-en">Read Article</span><span class="t-ar">اقرأ المقال</span> <svg width="16" height="16" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  </div>
+</article></div>
+  </div>
+</section>
+<section class="blog-band">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <div class="eyebrow"><i></i><span class="t-en">Wholesale Inquiry</span><span class="t-ar">استفسار الجملة</span></div>
+        <h2><span class="t-en">Need wholesale pricing for dot projector calibrators?</span><span class="t-ar">تحتاج سعر الجملة لقوالب معايرة جهاز إسقاط النقاط؟</span></h2>
+        <p><span class="t-en">Send your model list and target quantity. Our factory sales team replies with a quotation within 24 hours.</span><span class="t-ar">أرسل قائمة الطرازات والكمية. فريق مبيعات المصنع يرد بعرض السعر خلال 24 ساعة.</span></p>
+      </div>
+      <div class="band-cta">
+        <a class="btn btn-white" href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span> <svg width="18" height="18" class="i-dir" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-wa" href="https://wa.me/85252459362" target="_blank" rel="noopener"><svg width="20" height="20" aria-hidden="true"><use href="#i-wa"/></svg><span class="t-en">WhatsApp</span><span class="t-ar">واتساب</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="f-brand"><span class="lg"><img src="assets/logo.png" alt="QianLi" width="64" height="64"></span><span><b>QianLi (潜力)</b><span><span class="t-en">Professional Phone Repair Tools Manufacturer</span><span class="t-ar">مصنع أدوات احترافية لإصلاح الهواتف</span></span></span></div>
+        <p class="desc"><span class="t-en">Factory-direct wholesale catalog of QianLi phone repair tools for distributors and repair shops. Microscopes, thermal cameras, reballing platforms, diagnostic testers and rework stations.</span><span class="t-ar">كتالوج جملة مباشر من مصنع QianLi لأدوات إصلاح الهواتف، للموزعين وورش الإصلاح. مجاهر وكاميرات حرارية ومنصات إعادة كرات اللحام وأجهزة فحص ومحطات إعادة عمل.</span></p>
+      </div>
+      <div>
+        <h5><span class="t-en">Products</span><span class="t-ar">المنتجات</span></h5>
+        <ul><li><a href="index.html#optical-camera"><span class="t-en">Optical Camera</span><span class="t-ar">كاميرا بصرية</span></a></li>
+<li><a href="index.html#thermal-imaging"><span class="t-en">Thermal Imaging</span><span class="t-ar">التصوير الحراري</span></a></li>
+<li><a href="index.html#reballing"><span class="t-en">Board Layering &amp; Reballing</span><span class="t-ar">طبقات اللوحة وإعادة الكرات</span></a></li>
+<li><a href="index.html#diagnostic"><span class="t-en">Diagnostic Tools</span><span class="t-ar">أدوات التشخيص</span></a></li>
+<li><a href="index.html#test-programming"><span class="t-en">Test &amp; Programming</span><span class="t-ar">الفحص والبرمجة</span></a></li>
+<li><a href="index.html#disassembly"><span class="t-en">Disassembly Tools</span><span class="t-ar">أدوات التفكيك</span></a></li>
+<li><a href="index.html#rework-tools"><span class="t-en">Rework Tools &amp; Consumables</span><span class="t-ar">أدوات إعادة العمل والمستهلكات</span></a></li></ul>
+      </div>
+      <div>
+        <h5><span class="t-en">Company</span><span class="t-ar">الشركة</span></h5>
+        <ul>
+          <li><a href="index.html#about"><span class="t-en">About / Factory</span><span class="t-ar">عن المصنع</span></a></li>
+          <li><a href="index.html#certificates"><span class="t-en">Certificates</span><span class="t-ar">الشهادات</span></a></li>
+          <li><a href="index.html#faq"><span class="t-en">FAQ</span><span class="t-ar">الأسئلة الشائعة</span></a></li>
+          <li><a href="blog.html"><span class="t-en">Blog</span><span class="t-ar">المدونة</span></a></li>
+          <li><a href="index.html#quote"><span class="t-en">Contact</span><span class="t-ar">تواصل</span></a></li>
+          <li><a href="index.html#quote"><span class="t-en">Get Quote</span><span class="t-ar">احصل على عرض</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h5><span class="t-en">Contact</span><span class="t-ar">تواصل</span></h5>
+        <ul class="f-contact">
+          <li><svg width="17" height="17" aria-hidden="true"><use href="#i-wa"/></svg><a href="https://wa.me/85252459362" target="_blank" rel="noopener"><span class="t-en">WhatsApp <bdi dir="ltr">+852 5245 9362</bdi></span><span class="t-ar">واتساب <bdi dir="ltr">+852 5245 9362</bdi></span></a></li>
+          <li><svg width="17" height="17" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:sales@qianlirepairtools.com">sales@qianlirepairtools.com</a></li>
+          <li><svg width="17" height="17" aria-hidden="true"><use href="#i-pin"/></svg><span><span class="t-en">Shenzhen, China</span><span class="t-ar">شنزن، الصين</span></span></li>
+        </ul>
+        <div class="f-soc"><a href="https://wa.me/85252459362" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="19" height="19" aria-hidden="true"><use href="#i-wa"/></svg></a><a href="mailto:sales@qianlirepairtools.com" aria-label="Email"><svg width="19" height="19" aria-hidden="true"><use href="#i-mail"/></svg></a></div>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span><span class="t-en">© 2016–2026 Shenzhen Qianli Innovation Technology Co., Ltd. Room 1201, Tower A, Building 2, Shenzhen Bay Innovation and Technology Center, Keyuan Road, Nanshan District, Shenzhen, China. All rights reserved.</span><span class="t-ar">© 2026 QianLi. جميع الحقوق محفوظة.</span></span>
+      <div class="f-lang"><button type="button" data-set-lang="en">English</button><button type="button" data-set-lang="ar">العربية</button></div>
+    </div>
+  </div>
+</footer>
+<div id="lightbox" hidden><button type="button" id="lightbox-close" aria-label="Close">×</button><img alt=""></div>
+
+<script src="assets/site.js?v=13"></script>
+</body>
+</html>
