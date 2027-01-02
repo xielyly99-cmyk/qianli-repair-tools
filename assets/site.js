@@ -662,3 +662,7 @@
   var dr=document.getElementById('drawer');
   if(dr){var d=document.createElement('a');d.className='sub';d.href='power-supply.html';d.innerHTML='<span class="t-en">Power Supply</span><span class="t-ar">مصدر الطاقة</span><span class="t-es">Alimentación</span><span class="t-zh">电源诊断</span>';dr.appendChild(d);}
 }catch(e){}})();
+
+// P2 SEO/a11y: descriptive alt for category & thumbnail images shipped with empty alt.
+(function(){var names={optical:'Optical inspection microscopes',thermal:'PCB thermal cameras',reball:'Reballing platforms and stencils',diagnostics:'Board diagnostics tools',testing:'Phone testing tools',disassembly:'Phone disassembly tools',rework:'Soldering and rework tools',laser:'Laser repair tools',workshop:'Phone repair workshop tools',display:'Display repair tools',factory:'QianLi Shenzhen factory',gorilla:'QianLi Gorilla 6558 trinocular microscope',fireeye:'QianLi Fire Eye Ultra thermal camera',typectest:'QianLi USB-C charging tester',ibridgea3:'QianLi iBridge A3 charging port tester',reball12:'QianLi iPhone 12 reballing platform',reball13:'QianLi iPhone 13 reballing platform',reball14:'QianLi iPhone 14 reballing platform','hero-omnistation':'QianLi Omnistation repair workstation'};
+document.querySelectorAll('img[alt=""]').forEach(function(img){var src=img.getAttribute('src')||'';var key=src.split('/').pop().replace(/\.(webp|jpg|jpeg|png|svg)$/i,'');if(names[key])img.alt=names[key];});})();
